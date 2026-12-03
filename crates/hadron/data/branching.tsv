@@ -1,0 +1,1406 @@
+parent	via	products	weight	quality	PDG
+n	-	p e- nubar_e	1	nominal	S017.1
+n	-	p e- nubar_e gamma	0.00917	PDG	S017.4
+N(1440)+	-	p pi0	0.216666666667	range+CG	B061.1
+N(1440)+	-	n pi+	0.433333333333	range+CG	B061.1
+N(1440)+	-	p pi+ pi-		unresolved-charge	B061.4
+N(1440)+	-	p pi0 pi0		unresolved-charge	B061.4
+N(1440)+	-	n pi+ pi0		unresolved-charge	B061.4
+N(1440)+	-	Delta(1232)++ pi-	0.0825	range+CG	B061.5
+N(1440)+	-	Delta(1232)+ pi0	0.055	range+CG	B061.5
+N(1440)+	-	Delta(1232)0 pi+	0.0275	range+CG	B061.5
+N(1440)+	-	p sigma	0.17	range	B061.8
+N(1440)+	-	p gamma	0.000415	range	B061.9
+N(1440)0	-	p pi-	0.433333333333	range+CG	B061.1
+N(1440)0	-	n pi0	0.216666666667	range+CG	B061.1
+N(1440)0	-	p pi0 pi-		unresolved-charge	B061.4
+N(1440)0	-	n pi+ pi-		unresolved-charge	B061.4
+N(1440)0	-	n pi0 pi0		unresolved-charge	B061.4
+N(1440)0	-	Delta(1232)+ pi-	0.0275	range+CG	B061.5
+N(1440)0	-	Delta(1232)0 pi0	0.055	range+CG	B061.5
+N(1440)0	-	Delta(1232)- pi+	0.0825	range+CG	B061.5
+N(1440)0	-	n sigma	0.17	range	B061.8
+N(1440)0	-	n gamma	0.0003	range	B061.10
+N(1520)+	-	p pi0	0.2	range+CG	B062.1
+N(1520)+	-	n pi+	0.4	range+CG	B062.1
+N(1520)+	-	p eta	0.0008	range	B062.2
+N(1520)+	-	p pi+ pi-		unresolved-charge	B062.4
+N(1520)+	-	p pi0 pi0		unresolved-charge	B062.4
+N(1520)+	-	n pi+ pi0		unresolved-charge	B062.4
+N(1520)+	-	Delta(1232)++ pi-	0.14	range+CG	B062.181
+N(1520)+	-	Delta(1232)+ pi0	0.0933333333333	range+CG	B062.181
+N(1520)+	-	Delta(1232)0 pi+	0.0466666666667	range+CG	B062.181
+N(1520)+	-	p gamma	0.00415	range	B062.184
+N(1520)0	-	p pi-	0.4	range+CG	B062.1
+N(1520)0	-	n pi0	0.2	range+CG	B062.1
+N(1520)0	-	n eta	0.0008	range	B062.2
+N(1520)0	-	p pi0 pi-		unresolved-charge	B062.4
+N(1520)0	-	n pi+ pi-		unresolved-charge	B062.4
+N(1520)0	-	n pi0 pi0		unresolved-charge	B062.4
+N(1520)0	-	Delta(1232)+ pi-	0.0466666666667	range+CG	B062.181
+N(1520)0	-	Delta(1232)0 pi0	0.0933333333333	range+CG	B062.181
+N(1520)0	-	Delta(1232)- pi+	0.14	range+CG	B062.181
+N(1520)0	-	n gamma	0.00415	range	B062.185
+N(1535)+	-	p pi0	0.14	range+CG	B063.1
+N(1535)+	-	n pi+	0.28	range+CG	B063.1
+N(1535)+	-	p eta	0.425	range	B063.2
+N(1535)+	-	p pi+ pi-		unresolved-charge	B063.4
+N(1535)+	-	p pi0 pi0		unresolved-charge	B063.4
+N(1535)+	-	n pi+ pi0		unresolved-charge	B063.4
+N(1535)+	-	Delta(1232)++ pi-	0.0125	range+CG	B063.5
+N(1535)+	-	Delta(1232)+ pi0	0.00833333333333	range+CG	B063.5
+N(1535)+	-	Delta(1232)0 pi+	0.00416666666667	range+CG	B063.5
+N(1535)+	-	p sigma	0.06	range	B063.8
+N(1535)+	-	p gamma	0.00225	range	B063.9
+N(1535)0	-	p pi-	0.28	range+CG	B063.1
+N(1535)0	-	n pi0	0.14	range+CG	B063.1
+N(1535)0	-	n eta	0.425	range	B063.2
+N(1535)0	-	p pi0 pi-		unresolved-charge	B063.4
+N(1535)0	-	n pi+ pi-		unresolved-charge	B063.4
+N(1535)0	-	n pi0 pi0		unresolved-charge	B063.4
+N(1535)0	-	Delta(1232)+ pi-	0.00416666666667	range+CG	B063.5
+N(1535)0	-	Delta(1232)0 pi0	0.00833333333333	range+CG	B063.5
+N(1535)0	-	Delta(1232)- pi+	0.0125	range+CG	B063.5
+N(1535)0	-	n sigma	0.06	range	B063.8
+N(1535)0	-	n gamma	0.0013	range	B063.10
+N(1650)+	-	p pi0	0.2	range+CG	B066.1
+N(1650)+	-	n pi+	0.4	range+CG	B066.1
+N(1650)+	-	p eta	0.25	range	B066.2
+N(1650)+	-	Lambda0 K+	0.1	range	B066.3
+N(1650)+	-	p pi+ pi-		unresolved-charge	B066.5
+N(1650)+	-	p pi0 pi0		unresolved-charge	B066.5
+N(1650)+	-	n pi+ pi0		unresolved-charge	B066.5
+N(1650)+	-	Delta(1232)++ pi-	0.06	range+CG	B066.6
+N(1650)+	-	Delta(1232)+ pi0	0.04	range+CG	B066.6
+N(1650)+	-	Delta(1232)0 pi+	0.02	range+CG	B066.6
+N(1650)+	-	p sigma	0.1	range	B066.9
+N(1650)+	-	N(1440)+ pi0	0.0533333333333	range+CG	B066.10
+N(1650)+	-	N(1440)0 pi+	0.106666666667	range+CG	B066.10
+N(1650)+	-	p gamma	0.0012	range	B066.11
+N(1650)0	-	p pi-	0.4	range+CG	B066.1
+N(1650)0	-	n pi0	0.2	range+CG	B066.1
+N(1650)0	-	n eta	0.25	range	B066.2
+N(1650)0	-	Lambda0 K0	0.1	range	B066.3
+N(1650)0	-	p pi0 pi-		unresolved-charge	B066.5
+N(1650)0	-	n pi+ pi-		unresolved-charge	B066.5
+N(1650)0	-	n pi0 pi0		unresolved-charge	B066.5
+N(1650)0	-	Delta(1232)+ pi-	0.02	range+CG	B066.6
+N(1650)0	-	Delta(1232)0 pi0	0.04	range+CG	B066.6
+N(1650)0	-	Delta(1232)- pi+	0.06	range+CG	B066.6
+N(1650)0	-	n sigma	0.1	range	B066.9
+N(1650)0	-	N(1440)+ pi-	0.106666666667	range+CG	B066.10
+N(1650)0	-	N(1440)0 pi0	0.0533333333333	range+CG	B066.10
+N(1650)0	-	n gamma	0.000865	range	B066.12
+N(1675)+	-	p pi0	0.133333333333	range+CG	B064.1
+N(1675)+	-	n pi+	0.266666666667	range+CG	B064.1
+N(1675)+	-	p pi+ pi-		unresolved-charge	B064.5
+N(1675)+	-	p pi0 pi0		unresolved-charge	B064.5
+N(1675)+	-	n pi+ pi0		unresolved-charge	B064.5
+N(1675)+	-	Delta(1232)++ pi-	0.095	PDG+CG	B064.190
+N(1675)+	-	Delta(1232)+ pi0	0.0633333333333	PDG+CG	B064.190
+N(1675)+	-	Delta(1232)0 pi+	0.0316666666667	PDG+CG	B064.190
+N(1675)+	-	p sigma	0.05	range	B064.11
+N(1675)+	-	p gamma	0.0001	range	B064.184
+N(1675)0	-	p pi-	0.266666666667	range+CG	B064.1
+N(1675)0	-	n pi0	0.133333333333	range+CG	B064.1
+N(1675)0	-	p pi0 pi-		unresolved-charge	B064.5
+N(1675)0	-	n pi+ pi-		unresolved-charge	B064.5
+N(1675)0	-	n pi0 pi0		unresolved-charge	B064.5
+N(1675)0	-	Delta(1232)+ pi-	0.0316666666667	PDG+CG	B064.190
+N(1675)0	-	Delta(1232)0 pi0	0.0633333333333	PDG+CG	B064.190
+N(1675)0	-	Delta(1232)- pi+	0.095	PDG+CG	B064.190
+N(1675)0	-	n sigma	0.05	range	B064.11
+N(1675)0	-	n gamma	0.00075	range	B064.185
+N(1680)+	-	p pi0	0.216666666667	range+CG	B065.1
+N(1680)+	-	n pi+	0.433333333333	range+CG	B065.1
+N(1680)+	-	p pi+ pi-		unresolved-charge	B065.5
+N(1680)+	-	p pi0 pi0		unresolved-charge	B065.5
+N(1680)+	-	n pi+ pi0		unresolved-charge	B065.5
+N(1680)+	-	Delta(1232)++ pi-	0.085	range+CG	B065.181
+N(1680)+	-	Delta(1232)+ pi0	0.0566666666667	range+CG	B065.181
+N(1680)+	-	Delta(1232)0 pi+	0.0283333333333	range+CG	B065.181
+N(1680)+	-	p sigma	0.14	range	B065.11
+N(1680)+	-	p gamma	0.00265	range	B065.184
+N(1680)0	-	p pi-	0.433333333333	range+CG	B065.1
+N(1680)0	-	n pi0	0.216666666667	range+CG	B065.1
+N(1680)0	-	p pi0 pi-		unresolved-charge	B065.5
+N(1680)0	-	n pi+ pi-		unresolved-charge	B065.5
+N(1680)0	-	n pi0 pi0		unresolved-charge	B065.5
+N(1680)0	-	Delta(1232)+ pi-	0.0283333333333	range+CG	B065.181
+N(1680)0	-	Delta(1232)0 pi0	0.0566666666667	range+CG	B065.181
+N(1680)0	-	Delta(1232)- pi+	0.085	range+CG	B065.181
+N(1680)0	-	n sigma	0.14	range	B065.11
+N(1680)0	-	n gamma	0.000335	range	B065.185
+N(1700)+	-	p pi0	0.04	range+CG	B018.1
+N(1700)+	-	n pi+	0.08	range+CG	B018.1
+N(1700)+	-	p eta	0.015	range	B018.2
+N(1700)+	-	Lambda0 K+	0.015	range	B018.187
+N(1700)+	-	Delta(1232)++ pi-	0.35	range+CG	B018.181
+N(1700)+	-	Delta(1232)+ pi0	0.233333333333	range+CG	B018.181
+N(1700)+	-	Delta(1232)0 pi+	0.116666666667	range+CG	B018.181
+N(1700)+	-	p rho0	0.07	PDG+CG	B018.192
+N(1700)+	-	n rho+	0.14	PDG+CG	B018.192
+N(1700)+	-	p sigma	0.08	range	B018.10
+N(1700)+	-	N(1440)+ pi0	0.0233333333333	range+CG	B018.15
+N(1700)+	-	N(1440)0 pi+	0.0466666666667	range+CG	B018.15
+N(1700)+	-	p gamma	0.0003	range	B018.184
+N(1700)0	-	p pi-	0.08	range+CG	B018.1
+N(1700)0	-	n pi0	0.04	range+CG	B018.1
+N(1700)0	-	n eta	0.015	range	B018.2
+N(1700)0	-	Lambda0 K0	0.015	range	B018.187
+N(1700)0	-	Delta(1232)+ pi-	0.116666666667	range+CG	B018.181
+N(1700)0	-	Delta(1232)0 pi0	0.233333333333	range+CG	B018.181
+N(1700)0	-	Delta(1232)- pi+	0.35	range+CG	B018.181
+N(1700)0	-	p rho-	0.14	PDG+CG	B018.192
+N(1700)0	-	n rho0	0.07	PDG+CG	B018.192
+N(1700)0	-	n sigma	0.08	range	B018.10
+N(1700)0	-	N(1440)+ pi-	0.0466666666667	range+CG	B018.15
+N(1700)0	-	N(1440)0 pi0	0.0233333333333	range+CG	B018.15
+N(1700)0	-	n gamma	0.0007	range	B018.185
+N(1710)+	-	p pi0	0.0416666666667	range+CG	B014.1
+N(1710)+	-	n pi+	0.0833333333333	range+CG	B014.1
+N(1710)+	-	p eta	0.3	range	B014.2
+N(1710)+	-	Lambda0 K+	0.15	range	B014.3
+N(1710)+	-	Sigma+ K0		unknown+CG	B014.4
+N(1710)+	-	Sigma0 K+		unknown+CG	B014.4
+N(1710)+	-	p pi+ pi-		unresolved-charge	B014.5
+N(1710)+	-	p pi0 pi0		unresolved-charge	B014.5
+N(1710)+	-	n pi+ pi0		unresolved-charge	B014.5
+N(1710)+	-	Delta(1232)++ pi-	0.03	range+CG	B014.6
+N(1710)+	-	Delta(1232)+ pi0	0.02	range+CG	B014.6
+N(1710)+	-	Delta(1232)0 pi+	0.01	range+CG	B014.6
+N(1710)+	-	N(1440)+ pi0	0.0733333333333	PDG+CG	B014.190
+N(1710)+	-	N(1440)0 pi+	0.146666666667	PDG+CG	B014.190
+N(1710)+	-	N(1535)+ pi0	0.05	range+CG	B014.187
+N(1710)+	-	N(1535)0 pi+	0.1	range+CG	B014.187
+N(1710)+	-	p gamma	0.00041	range	B014.10
+N(1710)0	-	p pi-	0.0833333333333	range+CG	B014.1
+N(1710)0	-	n pi0	0.0416666666667	range+CG	B014.1
+N(1710)0	-	n eta	0.3	range	B014.2
+N(1710)0	-	Lambda0 K0	0.15	range	B014.3
+N(1710)0	-	Sigma0 K0		unknown+CG	B014.4
+N(1710)0	-	Sigma- K+		unknown+CG	B014.4
+N(1710)0	-	p pi0 pi-		unresolved-charge	B014.5
+N(1710)0	-	n pi+ pi-		unresolved-charge	B014.5
+N(1710)0	-	n pi0 pi0		unresolved-charge	B014.5
+N(1710)0	-	Delta(1232)+ pi-	0.01	range+CG	B014.6
+N(1710)0	-	Delta(1232)0 pi0	0.02	range+CG	B014.6
+N(1710)0	-	Delta(1232)- pi+	0.03	range+CG	B014.6
+N(1710)0	-	N(1440)+ pi-	0.146666666667	PDG+CG	B014.190
+N(1710)0	-	N(1440)0 pi0	0.0733333333333	PDG+CG	B014.190
+N(1710)0	-	N(1535)+ pi-	0.1	range+CG	B014.187
+N(1710)0	-	N(1535)0 pi0	0.05	range+CG	B014.187
+N(1710)0	-	n gamma	0.0001	range	B014.11
+N(1720)+	-	p pi0	0.0366666666667	range+CG	B015.1
+N(1720)+	-	n pi+	0.0733333333333	range+CG	B015.1
+N(1720)+	-	p eta	0.03	range	B015.2
+N(1720)+	-	Lambda0 K+	0.115	range	B015.3
+N(1720)+	-	Delta(1232)++ pi-	0.34	range+CG	B015.181
+N(1720)+	-	Delta(1232)+ pi0	0.226666666667	range+CG	B015.181
+N(1720)+	-	Delta(1232)0 pi+	0.113333333333	range+CG	B015.181
+N(1720)+	-	p rho0	0.0966666666667	PDG+CG	B015.182
+N(1720)+	-	n rho+	0.193333333333	PDG+CG	B015.182
+N(1720)+	-	p sigma	0.08	range	B015.9
+N(1720)+	-	N(1520)+ pi0	0.01	range+CG	B015.16
+N(1720)+	-	N(1520)0 pi+	0.02	range+CG	B015.16
+N(1720)+	-	N(1535)+ pi0	0.0133333333333	PDG+CG	B015.189
+N(1720)+	-	N(1535)0 pi+	0.0266666666667	PDG+CG	B015.189
+N(1720)+	-	p gamma	0.0015	range	B015.184
+N(1720)0	-	p pi-	0.0733333333333	range+CG	B015.1
+N(1720)0	-	n pi0	0.0366666666667	range+CG	B015.1
+N(1720)0	-	n eta	0.03	range	B015.2
+N(1720)0	-	Lambda0 K0	0.115	range	B015.3
+N(1720)0	-	Delta(1232)+ pi-	0.113333333333	range+CG	B015.181
+N(1720)0	-	Delta(1232)0 pi0	0.226666666667	range+CG	B015.181
+N(1720)0	-	Delta(1232)- pi+	0.34	range+CG	B015.181
+N(1720)0	-	p rho-	0.193333333333	PDG+CG	B015.182
+N(1720)0	-	n rho0	0.0966666666667	PDG+CG	B015.182
+N(1720)0	-	n sigma	0.08	range	B015.9
+N(1720)0	-	N(1520)+ pi-	0.02	range+CG	B015.16
+N(1720)0	-	N(1520)0 pi0	0.01	range+CG	B015.16
+N(1720)0	-	N(1535)+ pi-	0.0266666666667	PDG+CG	B015.189
+N(1720)0	-	N(1535)0 pi0	0.0133333333333	PDG+CG	B015.189
+N(1720)0	-	n gamma	8e-05	range	B015.185
+N(1875)+	-	p pi0	0.0233333333333	range+CG	B016.1
+N(1875)+	-	n pi+	0.0466666666667	range+CG	B016.1
+N(1875)+	-	p eta	0.095	range	B016.2
+N(1875)+	-	p omega	0.2	range	B016.12
+N(1875)+	-	Lambda0 K+	0.015	range	B016.3
+N(1875)+	-	Sigma+ K0	0.00466666666667	range+CG	B016.4
+N(1875)+	-	Sigma0 K+	0.00233333333333	range+CG	B016.4
+N(1875)+	-	Delta(1232)++ pi-	0.12	range+CG	B016.14
+N(1875)+	-	Delta(1232)+ pi0	0.08	range+CG	B016.14
+N(1875)+	-	Delta(1232)0 pi+	0.04	range+CG	B016.14
+N(1875)+	-	p rho0	0.153333333333	range+CG	B016.23
+N(1875)+	-	n rho+	0.306666666667	range+CG	B016.23
+N(1875)+	-	p sigma	0.38	range	B016.24
+N(1875)+	-	N(1440)+ pi0	0.0166666666667	range+CG	B016.11
+N(1875)+	-	N(1440)0 pi+	0.0333333333333	range+CG	B016.11
+N(1875)+	-	N(1535)+ pi0	0.00666666666667	PDG+CG	B016.179
+N(1875)+	-	N(1535)0 pi+	0.0133333333333	PDG+CG	B016.179
+N(1875)+	-	p gamma	0.00013	range	B016.10
+N(1875)0	-	p pi-	0.0466666666667	range+CG	B016.1
+N(1875)0	-	n pi0	0.0233333333333	range+CG	B016.1
+N(1875)0	-	n eta	0.095	range	B016.2
+N(1875)0	-	n omega	0.2	range	B016.12
+N(1875)0	-	Lambda0 K0	0.015	range	B016.3
+N(1875)0	-	Sigma0 K0	0.00233333333333	range+CG	B016.4
+N(1875)0	-	Sigma- K+	0.00466666666667	range+CG	B016.4
+N(1875)0	-	Delta(1232)+ pi-	0.04	range+CG	B016.14
+N(1875)0	-	Delta(1232)0 pi0	0.08	range+CG	B016.14
+N(1875)0	-	Delta(1232)- pi+	0.12	range+CG	B016.14
+N(1875)0	-	p rho-	0.306666666667	range+CG	B016.23
+N(1875)0	-	n rho0	0.153333333333	range+CG	B016.23
+N(1875)0	-	n sigma	0.38	range	B016.24
+N(1875)0	-	N(1440)+ pi-	0.0333333333333	range+CG	B016.11
+N(1875)0	-	N(1440)0 pi0	0.0166666666667	range+CG	B016.11
+N(1875)0	-	N(1535)+ pi-	0.0133333333333	PDG+CG	B016.179
+N(1875)0	-	N(1535)0 pi0	0.00666666666667	PDG+CG	B016.179
+N(1880)+	-	p pi0	0.0566666666667	range+CG	B087.1
+N(1880)+	-	n pi+	0.113333333333	range+CG	B087.1
+N(1880)+	-	p eta	0.28	range	B087.2
+N(1880)+	-	p omega	0.2	range	B087.13
+N(1880)+	-	Lambda0 K+	0.02	range	B087.3
+N(1880)+	-	Sigma+ K0	0.113333333333	range+CG	B087.4
+N(1880)+	-	Sigma0 K+	0.0566666666667	range+CG	B087.4
+N(1880)+	-	Delta(1232)++ pi-	0.1175	range+CG	B087.5
+N(1880)+	-	Delta(1232)+ pi0	0.0783333333333	range+CG	B087.5
+N(1880)+	-	Delta(1232)0 pi+	0.0391666666667	range+CG	B087.5
+N(1880)+	-	p rho0	0.0933333333333	PDG+CG	B087.17
+N(1880)+	-	n rho+	0.186666666667	PDG+CG	B087.17
+N(1880)+	-	p sigma	0.24	range	B087.7
+N(1880)+	-	N(1535)+ pi0	0.0266666666667	range+CG	B087.10
+N(1880)+	-	N(1535)0 pi+	0.0533333333333	range+CG	B087.10
+N(1880)+	-	p gamma		unknown	B087.8
+N(1880)0	-	p pi-	0.113333333333	range+CG	B087.1
+N(1880)0	-	n pi0	0.0566666666667	range+CG	B087.1
+N(1880)0	-	n eta	0.28	range	B087.2
+N(1880)0	-	n omega	0.2	range	B087.13
+N(1880)0	-	Lambda0 K0	0.02	range	B087.3
+N(1880)0	-	Sigma0 K0	0.0566666666667	range+CG	B087.4
+N(1880)0	-	Sigma- K+	0.113333333333	range+CG	B087.4
+N(1880)0	-	Delta(1232)+ pi-	0.0391666666667	range+CG	B087.5
+N(1880)0	-	Delta(1232)0 pi0	0.0783333333333	range+CG	B087.5
+N(1880)0	-	Delta(1232)- pi+	0.1175	range+CG	B087.5
+N(1880)0	-	p rho-	0.186666666667	PDG+CG	B087.17
+N(1880)0	-	n rho0	0.0933333333333	PDG+CG	B087.17
+N(1880)0	-	n sigma	0.24	range	B087.7
+N(1880)0	-	N(1535)+ pi-	0.0533333333333	range+CG	B087.10
+N(1880)0	-	N(1535)0 pi0	0.0266666666667	range+CG	B087.10
+N(1880)0	-	n gamma	0.00316	range	B087.9
+N(1895)+	-	p pi0	0.0333333333333	range+CG	B004.1
+N(1895)+	-	n pi+	0.0666666666667	range+CG	B004.1
+N(1895)+	-	p eta	0.3	range	B004.11
+N(1895)+	-	p omega	0.28	range	B004.15
+N(1895)+	-	Lambda0 K+	0.13	range	B004.2
+N(1895)+	-	Sigma+ K0	0.0866666666667	range+CG	B004.12
+N(1895)+	-	Sigma0 K+	0.0433333333333	range+CG	B004.12
+N(1895)+	-	p pi+ pi-		unresolved-charge	B004.3
+N(1895)+	-	p pi0 pi0		unresolved-charge	B004.3
+N(1895)+	-	n pi+ pi0		unresolved-charge	B004.3
+N(1895)+	-	Delta(1232)++ pi-	0.035	range+CG	B004.5
+N(1895)+	-	Delta(1232)+ pi0	0.0233333333333	range+CG	B004.5
+N(1895)+	-	Delta(1232)0 pi+	0.0116666666667	range+CG	B004.5
+N(1895)+	-	p rho0	0.106666666667	range+CG	B004.6
+N(1895)+	-	n rho+	0.213333333333	range+CG	B004.6
+N(1895)+	-	N(1440)+ pi0	0.0233333333333	range+CG	B004.10
+N(1895)+	-	N(1440)0 pi+	0.0466666666667	range+CG	B004.10
+N(1895)+	-	p gamma	0.00035	range	B004.13
+N(1895)0	-	p pi-	0.0666666666667	range+CG	B004.1
+N(1895)0	-	n pi0	0.0333333333333	range+CG	B004.1
+N(1895)0	-	n eta	0.3	range	B004.11
+N(1895)0	-	n omega	0.28	range	B004.15
+N(1895)0	-	Lambda0 K0	0.13	range	B004.2
+N(1895)0	-	Sigma0 K0	0.0433333333333	range+CG	B004.12
+N(1895)0	-	Sigma- K+	0.0866666666667	range+CG	B004.12
+N(1895)0	-	p pi0 pi-		unresolved-charge	B004.3
+N(1895)0	-	n pi+ pi-		unresolved-charge	B004.3
+N(1895)0	-	n pi0 pi0		unresolved-charge	B004.3
+N(1895)0	-	Delta(1232)+ pi-	0.0116666666667	range+CG	B004.5
+N(1895)0	-	Delta(1232)0 pi0	0.0233333333333	range+CG	B004.5
+N(1895)0	-	Delta(1232)- pi+	0.035	range+CG	B004.5
+N(1895)0	-	p rho-	0.213333333333	range+CG	B004.6
+N(1895)0	-	n rho0	0.106666666667	range+CG	B004.6
+N(1895)0	-	N(1440)+ pi-	0.0466666666667	range+CG	B004.10
+N(1895)0	-	N(1440)0 pi0	0.0233333333333	range+CG	B004.10
+N(1895)0	-	n gamma	0.000265	range	B004.14
+N(1900)+	-	p pi0	0.035	range+CG	B144.1
+N(1900)+	-	n pi+	0.07	range+CG	B144.1
+N(1900)+	-	p eta	0.08	range	B144.4
+N(1900)+	-	p eta^'	0.06	range	B144.20
+N(1900)+	-	p omega	0.1	range	B144.5
+N(1900)+	-	Lambda0 K+	0.11	range	B144.6
+N(1900)+	-	Sigma+ K0	0.0333333333333	range+CG	B144.7
+N(1900)+	-	Sigma0 K+	0.0166666666667	range+CG	B144.7
+N(1900)+	-	Delta(1232)++ pi-	0.25	range+CG	B144.3
+N(1900)+	-	Delta(1232)+ pi0	0.166666666667	range+CG	B144.3
+N(1900)+	-	Delta(1232)0 pi+	0.0833333333333	range+CG	B144.3
+N(1900)+	-	p rho0	0.153333333333	PDG+CG	B144.26
+N(1900)+	-	n rho+	0.306666666667	PDG+CG	B144.26
+N(1900)+	-	p sigma	0.04	range	B144.16
+N(1900)+	-	N(1440)+ pi0	0.03	PDG+CG	B144.25
+N(1900)+	-	N(1440)0 pi+	0.06	PDG+CG	B144.25
+N(1900)+	-	N(1520)+ pi0	0.05	range+CG	B144.15
+N(1900)+	-	N(1520)0 pi+	0.1	range+CG	B144.15
+N(1900)+	-	N(1535)+ pi0	0.0233333333333	range+CG	B144.14
+N(1900)+	-	N(1535)0 pi+	0.0466666666667	range+CG	B144.14
+N(1900)+	-	p gamma	0.00013	range	B144.8
+N(1900)0	-	p pi-	0.07	range+CG	B144.1
+N(1900)0	-	n pi0	0.035	range+CG	B144.1
+N(1900)0	-	n eta	0.08	range	B144.4
+N(1900)0	-	n eta^'	0.06	range	B144.20
+N(1900)0	-	n omega	0.1	range	B144.5
+N(1900)0	-	Lambda0 K0	0.11	range	B144.6
+N(1900)0	-	Sigma0 K0	0.0166666666667	range+CG	B144.7
+N(1900)0	-	Sigma- K+	0.0333333333333	range+CG	B144.7
+N(1900)0	-	Delta(1232)+ pi-	0.0833333333333	range+CG	B144.3
+N(1900)0	-	Delta(1232)0 pi0	0.166666666667	range+CG	B144.3
+N(1900)0	-	Delta(1232)- pi+	0.25	range+CG	B144.3
+N(1900)0	-	p rho-	0.306666666667	PDG+CG	B144.26
+N(1900)0	-	n rho0	0.153333333333	PDG+CG	B144.26
+N(1900)0	-	n sigma	0.04	range	B144.16
+N(1900)0	-	N(1440)+ pi-	0.06	PDG+CG	B144.25
+N(1900)0	-	N(1440)0 pi0	0.03	PDG+CG	B144.25
+N(1900)0	-	N(1520)+ pi-	0.1	range+CG	B144.15
+N(1900)0	-	N(1520)0 pi0	0.05	range+CG	B144.15
+N(1900)0	-	N(1535)+ pi-	0.0466666666667	range+CG	B144.14
+N(1900)0	-	N(1535)0 pi0	0.0233333333333	range+CG	B144.14
+N(2060)+	-	p pi0	0.0316666666667	range+CG	B005.1
+N(2060)+	-	n pi+	0.0633333333333	range+CG	B005.1
+N(2060)+	-	p eta	0.2	range	B005.2
+N(2060)+	-	p omega	0.04	range	B005.21
+N(2060)+	-	Lambda0 K+	0.15	range	B005.3
+N(2060)+	-	Sigma+ K0	0.02	range+CG	B005.4
+N(2060)+	-	Sigma0 K+	0.01	range+CG	B005.4
+N(2060)+	-	p pi+ pi-		unresolved-charge	B005.5
+N(2060)+	-	p pi0 pi0		unresolved-charge	B005.5
+N(2060)+	-	n pi+ pi0		unresolved-charge	B005.5
+N(2060)+	-	Delta(1232)++ pi-	0.06	PDG+CG	B005.26
+N(2060)+	-	Delta(1232)+ pi0	0.04	PDG+CG	B005.26
+N(2060)+	-	Delta(1232)0 pi+	0.02	PDG+CG	B005.26
+N(2060)+	-	p rho0	0.0633333333333	range+CG	B005.8
+N(2060)+	-	n rho+	0.126666666667	range+CG	B005.8
+N(2060)+	-	p sigma	0.06	range	B005.17
+N(2060)+	-	N(1440)+ pi0	0.03	range+CG	B005.18
+N(2060)+	-	N(1440)0 pi+	0.06	range+CG	B005.18
+N(2060)+	-	N(1520)+ pi0	0.05	range+CG	B005.19
+N(2060)+	-	N(1520)0 pi+	0.1	range+CG	B005.19
+N(2060)+	-	N(1680)+ pi0	0.05	range+CG	B005.20
+N(2060)+	-	N(1680)0 pi+	0.1	range+CG	B005.20
+N(2060)+	-	Lambda0 K^*(892)+	0.008	range	B005.22
+N(2060)+	-	p gamma	0.0011	range	B005.11
+N(2060)0	-	p pi-	0.0633333333333	range+CG	B005.1
+N(2060)0	-	n pi0	0.0316666666667	range+CG	B005.1
+N(2060)0	-	n eta	0.2	range	B005.2
+N(2060)0	-	n omega	0.04	range	B005.21
+N(2060)0	-	Lambda0 K0	0.15	range	B005.3
+N(2060)0	-	Sigma0 K0	0.01	range+CG	B005.4
+N(2060)0	-	Sigma- K+	0.02	range+CG	B005.4
+N(2060)0	-	p pi0 pi-		unresolved-charge	B005.5
+N(2060)0	-	n pi+ pi-		unresolved-charge	B005.5
+N(2060)0	-	n pi0 pi0		unresolved-charge	B005.5
+N(2060)0	-	Delta(1232)+ pi-	0.02	PDG+CG	B005.26
+N(2060)0	-	Delta(1232)0 pi0	0.04	PDG+CG	B005.26
+N(2060)0	-	Delta(1232)- pi+	0.06	PDG+CG	B005.26
+N(2060)0	-	p rho-	0.126666666667	range+CG	B005.8
+N(2060)0	-	n rho0	0.0633333333333	range+CG	B005.8
+N(2060)0	-	n sigma	0.06	range	B005.17
+N(2060)0	-	N(1440)+ pi-	0.06	range+CG	B005.18
+N(2060)0	-	N(1440)0 pi0	0.03	range+CG	B005.18
+N(2060)0	-	N(1520)+ pi-	0.1	range+CG	B005.19
+N(2060)0	-	N(1520)0 pi0	0.05	range+CG	B005.19
+N(2060)0	-	N(1680)+ pi-	0.1	range+CG	B005.20
+N(2060)0	-	N(1680)0 pi0	0.05	range+CG	B005.20
+N(2060)0	-	Lambda0 K^*(892)0	0.008	range	B005.22
+N(2060)0	-	n gamma	0.000365	range	B005.14
+N(2100)+	-	p pi0	0.0666666666667	range+CG	B132.1
+N(2100)+	-	n pi+	0.133333333333	range+CG	B132.1
+N(2100)+	-	p eta	0.25	range	B132.4
+N(2100)+	-	p eta^'	0.08	range	B132.14
+N(2100)+	-	p omega	0.175	range	B132.12
+N(2100)+	-	Delta(1232)++ pi-	0.05	range+CG	B132.2
+N(2100)+	-	Delta(1232)+ pi0	0.0333333333333	range+CG	B132.2
+N(2100)+	-	Delta(1232)0 pi+	0.0166666666667	range+CG	B132.2
+N(2100)+	-	p rho0	0.0566666666667	PDG+CG	B132.18
+N(2100)+	-	n rho+	0.113333333333	PDG+CG	B132.18
+N(2100)+	-	p sigma	0.245	range	B132.7
+N(2100)+	-	N(1535)+ pi0	0.1	range+CG	B132.8
+N(2100)+	-	N(1535)0 pi+	0.2	range+CG	B132.8
+N(2100)+	-	Lambda0 K^*(892)+	0.07	range	B132.13
+N(2100)+	-	p gamma	0.000655	range	B132.11
+N(2100)0	-	p pi-	0.133333333333	range+CG	B132.1
+N(2100)0	-	n pi0	0.0666666666667	range+CG	B132.1
+N(2100)0	-	n eta	0.25	range	B132.4
+N(2100)0	-	n eta^'	0.08	range	B132.14
+N(2100)0	-	n omega	0.175	range	B132.12
+N(2100)0	-	Delta(1232)+ pi-	0.0166666666667	range+CG	B132.2
+N(2100)0	-	Delta(1232)0 pi0	0.0333333333333	range+CG	B132.2
+N(2100)0	-	Delta(1232)- pi+	0.05	range+CG	B132.2
+N(2100)0	-	p rho-	0.113333333333	PDG+CG	B132.18
+N(2100)0	-	n rho0	0.0566666666667	PDG+CG	B132.18
+N(2100)0	-	n sigma	0.245	range	B132.7
+N(2100)0	-	N(1535)+ pi-	0.2	range+CG	B132.8
+N(2100)0	-	N(1535)0 pi0	0.1	range+CG	B132.8
+N(2100)0	-	Lambda0 K^*(892)0	0.07	range	B132.13
+N(2100)0	-	n gamma	0.00047	range	B132.15
+N(2120)+	-	p pi0	0.0333333333333	range+CG	B024.1
+N(2120)+	-	n pi+	0.0666666666667	range+CG	B024.1
+N(2120)+	-	p eta	0.03	range	B024.18
+N(2120)+	-	p eta^'	0.04	range	B024.16
+N(2120)+	-	p omega	0.12	range	B024.14
+N(2120)+	-	Lambda0 K+	0.085	range	B024.17
+N(2120)+	-	Delta(1232)++ pi-	0.2125	range+CG	B024.4
+N(2120)+	-	Delta(1232)+ pi0	0.141666666667	range+CG	B024.4
+N(2120)+	-	Delta(1232)0 pi+	0.0708333333333	range+CG	B024.4
+N(2120)+	-	p rho0	0.0933333333333	PDG+CG	B024.25
+N(2120)+	-	n rho+	0.186666666667	PDG+CG	B024.25
+N(2120)+	-	p sigma	0.095	range	B024.3
+N(2120)+	-	N(1440)+ pi0	0.02	PDG+CG	B024.24
+N(2120)+	-	N(1440)0 pi+	0.04	PDG+CG	B024.24
+N(2120)+	-	N(1520)+ pi0	0.0333333333333	PDG+CG	B024.23
+N(2120)+	-	N(1520)0 pi+	0.0666666666667	PDG+CG	B024.23
+N(2120)+	-	N(1535)+ pi0	0.05	range+CG	B024.2
+N(2120)+	-	N(1535)0 pi+	0.1	range+CG	B024.2
+N(2120)+	-	p gamma	0.0113	range	B024.8
+N(2120)0	-	p pi-	0.0666666666667	range+CG	B024.1
+N(2120)0	-	n pi0	0.0333333333333	range+CG	B024.1
+N(2120)0	-	n eta	0.03	range	B024.18
+N(2120)0	-	n eta^'	0.04	range	B024.16
+N(2120)0	-	n omega	0.12	range	B024.14
+N(2120)0	-	Lambda0 K0	0.085	range	B024.17
+N(2120)0	-	Delta(1232)+ pi-	0.0708333333333	range+CG	B024.4
+N(2120)0	-	Delta(1232)0 pi0	0.141666666667	range+CG	B024.4
+N(2120)0	-	Delta(1232)- pi+	0.2125	range+CG	B024.4
+N(2120)0	-	p rho-	0.186666666667	PDG+CG	B024.25
+N(2120)0	-	n rho0	0.0933333333333	PDG+CG	B024.25
+N(2120)0	-	n sigma	0.095	range	B024.3
+N(2120)0	-	N(1440)+ pi-	0.04	PDG+CG	B024.24
+N(2120)0	-	N(1440)0 pi0	0.02	PDG+CG	B024.24
+N(2120)0	-	N(1520)+ pi-	0.0666666666667	PDG+CG	B024.23
+N(2120)0	-	N(1520)0 pi0	0.0333333333333	PDG+CG	B024.23
+N(2120)0	-	N(1535)+ pi-	0.1	range+CG	B024.2
+N(2120)0	-	N(1535)0 pi0	0.05	range+CG	B024.2
+N(2120)0	-	n gamma	0.0038	range	B024.11
+N(2190)+	-	p pi0	0.05	range+CG	B071.1
+N(2190)+	-	n pi+	0.1	range+CG	B071.1
+N(2190)+	-	p eta	0.03	range	B071.2
+N(2190)+	-	p omega	0.14	range	B071.178
+N(2190)+	-	Lambda0 K+	0.005	range	B071.3
+N(2190)+	-	p pi+ pi-		unresolved-charge	B071.5
+N(2190)+	-	p pi0 pi0		unresolved-charge	B071.5
+N(2190)+	-	n pi+ pi0		unresolved-charge	B071.5
+N(2190)+	-	Delta(1232)++ pi-	0.02	PDG+CG	B071.180
+N(2190)+	-	Delta(1232)+ pi0	0.0133333333333	PDG+CG	B071.180
+N(2190)+	-	Delta(1232)0 pi+	0.00666666666667	PDG+CG	B071.180
+N(2190)+	-	p rho0	0.0266666666667	PDG+CG	B071.181
+N(2190)+	-	n rho+	0.0533333333333	PDG+CG	B071.181
+N(2190)+	-	p sigma	0.06	range	B071.16
+N(2190)+	-	Lambda0 K^*(892)+	0.005	range	B071.179
+N(2190)0	-	p pi-	0.1	range+CG	B071.1
+N(2190)0	-	n pi0	0.05	range+CG	B071.1
+N(2190)0	-	n eta	0.03	range	B071.2
+N(2190)0	-	n omega	0.14	range	B071.178
+N(2190)0	-	Lambda0 K0	0.005	range	B071.3
+N(2190)0	-	p pi0 pi-		unresolved-charge	B071.5
+N(2190)0	-	n pi+ pi-		unresolved-charge	B071.5
+N(2190)0	-	n pi0 pi0		unresolved-charge	B071.5
+N(2190)0	-	Delta(1232)+ pi-	0.00666666666667	PDG+CG	B071.180
+N(2190)0	-	Delta(1232)0 pi0	0.0133333333333	PDG+CG	B071.180
+N(2190)0	-	Delta(1232)- pi+	0.02	PDG+CG	B071.180
+N(2190)0	-	p rho-	0.0533333333333	PDG+CG	B071.181
+N(2190)0	-	n rho0	0.0266666666667	PDG+CG	B071.181
+N(2190)0	-	n sigma	0.06	range	B071.16
+N(2190)0	-	Lambda0 K^*(892)0	0.005	range	B071.179
+N(2220)+	-	p pi0	0.075	range+CG	B090.1
+N(2220)+	-	n pi+	0.15	range+CG	B090.1
+N(2220)+	-	Delta(1232)++ pi-	0.075	PDG+CG	B090.9
+N(2220)+	-	Delta(1232)+ pi0	0.05	PDG+CG	B090.9
+N(2220)+	-	Delta(1232)0 pi+	0.025	PDG+CG	B090.9
+N(2220)+	-	p rho0	0.0333333333333	PDG+CG	B090.10
+N(2220)+	-	n rho+	0.0666666666667	PDG+CG	B090.10
+N(2220)+	-	p sigma	0.05	PDG	B090.7
+N(2220)0	-	p pi-	0.15	range+CG	B090.1
+N(2220)0	-	n pi0	0.075	range+CG	B090.1
+N(2220)0	-	Delta(1232)+ pi-	0.025	PDG+CG	B090.9
+N(2220)0	-	Delta(1232)0 pi0	0.05	PDG+CG	B090.9
+N(2220)0	-	Delta(1232)- pi+	0.075	PDG+CG	B090.9
+N(2220)0	-	p rho-	0.0666666666667	PDG+CG	B090.10
+N(2220)0	-	n rho0	0.0333333333333	PDG+CG	B090.10
+N(2220)0	-	n sigma	0.05	PDG	B090.7
+N(2250)+	-	p pi0	0.0333333333333	range+CG	B113.1
+N(2250)+	-	n pi+	0.0666666666667	range+CG	B113.1
+N(2250)+	-	Lambda0 K+	0.02	range	B113.5
+N(2250)+	-	Delta(1232)++ pi-	0.05	PDG+CG	B113.10
+N(2250)+	-	Delta(1232)+ pi0	0.0333333333333	PDG+CG	B113.10
+N(2250)+	-	Delta(1232)0 pi+	0.0166666666667	PDG+CG	B113.10
+N(2250)+	-	p rho0	0.0366666666667	PDG+CG	B113.11
+N(2250)+	-	n rho+	0.0733333333333	PDG+CG	B113.11
+N(2250)0	-	p pi-	0.0666666666667	range+CG	B113.1
+N(2250)0	-	n pi0	0.0333333333333	range+CG	B113.1
+N(2250)0	-	Lambda0 K0	0.02	range	B113.5
+N(2250)0	-	Delta(1232)+ pi-	0.0166666666667	PDG+CG	B113.10
+N(2250)0	-	Delta(1232)0 pi0	0.0333333333333	PDG+CG	B113.10
+N(2250)0	-	Delta(1232)- pi+	0.05	PDG+CG	B113.10
+N(2250)0	-	p rho-	0.0733333333333	PDG+CG	B113.11
+N(2250)0	-	n rho0	0.0366666666667	PDG+CG	B113.11
+N(2600)+	-	p pi0	0.0183333333333	range+CG	B120.1
+N(2600)+	-	n pi+	0.0366666666667	range+CG	B120.1
+N(2600)0	-	p pi-	0.0366666666667	range+CG	B120.1
+N(2600)0	-	n pi0	0.0183333333333	range+CG	B120.1
+Delta(1232)++	-	p pi+	0.994	PDG	B033.1
+Delta(1232)+	-	p pi0	0.662666666667	PDG+CG	B033.1
+Delta(1232)+	-	n pi+	0.331333333333	PDG+CG	B033.1
+Delta(1232)+	-	p gamma	0.006	range	B033.3
+Delta(1232)+	-	p e+ e-	4.19e-05	PDG	B033.6
+Delta(1232)0	-	p pi-	0.331333333333	PDG+CG	B033.1
+Delta(1232)0	-	n pi0	0.662666666667	PDG+CG	B033.1
+Delta(1232)0	-	n gamma	0.006	range	B033.3
+Delta(1232)-	-	n pi-	0.994	PDG	B033.1
+Delta(1600)++	-	p pi+	0.16	range	B019.1
+Delta(1600)++	-	p pi+ pi0		unresolved-charge	B019.11
+Delta(1600)++	-	n pi+ pi+		unresolved-charge	B019.11
+Delta(1600)++	-	Delta(1232)++ pi0		unknown+CG	B019.22
+Delta(1600)++	-	Delta(1232)+ pi+		unknown+CG	B019.22
+Delta(1600)+	-	p pi0	0.106666666667	range+CG	B019.1
+Delta(1600)+	-	n pi+	0.0533333333333	range+CG	B019.1
+Delta(1600)+	-	p pi+ pi-		unresolved-charge	B019.11
+Delta(1600)+	-	p pi0 pi0		unresolved-charge	B019.11
+Delta(1600)+	-	n pi+ pi0		unresolved-charge	B019.11
+Delta(1600)+	-	Delta(1232)++ pi-		unknown+CG	B019.22
+Delta(1600)+	-	Delta(1232)+ pi0		unknown+CG	B019.22
+Delta(1600)+	-	Delta(1232)0 pi+		unknown+CG	B019.22
+Delta(1600)+	-	p gamma	0.00018	range	B019.25
+Delta(1600)0	-	p pi-	0.0533333333333	range+CG	B019.1
+Delta(1600)0	-	n pi0	0.106666666667	range+CG	B019.1
+Delta(1600)0	-	p pi0 pi-		unresolved-charge	B019.11
+Delta(1600)0	-	n pi+ pi-		unresolved-charge	B019.11
+Delta(1600)0	-	n pi0 pi0		unresolved-charge	B019.11
+Delta(1600)0	-	Delta(1232)+ pi-		unknown+CG	B019.22
+Delta(1600)0	-	Delta(1232)0 pi0		unknown+CG	B019.22
+Delta(1600)0	-	Delta(1232)- pi+		unknown+CG	B019.22
+Delta(1600)0	-	n gamma	0.00018	range	B019.25
+Delta(1600)-	-	n pi-	0.16	range	B019.1
+Delta(1600)-	-	p pi- pi-		unresolved-charge	B019.11
+Delta(1600)-	-	n pi0 pi-		unresolved-charge	B019.11
+Delta(1600)-	-	Delta(1232)0 pi-		unknown+CG	B019.22
+Delta(1600)-	-	Delta(1232)- pi0		unknown+CG	B019.22
+Delta(1620)++	-	p pi+	0.3	range	B082.1
+Delta(1620)++	-	Delta(1232)++ pi0		unknown+CG	B082.3
+Delta(1620)++	-	Delta(1232)+ pi+		unknown+CG	B082.3
+Delta(1620)+	-	p pi0	0.2	range+CG	B082.1
+Delta(1620)+	-	n pi+	0.1	range+CG	B082.1
+Delta(1620)+	-	Delta(1232)++ pi-		unknown+CG	B082.3
+Delta(1620)+	-	Delta(1232)+ pi0		unknown+CG	B082.3
+Delta(1620)+	-	Delta(1232)0 pi+		unknown+CG	B082.3
+Delta(1620)+	-	p gamma	0.00065	range	B082.7
+Delta(1620)0	-	p pi-	0.1	range+CG	B082.1
+Delta(1620)0	-	n pi0	0.2	range+CG	B082.1
+Delta(1620)0	-	Delta(1232)+ pi-		unknown+CG	B082.3
+Delta(1620)0	-	Delta(1232)0 pi0		unknown+CG	B082.3
+Delta(1620)0	-	Delta(1232)- pi+		unknown+CG	B082.3
+Delta(1620)0	-	n gamma	0.00065	range	B082.7
+Delta(1620)-	-	n pi-	0.3	range	B082.1
+Delta(1620)-	-	Delta(1232)0 pi-		unknown+CG	B082.3
+Delta(1620)-	-	Delta(1232)- pi0		unknown+CG	B082.3
+Delta(1700)++	-	p pi+		unknown	B010.1
+Delta(1700)++	-	Delta(1232)++ pi0		unknown+CG	B010.181
+Delta(1700)++	-	Delta(1232)+ pi+		unknown+CG	B010.181
+Delta(1700)++	-	N(1440)+ pi+	0.03	PDG	B010.188
+Delta(1700)++	-	N(1520)+ pi+	0.03	range	B010.11
+Delta(1700)++	-	N(1535)+ pi+	0.01	range	B010.186
+Delta(1700)+	-	p pi0		unknown+CG	B010.1
+Delta(1700)+	-	n pi+		unknown+CG	B010.1
+Delta(1700)+	-	Delta(1232)++ pi-		unknown+CG	B010.181
+Delta(1700)+	-	Delta(1232)+ pi0		unknown+CG	B010.181
+Delta(1700)+	-	Delta(1232)0 pi+		unknown+CG	B010.181
+Delta(1700)+	-	N(1440)+ pi0	0.02	PDG+CG	B010.188
+Delta(1700)+	-	N(1440)0 pi+	0.01	PDG+CG	B010.188
+Delta(1700)+	-	N(1520)+ pi0	0.02	range+CG	B010.11
+Delta(1700)+	-	N(1520)0 pi+	0.01	range+CG	B010.11
+Delta(1700)+	-	N(1535)+ pi0	0.00666666666667	range+CG	B010.186
+Delta(1700)+	-	N(1535)0 pi+	0.00333333333333	range+CG	B010.186
+Delta(1700)+	-	p gamma	0.0041	range	B010.185
+Delta(1700)0	-	p pi-		unknown+CG	B010.1
+Delta(1700)0	-	n pi0		unknown+CG	B010.1
+Delta(1700)0	-	Delta(1232)+ pi-		unknown+CG	B010.181
+Delta(1700)0	-	Delta(1232)0 pi0		unknown+CG	B010.181
+Delta(1700)0	-	Delta(1232)- pi+		unknown+CG	B010.181
+Delta(1700)0	-	N(1440)+ pi-	0.01	PDG+CG	B010.188
+Delta(1700)0	-	N(1440)0 pi0	0.02	PDG+CG	B010.188
+Delta(1700)0	-	N(1520)+ pi-	0.01	range+CG	B010.11
+Delta(1700)0	-	N(1520)0 pi0	0.02	range+CG	B010.11
+Delta(1700)0	-	N(1535)+ pi-	0.00333333333333	range+CG	B010.186
+Delta(1700)0	-	N(1535)0 pi0	0.00666666666667	range+CG	B010.186
+Delta(1700)0	-	n gamma	0.0041	range	B010.185
+Delta(1700)-	-	n pi-		unknown	B010.1
+Delta(1700)-	-	Delta(1232)0 pi-		unknown+CG	B010.181
+Delta(1700)-	-	Delta(1232)- pi0		unknown+CG	B010.181
+Delta(1700)-	-	N(1440)0 pi-	0.03	PDG	B010.188
+Delta(1700)-	-	N(1520)0 pi-	0.03	range	B010.11
+Delta(1700)-	-	N(1535)0 pi-	0.01	range	B010.186
+Delta(1900)++	-	p pi+	0.08	range	B030.1
+Delta(1900)++	-	Sigma+ K+		unknown	B030.2
+Delta(1900)++	-	Delta(1232)++ pi0	0.3	range+CG	B030.11
+Delta(1900)++	-	Delta(1232)+ pi+	0.2	range+CG	B030.11
+Delta(1900)++	-	p rho+	0.41	range	B030.8
+Delta(1900)++	-	N(1440)+ pi+	0.175	range	B030.14
+Delta(1900)++	-	N(1520)+ pi+	0.06	range	B030.15
+Delta(1900)+	-	p pi0	0.0533333333333	range+CG	B030.1
+Delta(1900)+	-	n pi+	0.0266666666667	range+CG	B030.1
+Delta(1900)+	-	Sigma+ K0		unknown+CG	B030.2
+Delta(1900)+	-	Sigma0 K+		unknown+CG	B030.2
+Delta(1900)+	-	Delta(1232)++ pi-	0.2	range+CG	B030.11
+Delta(1900)+	-	Delta(1232)+ pi0	0.0333333333333	range+CG	B030.11
+Delta(1900)+	-	Delta(1232)0 pi+	0.266666666667	range+CG	B030.11
+Delta(1900)+	-	p rho0	0.273333333333	range+CG	B030.8
+Delta(1900)+	-	n rho+	0.136666666667	range+CG	B030.8
+Delta(1900)+	-	N(1440)+ pi0	0.116666666667	range+CG	B030.14
+Delta(1900)+	-	N(1440)0 pi+	0.0583333333333	range+CG	B030.14
+Delta(1900)+	-	N(1520)+ pi0	0.04	range+CG	B030.15
+Delta(1900)+	-	N(1520)0 pi+	0.02	range+CG	B030.15
+Delta(1900)+	-	p gamma	0.00245	range	B030.5
+Delta(1900)0	-	p pi-	0.0266666666667	range+CG	B030.1
+Delta(1900)0	-	n pi0	0.0533333333333	range+CG	B030.1
+Delta(1900)0	-	Sigma0 K0		unknown+CG	B030.2
+Delta(1900)0	-	Sigma- K+		unknown+CG	B030.2
+Delta(1900)0	-	Delta(1232)+ pi-	0.266666666667	range+CG	B030.11
+Delta(1900)0	-	Delta(1232)0 pi0	0.0333333333333	range+CG	B030.11
+Delta(1900)0	-	Delta(1232)- pi+	0.2	range+CG	B030.11
+Delta(1900)0	-	p rho-	0.136666666667	range+CG	B030.8
+Delta(1900)0	-	n rho0	0.273333333333	range+CG	B030.8
+Delta(1900)0	-	N(1440)+ pi-	0.0583333333333	range+CG	B030.14
+Delta(1900)0	-	N(1440)0 pi0	0.116666666667	range+CG	B030.14
+Delta(1900)0	-	N(1520)+ pi-	0.02	range+CG	B030.15
+Delta(1900)0	-	N(1520)0 pi0	0.04	range+CG	B030.15
+Delta(1900)0	-	n gamma	0.00245	range	B030.5
+Delta(1900)-	-	n pi-	0.08	range	B030.1
+Delta(1900)-	-	Sigma- K0		unknown	B030.2
+Delta(1900)-	-	Delta(1232)0 pi-	0.2	range+CG	B030.11
+Delta(1900)-	-	Delta(1232)- pi0	0.3	range+CG	B030.11
+Delta(1900)-	-	n rho-	0.41	range	B030.8
+Delta(1900)-	-	N(1440)0 pi-	0.175	range	B030.14
+Delta(1900)-	-	N(1520)0 pi-	0.06	range	B030.15
+Delta(1905)++	-	p pi+	0.12	range	B011.1
+Delta(1905)++	-	Delta(1232)++ pi0	0.153	range+CG	B011.4
+Delta(1905)++	-	Delta(1232)+ pi+	0.102	range+CG	B011.4
+Delta(1905)++	-	p rho+	0.25	PDG	B011.186
+Delta(1905)++	-	N(1680)+ pi+	0.1	range	B011.13
+Delta(1905)++	-	Delta(1232)++ eta	0.04	range	B011.12
+Delta(1905)+	-	p pi0	0.08	range+CG	B011.1
+Delta(1905)+	-	n pi+	0.04	range+CG	B011.1
+Delta(1905)+	-	Delta(1232)++ pi-	0.102	range+CG	B011.4
+Delta(1905)+	-	Delta(1232)+ pi0	0.017	range+CG	B011.4
+Delta(1905)+	-	Delta(1232)0 pi+	0.136	range+CG	B011.4
+Delta(1905)+	-	p rho0	0.166666666667	PDG+CG	B011.186
+Delta(1905)+	-	n rho+	0.0833333333333	PDG+CG	B011.186
+Delta(1905)+	-	N(1680)+ pi0	0.0666666666667	range+CG	B011.13
+Delta(1905)+	-	N(1680)0 pi+	0.0333333333333	range+CG	B011.13
+Delta(1905)+	-	Delta(1232)+ eta	0.04	range	B011.12
+Delta(1905)+	-	p gamma	0.00024	range	B011.185
+Delta(1905)0	-	p pi-	0.04	range+CG	B011.1
+Delta(1905)0	-	n pi0	0.08	range+CG	B011.1
+Delta(1905)0	-	Delta(1232)+ pi-	0.136	range+CG	B011.4
+Delta(1905)0	-	Delta(1232)0 pi0	0.017	range+CG	B011.4
+Delta(1905)0	-	Delta(1232)- pi+	0.102	range+CG	B011.4
+Delta(1905)0	-	p rho-	0.0833333333333	PDG+CG	B011.186
+Delta(1905)0	-	n rho0	0.166666666667	PDG+CG	B011.186
+Delta(1905)0	-	N(1680)+ pi-	0.0333333333333	range+CG	B011.13
+Delta(1905)0	-	N(1680)0 pi0	0.0666666666667	range+CG	B011.13
+Delta(1905)0	-	Delta(1232)0 eta	0.04	range	B011.12
+Delta(1905)0	-	n gamma	0.00024	range	B011.185
+Delta(1905)-	-	n pi-	0.12	range	B011.1
+Delta(1905)-	-	Delta(1232)0 pi-	0.102	range+CG	B011.4
+Delta(1905)-	-	Delta(1232)- pi0	0.153	range+CG	B011.4
+Delta(1905)-	-	n rho-	0.25	PDG	B011.186
+Delta(1905)-	-	N(1680)0 pi-	0.1	range	B011.13
+Delta(1905)-	-	Delta(1232)- eta	0.04	range	B011.12
+Delta(1910)++	-	p pi+	0.2	range	B012.1
+Delta(1910)++	-	Sigma+ K+	0.09	range	B012.2
+Delta(1910)++	-	Delta(1232)++ pi0	0.3	range+CG	B012.181
+Delta(1910)++	-	Delta(1232)+ pi+	0.2	range+CG	B012.181
+Delta(1910)++	-	p rho+	0.1	PDG	B012.188
+Delta(1910)++	-	N(1440)+ pi+	0.24	range	B012.6
+Delta(1910)++	-	N(1535)+ pi+	0.04	PDG	B012.186
+Delta(1910)++	-	Delta(1232)++ eta	0.09	range	B012.8
+Delta(1910)+	-	p pi0	0.133333333333	range+CG	B012.1
+Delta(1910)+	-	n pi+	0.0666666666667	range+CG	B012.1
+Delta(1910)+	-	Sigma+ K0	0.03	range+CG	B012.2
+Delta(1910)+	-	Sigma0 K+	0.06	range+CG	B012.2
+Delta(1910)+	-	Delta(1232)++ pi-	0.2	range+CG	B012.181
+Delta(1910)+	-	Delta(1232)+ pi0	0.0333333333333	range+CG	B012.181
+Delta(1910)+	-	Delta(1232)0 pi+	0.266666666667	range+CG	B012.181
+Delta(1910)+	-	p rho0	0.0666666666667	PDG+CG	B012.188
+Delta(1910)+	-	n rho+	0.0333333333333	PDG+CG	B012.188
+Delta(1910)+	-	N(1440)+ pi0	0.16	range+CG	B012.6
+Delta(1910)+	-	N(1440)0 pi+	0.08	range+CG	B012.6
+Delta(1910)+	-	N(1535)+ pi0	0.0266666666667	PDG+CG	B012.186
+Delta(1910)+	-	N(1535)0 pi+	0.0133333333333	PDG+CG	B012.186
+Delta(1910)+	-	Delta(1232)+ eta	0.09	range	B012.8
+Delta(1910)+	-	p gamma	0.0001	range	B012.7
+Delta(1910)0	-	p pi-	0.0666666666667	range+CG	B012.1
+Delta(1910)0	-	n pi0	0.133333333333	range+CG	B012.1
+Delta(1910)0	-	Sigma0 K0	0.06	range+CG	B012.2
+Delta(1910)0	-	Sigma- K+	0.03	range+CG	B012.2
+Delta(1910)0	-	Delta(1232)+ pi-	0.266666666667	range+CG	B012.181
+Delta(1910)0	-	Delta(1232)0 pi0	0.0333333333333	range+CG	B012.181
+Delta(1910)0	-	Delta(1232)- pi+	0.2	range+CG	B012.181
+Delta(1910)0	-	p rho-	0.0333333333333	PDG+CG	B012.188
+Delta(1910)0	-	n rho0	0.0666666666667	PDG+CG	B012.188
+Delta(1910)0	-	N(1440)+ pi-	0.08	range+CG	B012.6
+Delta(1910)0	-	N(1440)0 pi0	0.16	range+CG	B012.6
+Delta(1910)0	-	N(1535)+ pi-	0.0133333333333	PDG+CG	B012.186
+Delta(1910)0	-	N(1535)0 pi0	0.0266666666667	PDG+CG	B012.186
+Delta(1910)0	-	Delta(1232)0 eta	0.09	range	B012.8
+Delta(1910)0	-	n gamma	0.0001	range	B012.7
+Delta(1910)-	-	n pi-	0.2	range	B012.1
+Delta(1910)-	-	Sigma- K0	0.09	range	B012.2
+Delta(1910)-	-	Delta(1232)0 pi-	0.2	range+CG	B012.181
+Delta(1910)-	-	Delta(1232)- pi0	0.3	range+CG	B012.181
+Delta(1910)-	-	n rho-	0.1	PDG	B012.188
+Delta(1910)-	-	N(1440)0 pi-	0.24	range	B012.6
+Delta(1910)-	-	N(1535)0 pi-	0.04	PDG	B012.186
+Delta(1910)-	-	Delta(1232)- eta	0.09	range	B012.8
+Delta(1920)++	-	p pi+	0.125	range	B117.1
+Delta(1920)++	-	Sigma+ K+	0.04	range	B117.2
+Delta(1920)++	-	Delta(1232)++ pi0	0.228	PDG+CG	B117.14
+Delta(1920)++	-	Delta(1232)+ pi+	0.152	PDG+CG	B117.14
+Delta(1920)++	-	p rho+	0.57	PDG	B117.15
+Delta(1920)++	-	N(1440)+ pi+	0.45	range	B117.4
+Delta(1920)++	-	p a_0(980)+		unknown	B117.9
+Delta(1920)++	-	Delta(1232)++ eta	0.11	range	B117.10
+Delta(1920)+	-	p pi0	0.0833333333333	range+CG	B117.1
+Delta(1920)+	-	n pi+	0.0416666666667	range+CG	B117.1
+Delta(1920)+	-	Sigma+ K0	0.0133333333333	range+CG	B117.2
+Delta(1920)+	-	Sigma0 K+	0.0266666666667	range+CG	B117.2
+Delta(1920)+	-	Delta(1232)++ pi-	0.152	PDG+CG	B117.14
+Delta(1920)+	-	Delta(1232)+ pi0	0.0253333333333	PDG+CG	B117.14
+Delta(1920)+	-	Delta(1232)0 pi+	0.202666666667	PDG+CG	B117.14
+Delta(1920)+	-	p rho0	0.38	PDG+CG	B117.15
+Delta(1920)+	-	n rho+	0.19	PDG+CG	B117.15
+Delta(1920)+	-	N(1440)+ pi0	0.3	range+CG	B117.4
+Delta(1920)+	-	N(1440)0 pi+	0.15	range+CG	B117.4
+Delta(1920)+	-	p a_0(980)0		unknown+CG	B117.9
+Delta(1920)+	-	n a_0(980)+		unknown+CG	B117.9
+Delta(1920)+	-	Delta(1232)+ eta	0.11	range	B117.10
+Delta(1920)+	-	p gamma	0.00425	range	B117.12
+Delta(1920)0	-	p pi-	0.0416666666667	range+CG	B117.1
+Delta(1920)0	-	n pi0	0.0833333333333	range+CG	B117.1
+Delta(1920)0	-	Sigma0 K0	0.0266666666667	range+CG	B117.2
+Delta(1920)0	-	Sigma- K+	0.0133333333333	range+CG	B117.2
+Delta(1920)0	-	Delta(1232)+ pi-	0.202666666667	PDG+CG	B117.14
+Delta(1920)0	-	Delta(1232)0 pi0	0.0253333333333	PDG+CG	B117.14
+Delta(1920)0	-	Delta(1232)- pi+	0.152	PDG+CG	B117.14
+Delta(1920)0	-	p rho-	0.19	PDG+CG	B117.15
+Delta(1920)0	-	n rho0	0.38	PDG+CG	B117.15
+Delta(1920)0	-	N(1440)+ pi-	0.15	range+CG	B117.4
+Delta(1920)0	-	N(1440)0 pi0	0.3	range+CG	B117.4
+Delta(1920)0	-	p a_0(980)-		unknown+CG	B117.9
+Delta(1920)0	-	n a_0(980)0		unknown+CG	B117.9
+Delta(1920)0	-	Delta(1232)0 eta	0.11	range	B117.10
+Delta(1920)0	-	n gamma	0.00425	range	B117.12
+Delta(1920)-	-	n pi-	0.125	range	B117.1
+Delta(1920)-	-	Sigma- K0	0.04	range	B117.2
+Delta(1920)-	-	Delta(1232)0 pi-	0.152	PDG+CG	B117.14
+Delta(1920)-	-	Delta(1232)- pi0	0.228	PDG+CG	B117.14
+Delta(1920)-	-	n rho-	0.57	PDG	B117.15
+Delta(1920)-	-	N(1440)0 pi-	0.45	range	B117.4
+Delta(1920)-	-	n a_0(980)-		unknown	B117.9
+Delta(1920)-	-	Delta(1232)- eta	0.11	range	B117.10
+Delta(1930)++	-	p pi+	0.1	range	B013.1
+Delta(1930)++	-	Delta(1232)++ pi0	0.198	PDG+CG	B013.186
+Delta(1930)++	-	Delta(1232)+ pi+	0.132	PDG+CG	B013.186
+Delta(1930)++	-	p rho+	0.33	PDG	B013.189
+Delta(1930)+	-	p pi0	0.0666666666667	range+CG	B013.1
+Delta(1930)+	-	n pi+	0.0333333333333	range+CG	B013.1
+Delta(1930)+	-	Delta(1232)++ pi-	0.132	PDG+CG	B013.186
+Delta(1930)+	-	Delta(1232)+ pi0	0.022	PDG+CG	B013.186
+Delta(1930)+	-	Delta(1232)0 pi+	0.176	PDG+CG	B013.186
+Delta(1930)+	-	p rho0	0.22	PDG+CG	B013.189
+Delta(1930)+	-	n rho+	0.11	PDG+CG	B013.189
+Delta(1930)+	-	p gamma	5e-05	range	B013.184
+Delta(1930)0	-	p pi-	0.0333333333333	range+CG	B013.1
+Delta(1930)0	-	n pi0	0.0666666666667	range+CG	B013.1
+Delta(1930)0	-	Delta(1232)+ pi-	0.176	PDG+CG	B013.186
+Delta(1930)0	-	Delta(1232)0 pi0	0.022	PDG+CG	B013.186
+Delta(1930)0	-	Delta(1232)- pi+	0.132	PDG+CG	B013.186
+Delta(1930)0	-	p rho-	0.11	PDG+CG	B013.189
+Delta(1930)0	-	n rho0	0.22	PDG+CG	B013.189
+Delta(1930)0	-	n gamma	5e-05	range	B013.184
+Delta(1930)-	-	n pi-	0.1	range	B013.1
+Delta(1930)-	-	Delta(1232)0 pi-	0.132	PDG+CG	B013.186
+Delta(1930)-	-	Delta(1232)- pi0	0.198	PDG+CG	B013.186
+Delta(1930)-	-	n rho-	0.33	PDG	B013.189
+Delta(1950)++	-	p pi+	0.4	range	B083.1
+Delta(1950)++	-	Sigma+ K+	0.004	range	B083.2
+Delta(1950)++	-	p pi+ pi0		unresolved-charge	B083.171
+Delta(1950)++	-	n pi+ pi+		unresolved-charge	B083.171
+Delta(1950)++	-	Delta(1232)++ pi0	0.024	PDG+CG	B083.187
+Delta(1950)++	-	Delta(1232)+ pi+	0.016	PDG+CG	B083.187
+Delta(1950)++	-	p rho+	0.1	PDG	B083.188
+Delta(1950)++	-	N(1680)+ pi+	0.06	range	B083.11
+Delta(1950)+	-	p pi0	0.266666666667	range+CG	B083.1
+Delta(1950)+	-	n pi+	0.133333333333	range+CG	B083.1
+Delta(1950)+	-	Sigma+ K0	0.00133333333333	range+CG	B083.2
+Delta(1950)+	-	Sigma0 K+	0.00266666666667	range+CG	B083.2
+Delta(1950)+	-	p pi+ pi-		unresolved-charge	B083.171
+Delta(1950)+	-	p pi0 pi0		unresolved-charge	B083.171
+Delta(1950)+	-	n pi+ pi0		unresolved-charge	B083.171
+Delta(1950)+	-	Delta(1232)++ pi-	0.016	PDG+CG	B083.187
+Delta(1950)+	-	Delta(1232)+ pi0	0.00266666666667	PDG+CG	B083.187
+Delta(1950)+	-	Delta(1232)0 pi+	0.0213333333333	PDG+CG	B083.187
+Delta(1950)+	-	p rho0	0.0666666666667	PDG+CG	B083.188
+Delta(1950)+	-	n rho+	0.0333333333333	PDG+CG	B083.188
+Delta(1950)+	-	N(1680)+ pi0	0.04	range+CG	B083.11
+Delta(1950)+	-	N(1680)0 pi+	0.02	range+CG	B083.11
+Delta(1950)+	-	p gamma	0.001	range	B083.185
+Delta(1950)0	-	p pi-	0.133333333333	range+CG	B083.1
+Delta(1950)0	-	n pi0	0.266666666667	range+CG	B083.1
+Delta(1950)0	-	Sigma0 K0	0.00266666666667	range+CG	B083.2
+Delta(1950)0	-	Sigma- K+	0.00133333333333	range+CG	B083.2
+Delta(1950)0	-	p pi0 pi-		unresolved-charge	B083.171
+Delta(1950)0	-	n pi+ pi-		unresolved-charge	B083.171
+Delta(1950)0	-	n pi0 pi0		unresolved-charge	B083.171
+Delta(1950)0	-	Delta(1232)+ pi-	0.0213333333333	PDG+CG	B083.187
+Delta(1950)0	-	Delta(1232)0 pi0	0.00266666666667	PDG+CG	B083.187
+Delta(1950)0	-	Delta(1232)- pi+	0.016	PDG+CG	B083.187
+Delta(1950)0	-	p rho-	0.0333333333333	PDG+CG	B083.188
+Delta(1950)0	-	n rho0	0.0666666666667	PDG+CG	B083.188
+Delta(1950)0	-	N(1680)+ pi-	0.02	range+CG	B083.11
+Delta(1950)0	-	N(1680)0 pi0	0.04	range+CG	B083.11
+Delta(1950)0	-	n gamma	0.001	range	B083.185
+Delta(1950)-	-	n pi-	0.4	range	B083.1
+Delta(1950)-	-	Sigma- K0	0.004	range	B083.2
+Delta(1950)-	-	p pi- pi-		unresolved-charge	B083.171
+Delta(1950)-	-	n pi0 pi-		unresolved-charge	B083.171
+Delta(1950)-	-	Delta(1232)0 pi-	0.016	PDG+CG	B083.187
+Delta(1950)-	-	Delta(1232)- pi0	0.024	PDG+CG	B083.187
+Delta(1950)-	-	n rho-	0.1	PDG	B083.188
+Delta(1950)-	-	N(1680)0 pi-	0.06	range	B083.11
+Delta(2200)++	-	p pi+	0.05	range	B135.1
+Delta(2200)++	-	Sigma+ K+	0.04	range	B135.3
+Delta(2200)++	-	Delta(1232)++ pi0	0.42	PDG+CG	B135.4
+Delta(2200)++	-	Delta(1232)+ pi+	0.28	PDG+CG	B135.4
+Delta(2200)++	-	Delta(1232)++ eta		unknown	B135.6
+Delta(2200)+	-	p pi0	0.0333333333333	range+CG	B135.1
+Delta(2200)+	-	n pi+	0.0166666666667	range+CG	B135.1
+Delta(2200)+	-	Sigma+ K0	0.0133333333333	range+CG	B135.3
+Delta(2200)+	-	Sigma0 K+	0.0266666666667	range+CG	B135.3
+Delta(2200)+	-	Delta(1232)++ pi-	0.28	PDG+CG	B135.4
+Delta(2200)+	-	Delta(1232)+ pi0	0.0466666666667	PDG+CG	B135.4
+Delta(2200)+	-	Delta(1232)0 pi+	0.373333333333	PDG+CG	B135.4
+Delta(2200)+	-	Delta(1232)+ eta		unknown	B135.6
+Delta(2200)0	-	p pi-	0.0166666666667	range+CG	B135.1
+Delta(2200)0	-	n pi0	0.0333333333333	range+CG	B135.1
+Delta(2200)0	-	Sigma0 K0	0.0266666666667	range+CG	B135.3
+Delta(2200)0	-	Sigma- K+	0.0133333333333	range+CG	B135.3
+Delta(2200)0	-	Delta(1232)+ pi-	0.373333333333	PDG+CG	B135.4
+Delta(2200)0	-	Delta(1232)0 pi0	0.0466666666667	PDG+CG	B135.4
+Delta(2200)0	-	Delta(1232)- pi+	0.28	PDG+CG	B135.4
+Delta(2200)0	-	Delta(1232)0 eta		unknown	B135.6
+Delta(2200)-	-	n pi-	0.05	range	B135.1
+Delta(2200)-	-	Sigma- K0	0.04	range	B135.3
+Delta(2200)-	-	Delta(1232)0 pi-	0.28	PDG+CG	B135.4
+Delta(2200)-	-	Delta(1232)- pi0	0.42	PDG+CG	B135.4
+Delta(2200)-	-	Delta(1232)- eta		unknown	B135.6
+Delta(2420)++	-	p pi+	0.075	range	B084.1
+Delta(2420)+	-	p pi0	0.05	range+CG	B084.1
+Delta(2420)+	-	n pi+	0.025	range+CG	B084.1
+Delta(2420)0	-	p pi-	0.025	range+CG	B084.1
+Delta(2420)0	-	n pi0	0.05	range+CG	B084.1
+Delta(2420)-	-	n pi-	0.075	range	B084.1
+Lambda0	-	p pi-	0.641069339072	PDG	S018.1
+Lambda0	-	n pi0	0.358779948025	PDG	S018.2
+Lambda0	-	n gamma	0.000832	PDG	S018.6
+Lambda0	-	p pi- gamma	0.000846211527575	PDG	S018.5
+Lambda0	-	p e- nubar_e	0.000834350671695	PDG	S018.4
+Lambda0	-	p mu- nubar_mu	0.000150712903291	PDG	S018.3
+Lambda(1405)0	-	Sigma+ pi-	0.333333333333	nominal+CG	B037.1
+Lambda(1405)0	-	Sigma0 pi0	0.333333333333	nominal+CG	B037.1
+Lambda(1405)0	-	Sigma- pi+	0.333333333333	nominal+CG	B037.1
+Lambda(1520)0	-	p K-	0.225	PDG+CG	B038.1
+Lambda(1520)0	-	n Kbar0	0.225	PDG+CG	B038.1
+Lambda(1520)0	-	Sigma+ pi-	0.14	PDG+CG	B038.2
+Lambda(1520)0	-	Sigma0 pi0	0.14	PDG+CG	B038.2
+Lambda(1520)0	-	Sigma- pi+	0.14	PDG+CG	B038.2
+Lambda(1520)0	-	Lambda0 pi+ pi-		unresolved-charge	B038.3
+Lambda(1520)0	-	Lambda0 pi0 pi0		unresolved-charge	B038.3
+Lambda(1520)0	-	Sigma(1385)0 pi0	0.041	PDG	B038.7
+Lambda(1520)0	-	Sigma+ pi0 pi-		unresolved-charge	B038.6
+Lambda(1520)0	-	Sigma0 pi+ pi-		unresolved-charge	B038.6
+Lambda(1520)0	-	Sigma- pi+ pi0		unresolved-charge	B038.6
+Lambda(1520)0	-	Lambda0 gamma	0.0085	PDG	B038.4
+Lambda(1520)0	-	Sigma0 gamma	0.02	PDG	B038.5
+Lambda(1600)0	-	p K-		unknown+CG	B101.1
+Lambda(1600)0	-	n Kbar0		unknown+CG	B101.1
+Lambda(1600)0	-	Sigma+ pi-		unknown+CG	B101.2
+Lambda(1600)0	-	Sigma0 pi0		unknown+CG	B101.2
+Lambda(1600)0	-	Sigma- pi+		unknown+CG	B101.2
+Lambda(1600)0	-	Lambda0 sigma	0.19	PDG	B101.5
+Lambda(1600)0	-	Sigma(1385)+ pi-	0.03	PDG+CG	B101.3
+Lambda(1600)0	-	Sigma(1385)0 pi0	0.03	PDG+CG	B101.3
+Lambda(1600)0	-	Sigma(1385)- pi+	0.03	PDG+CG	B101.3
+Lambda(1670)0	-	p K-		unknown+CG	B040.1
+Lambda(1670)0	-	n Kbar0		unknown+CG	B040.1
+Lambda(1670)0	-	Sigma+ pi-		unknown+CG	B040.3
+Lambda(1670)0	-	Sigma0 pi0		unknown+CG	B040.3
+Lambda(1670)0	-	Sigma- pi+		unknown+CG	B040.3
+Lambda(1670)0	-	Lambda0 eta		unknown	B040.2
+Lambda(1670)0	-	Sigma(1385)+ pi-	0.02	PDG+CG	B040.4
+Lambda(1670)0	-	Sigma(1385)0 pi0	0.02	PDG+CG	B040.4
+Lambda(1670)0	-	Sigma(1385)- pi+	0.02	PDG+CG	B040.4
+Lambda(1670)0	-	Lambda0 sigma	0.2	PDG	B040.10
+Lambda(1690)0	-	p K-		unknown+CG	B055.1
+Lambda(1690)0	-	n Kbar0		unknown+CG	B055.1
+Lambda(1690)0	-	Sigma+ pi-		unknown+CG	B055.2
+Lambda(1690)0	-	Sigma0 pi0		unknown+CG	B055.2
+Lambda(1690)0	-	Sigma- pi+		unknown+CG	B055.2
+Lambda(1690)0	-	Lambda0 sigma	0.05	PDG	B055.14
+Lambda(1690)0	-	Lambda0 pi+ pi-		unresolved-charge	B055.3
+Lambda(1690)0	-	Lambda0 pi0 pi0		unresolved-charge	B055.3
+Lambda(1690)0	-	Sigma+ pi0 pi-		unresolved-charge	B055.4
+Lambda(1690)0	-	Sigma0 pi+ pi-		unresolved-charge	B055.4
+Lambda(1690)0	-	Sigma- pi+ pi0		unresolved-charge	B055.4
+Lambda(1690)0	-	Sigma(1385)+ pi-	0.03	PDG+CG	B055.5
+Lambda(1690)0	-	Sigma(1385)0 pi0	0.03	PDG+CG	B055.5
+Lambda(1690)0	-	Sigma(1385)- pi+	0.03	PDG+CG	B055.5
+Lambda(1800)0	-	p K-		unknown+CG	B036.1
+Lambda(1800)0	-	n Kbar0		unknown+CG	B036.1
+Lambda(1800)0	-	Sigma+ pi-	0.09	PDG+CG	B036.2
+Lambda(1800)0	-	Sigma0 pi0	0.09	PDG+CG	B036.2
+Lambda(1800)0	-	Sigma- pi+	0.09	PDG+CG	B036.2
+Lambda(1800)0	-	Lambda0 sigma	0.15	PDG	B036.8
+Lambda(1800)0	-	Sigma(1385)+ pi-	0.03	PDG+CG	B036.3
+Lambda(1800)0	-	Sigma(1385)0 pi0	0.03	PDG+CG	B036.3
+Lambda(1800)0	-	Sigma(1385)- pi+	0.03	PDG+CG	B036.3
+Lambda(1800)0	-	Lambda0 eta	0.00055	range	B036.7
+Lambda(1810)0	-	p K-	0.001	range+CG	B077.1
+Lambda(1810)0	-	n Kbar0	0.001	range+CG	B077.1
+Lambda(1810)0	-	Sigma+ pi-	0.0533333333333	PDG+CG	B077.2
+Lambda(1810)0	-	Sigma0 pi0	0.0533333333333	PDG+CG	B077.2
+Lambda(1810)0	-	Sigma- pi+	0.0533333333333	PDG+CG	B077.2
+Lambda(1810)0	-	Sigma(1385)+ pi-	0.133333333333	PDG+CG	B077.3
+Lambda(1810)0	-	Sigma(1385)0 pi0	0.133333333333	PDG+CG	B077.3
+Lambda(1810)0	-	Sigma(1385)- pi+	0.133333333333	PDG+CG	B077.3
+Lambda(1820)0	-	p K-		unknown+CG	B039.1
+Lambda(1820)0	-	n Kbar0		unknown+CG	B039.1
+Lambda(1820)0	-	Sigma+ pi-		unknown+CG	B039.2
+Lambda(1820)0	-	Sigma0 pi0		unknown+CG	B039.2
+Lambda(1820)0	-	Sigma- pi+		unknown+CG	B039.2
+Lambda(1820)0	-	Sigma(1385)+ pi-		unknown+CG	B039.7
+Lambda(1820)0	-	Sigma(1385)0 pi0		unknown+CG	B039.7
+Lambda(1820)0	-	Sigma(1385)- pi+		unknown+CG	B039.7
+Lambda(1830)0	-	p K-	0.0003	range+CG	B056.1
+Lambda(1830)0	-	n Kbar0	0.0003	range+CG	B056.1
+Lambda(1830)0	-	Sigma+ pi-		unknown+CG	B056.2
+Lambda(1830)0	-	Sigma0 pi0		unknown+CG	B056.2
+Lambda(1830)0	-	Sigma- pi+		unknown+CG	B056.2
+Lambda(1830)0	-	Sigma(1385)+ pi-	0.134933333333	PDG+CG	B056.5
+Lambda(1830)0	-	Sigma(1385)0 pi0	0.134933333333	PDG+CG	B056.5
+Lambda(1830)0	-	Sigma(1385)- pi+	0.134933333333	PDG+CG	B056.5
+Lambda(1890)0	-	p K-	0.0015	range+CG	B060.1
+Lambda(1890)0	-	n Kbar0	0.0015	range+CG	B060.1
+Lambda(1890)0	-	Sigma+ pi-		unknown+CG	B060.2
+Lambda(1890)0	-	Sigma0 pi0		unknown+CG	B060.2
+Lambda(1890)0	-	Sigma- pi+		unknown+CG	B060.2
+Lambda(1890)0	-	Sigma(1385)+ pi-		unknown+CG	B060.8
+Lambda(1890)0	-	Sigma(1385)0 pi0		unknown+CG	B060.8
+Lambda(1890)0	-	Sigma(1385)- pi+		unknown+CG	B060.8
+Lambda(1890)0	-	p K^*(892)-		unknown+CG	B060.6
+Lambda(1890)0	-	n Kbar^*(892)0		unknown+CG	B060.6
+Lambda(2100)0	-	p K-		unknown+CG	B041.1
+Lambda(2100)0	-	n Kbar0		unknown+CG	B041.1
+Lambda(2100)0	-	Sigma+ pi-	0.0166666666667	PDG+CG	B041.2
+Lambda(2100)0	-	Sigma0 pi0	0.0166666666667	PDG+CG	B041.2
+Lambda(2100)0	-	Sigma- pi+	0.0166666666667	PDG+CG	B041.2
+Lambda(2100)0	-	Sigma(1385)+ pi-	0.00333333333333	PDG+CG	B041.11
+Lambda(2100)0	-	Sigma(1385)0 pi0	0.00333333333333	PDG+CG	B041.11
+Lambda(2100)0	-	Sigma(1385)- pi+	0.00333333333333	PDG+CG	B041.11
+Lambda(2100)0	-	p K^*(892)-		unknown+CG	B041.8
+Lambda(2100)0	-	n Kbar^*(892)0		unknown+CG	B041.8
+Lambda(2110)0	-	p K-		unknown+CG	B035.1
+Lambda(2110)0	-	n Kbar0		unknown+CG	B035.1
+Lambda(2110)0	-	Sigma+ pi-		unknown+CG	B035.2
+Lambda(2110)0	-	Sigma0 pi0		unknown+CG	B035.2
+Lambda(2110)0	-	Sigma- pi+		unknown+CG	B035.2
+Lambda(2110)0	-	Lambda0 omega		unknown	B035.3
+Lambda(2110)0	-	Sigma(1385)+ pi-		unknown+CG	B035.4
+Lambda(2110)0	-	Sigma(1385)0 pi0		unknown+CG	B035.4
+Lambda(2110)0	-	Sigma(1385)- pi+		unknown+CG	B035.4
+Lambda(2110)0	-	p K^*(892)-		unknown+CG	B035.5
+Lambda(2110)0	-	n Kbar^*(892)0		unknown+CG	B035.5
+Lambda(2350)0	-	p K-	0.06	PDG+CG	B042.1
+Lambda(2350)0	-	n Kbar0	0.06	PDG+CG	B042.1
+Lambda(2350)0	-	Sigma+ pi-	0.0333333333333	PDG+CG	B042.2
+Lambda(2350)0	-	Sigma0 pi0	0.0333333333333	PDG+CG	B042.2
+Lambda(2350)0	-	Sigma- pi+	0.0333333333333	PDG+CG	B042.2
+Sigma+	-	p pi0	0.51468367932	PDG	S019.1
+Sigma+	-	n pi+	0.484272520403	PDG	S019.2
+Sigma+	-	p gamma	0.00104380027686	PDG	S019.5
+Sigma+	-	n pi+ gamma	0.000450373443975	PDG	S019.3
+Sigma+	-	Lambda0 e+ nu_e	2.27156151258e-05	PDG	S019.4
+Sigma+	-	p mu+ mu-	1.09e-08	PDG	S019.9
+Sigma0	-	Lambda0 gamma	1	nominal	S021.1
+Sigma0	-	Lambda0 e+ e-		unknown	S021.2
+Sigma-	-	n pi-	0.998479070664	PDG	S020.1
+Sigma-	-	n pi- gamma	0.000459300372505	PDG	S020.2
+Sigma-	-	n e- nubar_e	0.0010174652368	PDG	S020.4
+Sigma-	-	n mu- nubar_mu	0.000446200124572	PDG	S020.3
+Sigma-	-	Lambda0 e- nubar_e	5.72639748799e-05	PDG	S020.5
+Sigma(1385)+	-	Lambda0 pi+	0.87	PDG	B043.1
+Sigma(1385)+	-	Sigma+ pi0	0.0585	PDG+CG	B043.2
+Sigma(1385)+	-	Sigma0 pi+	0.0585	PDG+CG	B043.2
+Sigma(1385)+	-	Sigma+ gamma	0.0069966	PDG	B043.6
+Sigma(1385)0	-	Lambda0 pi0	0.87	PDG	B043.1
+Sigma(1385)0	-	Sigma+ pi-	0.0585	PDG+CG	B043.2
+Sigma(1385)0	-	Sigma- pi+	0.0585	PDG+CG	B043.2
+Sigma(1385)0	-	Lambda0 gamma	0.0124540271418	PDG	B043.3
+Sigma(1385)-	-	Lambda0 pi-	0.87	PDG	B043.1
+Sigma(1385)-	-	Sigma0 pi-	0.0585	PDG+CG	B043.2
+Sigma(1385)-	-	Sigma- pi0	0.0585	PDG+CG	B043.2
+Sigma(1660)+	-	p Kbar0		unknown	B079.1
+Sigma(1660)+	-	Lambda0 pi+	0.35	PDG	B079.3
+Sigma(1660)+	-	Sigma+ pi0	0.185	PDG+CG	B079.2
+Sigma(1660)+	-	Sigma0 pi+	0.185	PDG+CG	B079.2
+Sigma(1660)+	-	Lambda(1405)0 pi+	0.04	PDG	B079.6
+Sigma(1660)0	-	p K-		unknown+CG	B079.1
+Sigma(1660)0	-	n Kbar0		unknown+CG	B079.1
+Sigma(1660)0	-	Lambda0 pi0	0.35	PDG	B079.3
+Sigma(1660)0	-	Sigma+ pi-	0.185	PDG+CG	B079.2
+Sigma(1660)0	-	Sigma- pi+	0.185	PDG+CG	B079.2
+Sigma(1660)0	-	Lambda(1405)0 pi0	0.04	PDG	B079.6
+Sigma(1660)-	-	n K-		unknown	B079.1
+Sigma(1660)-	-	Lambda0 pi-	0.35	PDG	B079.3
+Sigma(1660)-	-	Sigma0 pi-	0.185	PDG+CG	B079.2
+Sigma(1660)-	-	Sigma- pi0	0.185	PDG+CG	B079.2
+Sigma(1660)-	-	Lambda(1405)0 pi-	0.04	PDG	B079.6
+Sigma(1670)+	-	p Kbar0	0.0009	range	B044.1
+Sigma(1670)+	-	Lambda0 pi+		unknown	B044.2
+Sigma(1670)+	-	Sigma+ pi0		unknown+CG	B044.3
+Sigma(1670)+	-	Sigma0 pi+		unknown+CG	B044.3
+Sigma(1670)+	-	Sigma+ sigma	0.07	PDG	B044.62
+Sigma(1670)0	-	p K-	0.00045	range+CG	B044.1
+Sigma(1670)0	-	n Kbar0	0.00045	range+CG	B044.1
+Sigma(1670)0	-	Lambda0 pi0		unknown	B044.2
+Sigma(1670)0	-	Sigma+ pi-		unknown+CG	B044.3
+Sigma(1670)0	-	Sigma- pi+		unknown+CG	B044.3
+Sigma(1670)0	-	Sigma0 sigma	0.07	PDG	B044.62
+Sigma(1670)-	-	n K-	0.0009	range	B044.1
+Sigma(1670)-	-	Lambda0 pi-		unknown	B044.2
+Sigma(1670)-	-	Sigma0 pi-		unknown+CG	B044.3
+Sigma(1670)-	-	Sigma- pi0		unknown+CG	B044.3
+Sigma(1670)-	-	Sigma- sigma	0.07	PDG	B044.62
+Sigma(1750)+	-	p Kbar0	0.0009	range	B057.1
+Sigma(1750)+	-	Lambda0 pi+	0.14	PDG	B057.3
+Sigma(1750)+	-	Sigma+ pi0	0.08	PDG+CG	B057.4
+Sigma(1750)+	-	Sigma0 pi+	0.08	PDG+CG	B057.4
+Sigma(1750)+	-	Sigma+ eta		unknown	B057.2
+Sigma(1750)+	-	Lambda(1520)0 pi+	0.02	PDG	B057.6
+Sigma(1750)0	-	p K-	0.00045	range+CG	B057.1
+Sigma(1750)0	-	n Kbar0	0.00045	range+CG	B057.1
+Sigma(1750)0	-	Lambda0 pi0	0.14	PDG	B057.3
+Sigma(1750)0	-	Sigma+ pi-	0.08	PDG+CG	B057.4
+Sigma(1750)0	-	Sigma- pi+	0.08	PDG+CG	B057.4
+Sigma(1750)0	-	Sigma0 eta		unknown	B057.2
+Sigma(1750)0	-	Lambda(1520)0 pi0	0.02	PDG	B057.6
+Sigma(1750)-	-	n K-	0.0009	range	B057.1
+Sigma(1750)-	-	Lambda0 pi-	0.14	PDG	B057.3
+Sigma(1750)-	-	Sigma0 pi-	0.08	PDG+CG	B057.4
+Sigma(1750)-	-	Sigma- pi0	0.08	PDG+CG	B057.4
+Sigma(1750)-	-	Sigma- eta		unknown	B057.2
+Sigma(1750)-	-	Lambda(1520)0 pi-	0.02	PDG	B057.6
+Sigma(1775)+	-	p Kbar0		unknown	B045.1
+Sigma(1775)+	-	Lambda0 pi+		unknown	B045.2
+Sigma(1775)+	-	Sigma+ pi0		unknown+CG	B045.5
+Sigma(1775)+	-	Sigma0 pi+		unknown+CG	B045.5
+Sigma(1775)+	-	Sigma(1385)+ pi0		unknown+CG	B045.4
+Sigma(1775)+	-	Sigma(1385)0 pi+		unknown+CG	B045.4
+Sigma(1775)+	-	Lambda(1520)0 pi+		unknown	B045.3
+Sigma(1775)0	-	p K-		unknown+CG	B045.1
+Sigma(1775)0	-	n Kbar0		unknown+CG	B045.1
+Sigma(1775)0	-	Lambda0 pi0		unknown	B045.2
+Sigma(1775)0	-	Sigma+ pi-		unknown+CG	B045.5
+Sigma(1775)0	-	Sigma- pi+		unknown+CG	B045.5
+Sigma(1775)0	-	Sigma(1385)+ pi-		unknown+CG	B045.4
+Sigma(1775)0	-	Sigma(1385)- pi+		unknown+CG	B045.4
+Sigma(1775)0	-	Lambda(1520)0 pi0		unknown	B045.3
+Sigma(1775)-	-	n K-		unknown	B045.1
+Sigma(1775)-	-	Lambda0 pi-		unknown	B045.2
+Sigma(1775)-	-	Sigma0 pi-		unknown+CG	B045.5
+Sigma(1775)-	-	Sigma- pi0		unknown+CG	B045.5
+Sigma(1775)-	-	Sigma(1385)0 pi-		unknown+CG	B045.4
+Sigma(1775)-	-	Sigma(1385)- pi0		unknown+CG	B045.4
+Sigma(1775)-	-	Lambda(1520)0 pi-		unknown	B045.3
+Sigma(1910)+	-	p Kbar0		unknown	B098.1
+Sigma(1910)+	-	Lambda0 pi+	0.06	PDG	B098.2
+Sigma(1910)+	-	Sigma+ pi0	0.43	PDG+CG	B098.3
+Sigma(1910)+	-	Sigma0 pi+	0.43	PDG+CG	B098.3
+Sigma(1910)+	-	Sigma(1385)+ pi0		unknown+CG	B098.8
+Sigma(1910)+	-	Sigma(1385)0 pi+		unknown+CG	B098.8
+Sigma(1910)+	-	Lambda(1520)0 pi+		unknown	B098.181
+Sigma(1910)+	-	Delta(1232)++ K-	0.0225	PDG+CG	B098.182
+Sigma(1910)+	-	Delta(1232)+ Kbar0	0.0075	PDG+CG	B098.182
+Sigma(1910)+	-	p Kbar^*(892)0		unknown	B098.9
+Sigma(1910)0	-	p K-		unknown+CG	B098.1
+Sigma(1910)0	-	n Kbar0		unknown+CG	B098.1
+Sigma(1910)0	-	Lambda0 pi0	0.06	PDG	B098.2
+Sigma(1910)0	-	Sigma+ pi-	0.43	PDG+CG	B098.3
+Sigma(1910)0	-	Sigma- pi+	0.43	PDG+CG	B098.3
+Sigma(1910)0	-	Sigma(1385)+ pi-		unknown+CG	B098.8
+Sigma(1910)0	-	Sigma(1385)- pi+		unknown+CG	B098.8
+Sigma(1910)0	-	Lambda(1520)0 pi0		unknown	B098.181
+Sigma(1910)0	-	Delta(1232)+ K-	0.015	PDG+CG	B098.182
+Sigma(1910)0	-	Delta(1232)0 Kbar0	0.015	PDG+CG	B098.182
+Sigma(1910)0	-	p K^*(892)-		unknown+CG	B098.9
+Sigma(1910)0	-	n Kbar^*(892)0		unknown+CG	B098.9
+Sigma(1910)-	-	n K-		unknown	B098.1
+Sigma(1910)-	-	Lambda0 pi-	0.06	PDG	B098.2
+Sigma(1910)-	-	Sigma0 pi-	0.43	PDG+CG	B098.3
+Sigma(1910)-	-	Sigma- pi0	0.43	PDG+CG	B098.3
+Sigma(1910)-	-	Sigma(1385)0 pi-		unknown+CG	B098.8
+Sigma(1910)-	-	Sigma(1385)- pi0		unknown+CG	B098.8
+Sigma(1910)-	-	Lambda(1520)0 pi-		unknown	B098.181
+Sigma(1910)-	-	Delta(1232)0 K-	0.0075	PDG+CG	B098.182
+Sigma(1910)-	-	Delta(1232)- Kbar0	0.0225	PDG+CG	B098.182
+Sigma(1910)-	-	n K^*(892)-		unknown	B098.9
+Sigma(1915)+	-	p Kbar0	0.001	range	B046.1
+Sigma(1915)+	-	Lambda0 pi+	0.06	PDG	B046.2
+Sigma(1915)+	-	Sigma+ pi0	0.05	PDG+CG	B046.3
+Sigma(1915)+	-	Sigma0 pi+	0.05	PDG+CG	B046.3
+Sigma(1915)+	-	Sigma(1385)+ pi0	0.01	PDG+CG	B046.4
+Sigma(1915)+	-	Sigma(1385)0 pi+	0.01	PDG+CG	B046.4
+Sigma(1915)+	-	Lambda(1520)0 pi+	0.08	PDG	B046.190
+Sigma(1915)+	-	p Kbar^*(892)0	0.05	PDG	B046.183
+Sigma(1915)+	-	Delta(1232)++ K-	0.12	PDG+CG	B046.188
+Sigma(1915)+	-	Delta(1232)+ Kbar0	0.04	PDG+CG	B046.188
+Sigma(1915)0	-	p K-	0.0005	range+CG	B046.1
+Sigma(1915)0	-	n Kbar0	0.0005	range+CG	B046.1
+Sigma(1915)0	-	Lambda0 pi0	0.06	PDG	B046.2
+Sigma(1915)0	-	Sigma+ pi-	0.05	PDG+CG	B046.3
+Sigma(1915)0	-	Sigma- pi+	0.05	PDG+CG	B046.3
+Sigma(1915)0	-	Sigma(1385)+ pi-	0.01	PDG+CG	B046.4
+Sigma(1915)0	-	Sigma(1385)- pi+	0.01	PDG+CG	B046.4
+Sigma(1915)0	-	Lambda(1520)0 pi0	0.08	PDG	B046.190
+Sigma(1915)0	-	p K^*(892)-	0.025	PDG+CG	B046.183
+Sigma(1915)0	-	n Kbar^*(892)0	0.025	PDG+CG	B046.183
+Sigma(1915)0	-	Delta(1232)+ K-	0.08	PDG+CG	B046.188
+Sigma(1915)0	-	Delta(1232)0 Kbar0	0.08	PDG+CG	B046.188
+Sigma(1915)-	-	n K-	0.001	range	B046.1
+Sigma(1915)-	-	Lambda0 pi-	0.06	PDG	B046.2
+Sigma(1915)-	-	Sigma0 pi-	0.05	PDG+CG	B046.3
+Sigma(1915)-	-	Sigma- pi0	0.05	PDG+CG	B046.3
+Sigma(1915)-	-	Sigma(1385)0 pi-	0.01	PDG+CG	B046.4
+Sigma(1915)-	-	Sigma(1385)- pi0	0.01	PDG+CG	B046.4
+Sigma(1915)-	-	Lambda(1520)0 pi-	0.08	PDG	B046.190
+Sigma(1915)-	-	n K^*(892)-	0.05	PDG	B046.183
+Sigma(1915)-	-	Delta(1232)0 K-	0.04	PDG+CG	B046.188
+Sigma(1915)-	-	Delta(1232)- Kbar0	0.12	PDG+CG	B046.188
+Sigma(2030)+	-	p Kbar0		unknown	B047.1
+Sigma(2030)+	-	Lambda0 pi+		unknown	B047.2
+Sigma(2030)+	-	Sigma+ pi0		unknown+CG	B047.3
+Sigma(2030)+	-	Sigma0 pi+		unknown+CG	B047.3
+Sigma(2030)+	-	Sigma(1385)+ pi0		unknown+CG	B047.10
+Sigma(2030)+	-	Sigma(1385)0 pi+		unknown+CG	B047.10
+Sigma(2030)+	-	Lambda(1520)0 pi+		unknown	B047.181
+Sigma(2030)+	-	Delta(1232)++ K-		unknown+CG	B047.182
+Sigma(2030)+	-	Delta(1232)+ Kbar0		unknown+CG	B047.182
+Sigma(2030)+	-	p Kbar^*(892)0	0.14	PDG	B047.12
+Sigma(2030)0	-	p K-		unknown+CG	B047.1
+Sigma(2030)0	-	n Kbar0		unknown+CG	B047.1
+Sigma(2030)0	-	Lambda0 pi0		unknown	B047.2
+Sigma(2030)0	-	Sigma+ pi-		unknown+CG	B047.3
+Sigma(2030)0	-	Sigma- pi+		unknown+CG	B047.3
+Sigma(2030)0	-	Sigma(1385)+ pi-		unknown+CG	B047.10
+Sigma(2030)0	-	Sigma(1385)- pi+		unknown+CG	B047.10
+Sigma(2030)0	-	Lambda(1520)0 pi0		unknown	B047.181
+Sigma(2030)0	-	Delta(1232)+ K-		unknown+CG	B047.182
+Sigma(2030)0	-	Delta(1232)0 Kbar0		unknown+CG	B047.182
+Sigma(2030)0	-	p K^*(892)-	0.07	PDG+CG	B047.12
+Sigma(2030)0	-	n Kbar^*(892)0	0.07	PDG+CG	B047.12
+Sigma(2030)-	-	n K-		unknown	B047.1
+Sigma(2030)-	-	Lambda0 pi-		unknown	B047.2
+Sigma(2030)-	-	Sigma0 pi-		unknown+CG	B047.3
+Sigma(2030)-	-	Sigma- pi0		unknown+CG	B047.3
+Sigma(2030)-	-	Sigma(1385)0 pi-		unknown+CG	B047.10
+Sigma(2030)-	-	Sigma(1385)- pi0		unknown+CG	B047.10
+Sigma(2030)-	-	Lambda(1520)0 pi-		unknown	B047.181
+Sigma(2030)-	-	Delta(1232)0 K-		unknown+CG	B047.182
+Sigma(2030)-	-	Delta(1232)- Kbar0		unknown+CG	B047.182
+Sigma(2030)-	-	n K^*(892)-	0.14	PDG	B047.12
+Xi0	-	Lambda0 pi0	0.995174278148	PDG	S023.1
+Xi0	-	Lambda0 gamma	0.00123861631635	PDG	S023.9
+Xi0	-	Lambda0 e+ e-	7.6e-06	PDG	S023.12
+Xi0	-	Sigma0 gamma	0.00333270685522	PDG	S023.10
+Xi0	-	Sigma+ e- nubar_e	0.000252071220207	PDG	S023.4
+Xi0	-	Sigma+ mu- nubar_mu	2.32746012363e-06	PDG	S023.6
+Xi-	-	Lambda0 pi-	0.998872863447	PDG	S022.1
+Xi-	-	Sigma- gamma	0.000127264817048	PDG	S022.9
+Xi-	-	Lambda0 e- nubar_e	0.000563364294984	PDG	S022.2
+Xi-	-	Lambda0 mu- nubar_mu	0.000349605502206	PDG	S022.4
+Xi-	-	Sigma0 e- nubar_e	8.69019391199e-05	PDG	S022.5
+Xi(1530)0	-	Xi0 pi0	0.333333333333	nominal+CG	B049.1
+Xi(1530)0	-	Xi- pi+	0.666666666667	nominal+CG	B049.1
+Xi(1530)-	-	Xi0 pi-	0.666666666667	nominal+CG	B049.1
+Xi(1530)-	-	Xi- pi0	0.333333333333	nominal+CG	B049.1
+Xi(1690)0	-	Lambda0 Kbar0		unknown	B105.2
+Xi(1690)0	-	Sigma+ K-		unknown	B105.1
+Xi(1690)0	-	Xi0 pi0		unknown+CG	B105.3
+Xi(1690)0	-	Xi- pi+		unknown+CG	B105.3
+Xi(1690)-	-	Lambda0 K-		unknown	B105.2
+Xi(1690)-	-	Sigma0 K-		unknown	B105.1
+Xi(1690)-	-	Xi0 pi-		unknown+CG	B105.3
+Xi(1690)-	-	Xi- pi0		unknown+CG	B105.3
+Xi(1820)0	-	Lambda0 Kbar0		unknown	B050.1
+Xi(1820)0	-	Sigma+ K-		unknown+CG	B050.3
+Xi(1820)0	-	Sigma0 Kbar0		unknown+CG	B050.3
+Xi(1820)0	-	Xi0 pi0		unknown+CG	B050.2
+Xi(1820)0	-	Xi- pi+		unknown+CG	B050.2
+Xi(1820)0	-	Xi(1530)0 pi0		unknown+CG	B050.4
+Xi(1820)0	-	Xi(1530)- pi+		unknown+CG	B050.4
+Xi(1820)-	-	Lambda0 K-		unknown	B050.1
+Xi(1820)-	-	Sigma0 K-		unknown+CG	B050.3
+Xi(1820)-	-	Sigma- Kbar0		unknown+CG	B050.3
+Xi(1820)-	-	Xi0 pi-		unknown+CG	B050.2
+Xi(1820)-	-	Xi- pi0		unknown+CG	B050.2
+Xi(1820)-	-	Xi(1530)0 pi-		unknown+CG	B050.4
+Xi(1820)-	-	Xi(1530)- pi0		unknown+CG	B050.4
+Xi(1950)0	-	Lambda0 Kbar0		unknown	B052.7
+Xi(1950)0	-	Xi0 pi0		unknown+CG	B052.1
+Xi(1950)0	-	Xi- pi+		unknown+CG	B052.1
+Xi(1950)-	-	Lambda0 K-		unknown	B052.7
+Xi(1950)-	-	Xi0 pi-		unknown+CG	B052.1
+Xi(1950)-	-	Xi- pi0		unknown+CG	B052.1
+Xi(2030)0	-	Lambda0 Kbar0	0.2	PDG	B068.2
+Xi(2030)0	-	Sigma+ K-	0.533333333333	PDG+CG	B068.3
+Xi(2030)0	-	Sigma0 Kbar0	0.266666666667	PDG+CG	B068.3
+Xi(2030)0	-	Xi0 pi0		unknown+CG	B068.1
+Xi(2030)0	-	Xi- pi+		unknown+CG	B068.1
+Xi(2030)0	-	Xi(1530)0 pi0		unknown+CG	B068.4
+Xi(2030)0	-	Xi(1530)- pi+		unknown+CG	B068.4
+Xi(2030)0	-	Xi0 pi+ pi-		unresolved-charge	B068.5
+Xi(2030)0	-	Xi0 pi0 pi0		unresolved-charge	B068.5
+Xi(2030)0	-	Xi- pi+ pi0		unresolved-charge	B068.5
+Xi(2030)0	-	Lambda0 K- pi+		unresolved-charge	B068.6
+Xi(2030)0	-	Lambda0 Kbar0 pi0		unresolved-charge	B068.6
+Xi(2030)0	-	Sigma+ K- pi0		unresolved-charge	B068.7
+Xi(2030)0	-	Sigma+ Kbar0 pi-		unresolved-charge	B068.7
+Xi(2030)0	-	Sigma0 K- pi+		unresolved-charge	B068.7
+Xi(2030)0	-	Sigma0 Kbar0 pi0		unresolved-charge	B068.7
+Xi(2030)0	-	Sigma- Kbar0 pi+		unresolved-charge	B068.7
+Xi(2030)-	-	Lambda0 K-	0.2	PDG	B068.2
+Xi(2030)-	-	Sigma0 K-	0.266666666667	PDG+CG	B068.3
+Xi(2030)-	-	Sigma- Kbar0	0.533333333333	PDG+CG	B068.3
+Xi(2030)-	-	Xi0 pi-		unknown+CG	B068.1
+Xi(2030)-	-	Xi- pi0		unknown+CG	B068.1
+Xi(2030)-	-	Xi(1530)0 pi-		unknown+CG	B068.4
+Xi(2030)-	-	Xi(1530)- pi0		unknown+CG	B068.4
+Xi(2030)-	-	Xi0 pi0 pi-		unresolved-charge	B068.5
+Xi(2030)-	-	Xi- pi+ pi-		unresolved-charge	B068.5
+Xi(2030)-	-	Xi- pi0 pi0		unresolved-charge	B068.5
+Xi(2030)-	-	Lambda0 K- pi0		unresolved-charge	B068.6
+Xi(2030)-	-	Lambda0 Kbar0 pi-		unresolved-charge	B068.6
+Xi(2030)-	-	Sigma+ K- pi-		unresolved-charge	B068.7
+Xi(2030)-	-	Sigma0 K- pi0		unresolved-charge	B068.7
+Xi(2030)-	-	Sigma0 Kbar0 pi-		unresolved-charge	B068.7
+Xi(2030)-	-	Sigma- K- pi+		unresolved-charge	B068.7
+Xi(2030)-	-	Sigma- Kbar0 pi0		unresolved-charge	B068.7
+Omega-	-	Lambda0 K-	0.676567251462	PDG	S024.1
+Omega-	-	Xi0 pi-	0.243264904095	PDG	S024.2
+Omega-	-	Xi- pi0	0.085465408805	PDG	S024.3
+Omega-	-	Xi- pi+ pi-	0.000374	PDG	S024.8
+Omega-	-	Xi0 e- nubar_e	0.0056	PDG	S024.7
+Omega(2012)-	-	Xi0 K-	0.336	PDG	B179.1
+Omega(2012)-	-	Xi- Kbar0	0.28	PDG	B179.3
+Omega(2012)-	-	Xi- pi+ K-		unknown	B179.7
+Omega(2250)-	-	Xi- pi+ K-		unknown	B141.1
+Omega(2250)-	-	Xi(1530)0 K-		unknown	B141.2
+pi+	-	mu+ nu_mu	0.999877	PDG	S008.1
+pi+	-	e+ nu_e	0.000123	PDG	S008.2
+pi-	-	mu- nubar_mu	0.999877	PDG	S008.1
+pi-	-	e- nubar_e	0.000123	PDG	S008.2
+pi0	-	gamma gamma	0.988231220054	PDG	S009.1
+pi0	-	e- e+ gamma	0.011735379298	PDG	S009.2
+K+	-	mu+ nu_mu	0.635602642292	PDG	S010.1
+K+	-	pi+ pi0	0.206704976941	PDG	S010.2
+K+	-	pi+ pi+ pi-	0.0558347733898	PDG	S010.3
+K+	-	pi0 e+ nu_e	0.0507189845565	PDG	S010.6
+K+	-	pi0 mu+ nu_mu	0.0335166443316	PDG	S010.5
+K+	-	pi+ pi0 pi0	0.0175964856496	PDG	S010.4
+K-	-	mu- nubar_mu	0.635602642292	PDG	S010.1
+K-	-	pi- pi0	0.206704976941	PDG	S010.2
+K-	-	pi- pi- pi+	0.0558347733898	PDG	S010.3
+K-	-	pi0 e- nubar_e	0.0507189845565	PDG	S010.6
+K-	-	pi0 mu- nubar_mu	0.0335166443316	PDG	S010.5
+K-	-	pi- pi0 pi0	0.0175964856496	PDG	S010.4
+K0	K_S	pi+ pi-	0.691951269779	PDG	S012.1
+K0	K_S	pi0 pi0	0.306878501661	PDG	S012.2
+K0	K_L	pi- e+ nu_e	0.202769583002	PDG	S013.4
+K0	K_L	pi+ e- nubar_e	0.202769583002	PDG	S013.4
+K0	K_L	pi0 pi0 pi0	0.195176156484	PDG	S013.1
+K0	K_L	pi- mu+ nu_mu	0.135219248901	PDG	S013.3
+K0	K_L	pi+ mu- nubar_mu	0.135219248901	PDG	S013.3
+K0	K_L	pi+ pi- pi0	0.125389223574	PDG	S013.2
+Kbar0	K_S	pi+ pi-	0.691951269779	PDG	S012.1
+Kbar0	K_S	pi0 pi0	0.306878501661	PDG	S012.2
+Kbar0	K_L	pi- e+ nu_e	0.202769583002	PDG	S013.4
+Kbar0	K_L	pi+ e- nubar_e	0.202769583002	PDG	S013.4
+Kbar0	K_L	pi0 pi0 pi0	0.195176156484	PDG	S013.1
+Kbar0	K_L	pi- mu+ nu_mu	0.135219248901	PDG	S013.3
+Kbar0	K_L	pi+ mu- nubar_mu	0.135219248901	PDG	S013.3
+Kbar0	K_L	pi+ pi- pi0	0.125389223574	PDG	S013.2
+eta	-	gamma gamma	0.39360724445	PDG	S014.1
+eta	-	pi0 pi0 pi0	0.325639064611	PDG	S014.2
+eta	-	pi+ pi- pi0	0.230197173941	PDG	S014.3
+eta	-	pi+ pi- gamma	0.0427698020249	PDG	S014.4
+eta^'	-	eta pi+ pi-	0.42468579705	PDG	M002.1
+eta^'	-	eta pi0 pi0	0.223713068935	PDG	M002.2
+eta^'	-	rho0 gamma	0.29480983349	PDG	M002.9
+eta^'	-	omega gamma	0.0251899584077	PDG	M002.7
+eta^'	-	gamma gamma	0.023067996182	PDG	M002.6
+rho+	-	pi+ pi0	1	nominal	M009.11
+rho+	-	pi+ gamma	0.000449955161101	PDG	M009.3
+rho-	-	pi- pi0	1	nominal	M009.11
+rho-	-	pi- gamma	0.000449955161101	PDG	M009.3
+rho0	-	pi+ pi-	1	nominal	M009.12
+rho0	-	pi0 gamma	0.000466934118732	PDG	M009.40
+rho0	-	e- e+	4.72291274413e-05	PDG	M009.4
+omega	-	pi+ pi- pi0	0.892457561847	PDG	M001.1
+omega	-	pi0 gamma	0.083264164001	PDG	M001.3
+phi	-	K+ K-	0.501138441212	PDG	M004.1
+phi	-	pi+ pi- pi0	0.14688917298	PDG	M004.24
+phi	-	eta gamma	0.0130643069784	PDG	M004.4
+phi	-	K0 Kbar0	0.33627764084	PDG	M004.2
+K^*(892)+	-	K0 pi+	0.666666666667	nominal+CG	M018.1
+K^*(892)+	-	K+ pi0	0.333333333333	nominal+CG	M018.1
+K^*(892)+	-	K+ gamma	0.00104176654815	PDG	M018.3
+K^*(892)-	-	Kbar0 pi-	0.666666666667	nominal+CG	M018.1
+K^*(892)-	-	K- pi0	0.333333333333	nominal+CG	M018.1
+K^*(892)-	-	K- gamma	0.00104176654815	PDG	M018.3
+K^*(892)0	-	K+ pi-	0.666666666667	nominal+CG	M018.1
+K^*(892)0	-	K0 pi0	0.333333333333	nominal+CG	M018.1
+K^*(892)0	-	K0 gamma	0.00247479736041	PDG	M018.4
+Kbar^*(892)0	-	K- pi+	0.666666666667	nominal+CG	M018.1
+Kbar^*(892)0	-	Kbar0 pi0	0.333333333333	nominal+CG	M018.1
+Kbar^*(892)0	-	Kbar0 gamma	0.00247479736041	PDG	M018.4
+sigma	-	pi+ pi-	0.662924834719	nominal open-strong saturation; isospin+phase-space	M014.1
+sigma	-	pi0 pi0	0.337075165281	nominal open-strong saturation; isospin+phase-space	M014.1
+sigma	-	gamma gamma		unknown	M014.5
+a_0(980)+	-	eta pi+	1	nominal open-strong saturation; isospin+phase-space	M036.1
+a_0(980)0	-	eta pi0	1	nominal open-strong saturation; isospin+phase-space	M036.1
+a_0(980)0	-	gamma gamma		unknown	M036.5
+a_0(980)-	-	eta pi-	1	nominal open-strong saturation; isospin+phase-space	M036.1
+tau-	-	mu- nubar_mu nu_tau	0.1736568957	PDG	S035.1
+tau+	-	mu+ nu_mu nubar_tau	0.1736568957	PDG	S035.1
+tau-	-	e- nubar_e nu_tau	0.1784677289	PDG	S035.2
+tau+	-	e+ nu_e nubar_tau	0.1784677289	PDG	S035.2
+tau-	-	pi- nu_tau	0.1081512536	PDG	S035.12
+tau+	-	pi+ nubar_tau	0.1081512536	PDG	S035.12
+tau-	-	K- nu_tau	0.00696539233	PDG	S035.7
+tau+	-	K+ nubar_tau	0.00696539233	PDG	S035.7
+tau-	-	pi- pi0 nu_tau	0.2549309362	PDG	S035.16
+tau+	-	pi+ pi0 nubar_tau	0.2549309362	PDG	S035.16
+tau-	-	pi- pi0 pi0 nu_tau	0.09258992944	PDG	S035.201
+tau+	-	pi+ pi0 pi0 nubar_tau	0.09258992944	PDG	S035.201
+tau-	-	pi- pi+ pi- nu_tau	0.09015833202	PDG	S035.258
+tau+	-	pi+ pi- pi+ nubar_tau	0.09015833202	PDG	S035.258
+tau-	-	pi- pi+ pi- pi0 nu_tau	0.04485588695	PDG	S035.262
+tau+	-	pi+ pi- pi+ pi0 nubar_tau	0.04485588695	PDG	S035.262

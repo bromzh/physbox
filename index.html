@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#060b12">
+    <title>Physbox · Quantum Sandbox</title>
+    <link data-trunk rel="copy-dir" href="web-locales">
+    <link data-trunk rel="rust" data-bin="physbox" data-wasm-opt="0">
+    <style>
+      html, body, main { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+      body { background: #060b12; color: #d9e3eb; font: 1rem system-ui, sans-serif; }
+      canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+      canvas:focus-visible { outline: 2px solid #68dede; outline-offset: -2px; }
+      .loading { position: fixed; inset: 0; z-index: 10; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; text-align: center; background: #060b12; }
+      .loading[hidden] { display: none; }
+      .loading h1 { margin: 0; color: #68dede; font-size: 24px; letter-spacing: .16em; }
+      .loading p { margin: 0; color: #95a7b8; max-width: 32em; line-height: 1.5; }
+      .loading-spinner { width: 36px; height: 36px; border: 2px solid #1e3342; border-top-color: #68dede; border-radius: 50%; animation: spin 1s linear infinite; }
+      .loading button { padding: 10px 18px; border: 1px solid #467d91; border-radius: 6px; background: #142735; color: #d9e3eb; font: inherit; cursor: pointer; }
+      .loading button:focus-visible { outline: 2px solid #68dede; outline-offset: 3px; }
+      .loading a { color: #68dede; text-underline-offset: 3px; }
+      .loading.failed .loading-spinner { display: none; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .loading-spinner { animation: none; border-color: #467d91; border-top-color: #68dede; } }
+      noscript { position: absolute; inset: 1rem; }
+    </style>
+  </head>
+  <body>
+    <main aria-busy="true">
+      <canvas id="physbox" tabindex="0" aria-label="Physbox quantum sandbox"></canvas>
+      <div class="loading" id="loading" role="status" aria-live="polite">
+        <h1>PHYSBOX</h1>
+        <div class="loading-spinner" aria-hidden="true"></div>
+        <p id="loading-message">Loading the quantum sandbox…</p>
+        <button id="loading-retry" type="button" hidden>Try again</button>
+        <a id="loading-local" href="http://localhost:8080/" hidden>Open Physbox</a>
+      </div>
+      <script>
+        // HTML appears before module loading; the first UI pass reports readiness.
+        const loading = document.getElementById('loading');
+        const message = document.getElementById('loading-message');
+        const retry = document.getElementById('loading-retry');
+        // The persisted app preference also controls the pre-WASM loading screen.
+        let language = 'en';
+        try {
+          const preferences = localStorage.getItem('physbox.settings') || '';
+          if (/^locale=ru$/m.test(preferences)) language = 'ru';
+        } catch { /* Storage may be unavailable in private browsing. */ }
+        document.documentElement.lang = language;
+        let copy = {"title": "Physbox · Quantum Sandbox", "canvas": "Physbox quantum sandbox", "loading": "Loading the quantum sandbox…", "retry": "Try again", "open": "Open Physbox", "error": "Could not start the sandbox. Check your connection and browser WebGL 2 support.", "preparing": "Preparing the scene…", "file": "This page was opened from disk. Physbox needs a local web server. Run trunk serve --locked in the project folder, then open the link below.", "noscript": "Physbox requires JavaScript and WebGL 2."};
+        let currentMessage = 'loading';
+        const setMessage = key => { currentMessage = key; message.textContent = copy[key]; };
+        if (location.protocol !== 'file:') {
+          fetch(new URL(`web-locales/${language}.json`, document.baseURI))
+            .then(response => { if (!response.ok) throw new Error('locale'); return response.json(); })
+            .then(messages => {
+              copy = messages;
+              setMessage(currentMessage);
+              retry.textContent = copy.retry;
+              document.getElementById('loading-local').textContent = copy.open;
+              document.getElementById('physbox').setAttribute('aria-label', copy.canvas);
+              if (!loading.hidden) document.title = copy.title;
+            })
+            .catch(() => { /* Keep the English fallback if the locale cannot be loaded. */ });
+        }
+        let settled = false;
+        const fail = () => {
+          if (settled) return;
+          settled = true;
+          loading.classList.add('failed');
+          setMessage('error');
+          retry.hidden = false;
+          document.querySelector('main').setAttribute('aria-busy', 'false');
+        };
+        retry.addEventListener('click', () => location.reload());
+        window.addEventListener('error', fail, { capture: true });
+        window.addEventListener('unhandledrejection', fail);
+        window.addEventListener('TrunkApplicationStarted', () => {
+          if (!settled) setMessage('preparing');
+        });
+        window.addEventListener('physbox-ready', () => {
+          if (settled) return;
+          settled = true;
+          // Allow the first frame to reach the screen before hiding the loader.
+          requestAnimationFrame(() => requestAnimationFrame(() => {
+            loading.hidden = true;
+            document.querySelector('main').setAttribute('aria-busy', 'false');
+          }));
+        }, { once: true });
+        // Source HTML has no compiled module; file:// also prevents loading.
+        if (location.protocol === 'file:') {
+          fail();
+          setMessage('file');
+          retry.hidden = true;
+          document.getElementById('loading-local').hidden = false;
+        }
+        // Side buttons navigate particle selection, not browser page history.
+        const canvas = document.getElementById('physbox');
+        for (const name of ['mousedown', 'mouseup', 'auxclick']) {
+          canvas.addEventListener(name, event => {
+            if (event.button === 3 || event.button === 4) event.preventDefault();
+          });
+        }
+      </script>
+    </main>
+    <noscript><style>.loading { display: none; }</style>Physbox requires JavaScript and WebGL 2.</noscript>
+  </body>
+</html>

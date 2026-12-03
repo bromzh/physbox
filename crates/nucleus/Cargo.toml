@@ -1,0 +1,11 @@
+[package]
+name = "physbox-nucleus"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+bevy_math = { version = "0.19", default-features = false, features = ["std"] }
+egui = { version = "0.36", default-features = false }
+physbox-common.workspace = true
+physbox-hadron.workspace = true

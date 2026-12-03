@@ -1,0 +1,15 @@
+[package]
+name = "physbox-atom"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+bevy = { workspace = true, features = ["std", "async_executor"] }
+bevy_egui.workspace = true
+physbox-common.workspace = true
+num-complex = "0.4"
+rand = { version = "0.9", default-features = false, features = ["std", "std_rng"] }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+bevy = { workspace = true, features = ["multi_threaded"] }

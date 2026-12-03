@@ -1,0 +1,11 @@
+{
+  "title": "Physbox · Quantum Sandbox",
+  "canvas": "Physbox quantum sandbox",
+  "loading": "Loading the quantum sandbox…",
+  "retry": "Try again",
+  "open": "Open Physbox",
+  "error": "Could not start the sandbox. Check your connection and browser WebGL 2 support.",
+  "preparing": "Preparing the scene…",
+  "file": "This page was opened from disk. Physbox needs a local web server. Run trunk serve --locked in the project folder, then open the link below.",
+  "noscript": "Physbox requires JavaScript and WebGL 2."
+}

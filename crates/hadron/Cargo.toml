@@ -1,0 +1,11 @@
+[package]
+name = "physbox-hadron"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+bevy = { workspace = true, features = ["std"] }
+bevy_egui.workspace = true
+physbox-common.workspace = true
+rand = { version = "0.9", default-features = false, features = ["std", "std_rng"] }

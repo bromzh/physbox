@@ -1,0 +1,44 @@
+[workspace]
+members = ["crates/common", "crates/i18n-macros", "crates/atom", "crates/hadron", "crates/nucleus", "crates/multiscale"]
+resolver = "3"
+
+[workspace.package]
+version = "0.12.0"
+edition = "2024"
+rust-version = "1.96"
+
+[workspace.dependencies]
+bevy = { version = "0.19.0", default-features = false }
+bevy_egui = { version = "0.42.0", default-features = false }
+physbox-common = { path = "crates/common" }
+physbox-atom = { path = "crates/atom" }
+physbox-hadron = { path = "crates/hadron" }
+physbox-nucleus = { path = "crates/nucleus" }
+physbox-multiscale = { path = "crates/multiscale" }
+
+[package]
+name = "physbox"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+bevy = { workspace = true, features = ["std", "async_executor", "bevy_asset", "bevy_log", "bevy_winit", "bevy_render", "bevy_core_pipeline"] }
+bevy_egui = { workspace = true, features = ["default_fonts", "render"] }
+physbox-common = { workspace = true, features = ["gpu"] }
+physbox-atom.workspace = true
+physbox-hadron.workspace = true
+physbox-multiscale.workspace = true
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+bevy = { workspace = true, features = ["multi_threaded", "x11", "wayland"] }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+bevy = { workspace = true, features = ["webgl2"] }
+web-sys = { version = "0.3", features = ["Window", "Storage", "Event", "EventTarget", "Document", "Element"] }
+
+[profile.dev]
+opt-level = 3
+
+[profile.dev.package."*"]
+opt-level = 3

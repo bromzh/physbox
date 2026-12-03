@@ -1,0 +1,1315 @@
+parent	interaction	PDG_mode	products
+n	W	S017.1	p e- nubar_e
+n	W	S017.4	p e- nubar_e gamma
+N(1440)+	S	B061.1	p pi0
+N(1440)+	S	B061.1	n pi+
+N(1440)+	S	B061.4	p pi+ pi-
+N(1440)+	S	B061.4	p pi0 pi0
+N(1440)+	S	B061.4	n pi+ pi0
+N(1440)+	S	B061.5	Delta(1232)++ pi-
+N(1440)+	S	B061.5	Delta(1232)+ pi0
+N(1440)+	S	B061.5	Delta(1232)0 pi+
+N(1440)+	S	B061.8	p sigma
+N(1440)+	E	B061.9	p gamma
+N(1440)0	S	B061.1	p pi-
+N(1440)0	S	B061.1	n pi0
+N(1440)0	S	B061.4	p pi0 pi-
+N(1440)0	S	B061.4	n pi+ pi-
+N(1440)0	S	B061.4	n pi0 pi0
+N(1440)0	S	B061.5	Delta(1232)+ pi-
+N(1440)0	S	B061.5	Delta(1232)0 pi0
+N(1440)0	S	B061.5	Delta(1232)- pi+
+N(1440)0	S	B061.8	n sigma
+N(1440)0	E	B061.10	n gamma
+N(1520)+	S	B062.1	p pi0
+N(1520)+	S	B062.1	n pi+
+N(1520)+	S	B062.2	p eta
+N(1520)+	S	B062.4	p pi+ pi-
+N(1520)+	S	B062.4	p pi0 pi0
+N(1520)+	S	B062.4	n pi+ pi0
+N(1520)+	S	B062.181	Delta(1232)++ pi-
+N(1520)+	S	B062.181	Delta(1232)+ pi0
+N(1520)+	S	B062.181	Delta(1232)0 pi+
+N(1520)+	E	B062.184	p gamma
+N(1520)0	S	B062.1	p pi-
+N(1520)0	S	B062.1	n pi0
+N(1520)0	S	B062.2	n eta
+N(1520)0	S	B062.4	p pi0 pi-
+N(1520)0	S	B062.4	n pi+ pi-
+N(1520)0	S	B062.4	n pi0 pi0
+N(1520)0	S	B062.181	Delta(1232)+ pi-
+N(1520)0	S	B062.181	Delta(1232)0 pi0
+N(1520)0	S	B062.181	Delta(1232)- pi+
+N(1520)0	E	B062.185	n gamma
+N(1535)+	S	B063.1	p pi0
+N(1535)+	S	B063.1	n pi+
+N(1535)+	S	B063.2	p eta
+N(1535)+	S	B063.4	p pi+ pi-
+N(1535)+	S	B063.4	p pi0 pi0
+N(1535)+	S	B063.4	n pi+ pi0
+N(1535)+	S	B063.5	Delta(1232)++ pi-
+N(1535)+	S	B063.5	Delta(1232)+ pi0
+N(1535)+	S	B063.5	Delta(1232)0 pi+
+N(1535)+	S	B063.8	p sigma
+N(1535)+	E	B063.9	p gamma
+N(1535)0	S	B063.1	p pi-
+N(1535)0	S	B063.1	n pi0
+N(1535)0	S	B063.2	n eta
+N(1535)0	S	B063.4	p pi0 pi-
+N(1535)0	S	B063.4	n pi+ pi-
+N(1535)0	S	B063.4	n pi0 pi0
+N(1535)0	S	B063.5	Delta(1232)+ pi-
+N(1535)0	S	B063.5	Delta(1232)0 pi0
+N(1535)0	S	B063.5	Delta(1232)- pi+
+N(1535)0	S	B063.8	n sigma
+N(1535)0	E	B063.10	n gamma
+N(1650)+	S	B066.1	p pi0
+N(1650)+	S	B066.1	n pi+
+N(1650)+	S	B066.2	p eta
+N(1650)+	S	B066.3	Lambda0 K+
+N(1650)+	S	B066.5	p pi+ pi-
+N(1650)+	S	B066.5	p pi0 pi0
+N(1650)+	S	B066.5	n pi+ pi0
+N(1650)+	S	B066.6	Delta(1232)++ pi-
+N(1650)+	S	B066.6	Delta(1232)+ pi0
+N(1650)+	S	B066.6	Delta(1232)0 pi+
+N(1650)+	S	B066.9	p sigma
+N(1650)+	S	B066.10	N(1440)+ pi0
+N(1650)+	S	B066.10	N(1440)0 pi+
+N(1650)+	E	B066.11	p gamma
+N(1650)0	S	B066.1	p pi-
+N(1650)0	S	B066.1	n pi0
+N(1650)0	S	B066.2	n eta
+N(1650)0	S	B066.3	Lambda0 K0
+N(1650)0	S	B066.5	p pi0 pi-
+N(1650)0	S	B066.5	n pi+ pi-
+N(1650)0	S	B066.5	n pi0 pi0
+N(1650)0	S	B066.6	Delta(1232)+ pi-
+N(1650)0	S	B066.6	Delta(1232)0 pi0
+N(1650)0	S	B066.6	Delta(1232)- pi+
+N(1650)0	S	B066.9	n sigma
+N(1650)0	S	B066.10	N(1440)+ pi-
+N(1650)0	S	B066.10	N(1440)0 pi0
+N(1650)0	E	B066.12	n gamma
+N(1675)+	S	B064.1	p pi0
+N(1675)+	S	B064.1	n pi+
+N(1675)+	S	B064.5	p pi+ pi-
+N(1675)+	S	B064.5	p pi0 pi0
+N(1675)+	S	B064.5	n pi+ pi0
+N(1675)+	S	B064.190	Delta(1232)++ pi-
+N(1675)+	S	B064.190	Delta(1232)+ pi0
+N(1675)+	S	B064.190	Delta(1232)0 pi+
+N(1675)+	S	B064.11	p sigma
+N(1675)+	E	B064.184	p gamma
+N(1675)0	S	B064.1	p pi-
+N(1675)0	S	B064.1	n pi0
+N(1675)0	S	B064.5	p pi0 pi-
+N(1675)0	S	B064.5	n pi+ pi-
+N(1675)0	S	B064.5	n pi0 pi0
+N(1675)0	S	B064.190	Delta(1232)+ pi-
+N(1675)0	S	B064.190	Delta(1232)0 pi0
+N(1675)0	S	B064.190	Delta(1232)- pi+
+N(1675)0	S	B064.11	n sigma
+N(1675)0	E	B064.185	n gamma
+N(1680)+	S	B065.1	p pi0
+N(1680)+	S	B065.1	n pi+
+N(1680)+	S	B065.5	p pi+ pi-
+N(1680)+	S	B065.5	p pi0 pi0
+N(1680)+	S	B065.5	n pi+ pi0
+N(1680)+	S	B065.181	Delta(1232)++ pi-
+N(1680)+	S	B065.181	Delta(1232)+ pi0
+N(1680)+	S	B065.181	Delta(1232)0 pi+
+N(1680)+	S	B065.11	p sigma
+N(1680)+	E	B065.184	p gamma
+N(1680)0	S	B065.1	p pi-
+N(1680)0	S	B065.1	n pi0
+N(1680)0	S	B065.5	p pi0 pi-
+N(1680)0	S	B065.5	n pi+ pi-
+N(1680)0	S	B065.5	n pi0 pi0
+N(1680)0	S	B065.181	Delta(1232)+ pi-
+N(1680)0	S	B065.181	Delta(1232)0 pi0
+N(1680)0	S	B065.181	Delta(1232)- pi+
+N(1680)0	S	B065.11	n sigma
+N(1680)0	E	B065.185	n gamma
+N(1700)+	S	B018.1	p pi0
+N(1700)+	S	B018.1	n pi+
+N(1700)+	S	B018.2	p eta
+N(1700)+	S	B018.187	Lambda0 K+
+N(1700)+	S	B018.181	Delta(1232)++ pi-
+N(1700)+	S	B018.181	Delta(1232)+ pi0
+N(1700)+	S	B018.181	Delta(1232)0 pi+
+N(1700)+	S	B018.192	p rho0
+N(1700)+	S	B018.192	n rho+
+N(1700)+	S	B018.10	p sigma
+N(1700)+	S	B018.15	N(1440)+ pi0
+N(1700)+	S	B018.15	N(1440)0 pi+
+N(1700)+	E	B018.184	p gamma
+N(1700)0	S	B018.1	p pi-
+N(1700)0	S	B018.1	n pi0
+N(1700)0	S	B018.2	n eta
+N(1700)0	S	B018.187	Lambda0 K0
+N(1700)0	S	B018.181	Delta(1232)+ pi-
+N(1700)0	S	B018.181	Delta(1232)0 pi0
+N(1700)0	S	B018.181	Delta(1232)- pi+
+N(1700)0	S	B018.192	p rho-
+N(1700)0	S	B018.192	n rho0
+N(1700)0	S	B018.10	n sigma
+N(1700)0	S	B018.15	N(1440)+ pi-
+N(1700)0	S	B018.15	N(1440)0 pi0
+N(1700)0	E	B018.185	n gamma
+N(1710)+	S	B014.1	p pi0
+N(1710)+	S	B014.1	n pi+
+N(1710)+	S	B014.2	p eta
+N(1710)+	S	B014.3	Lambda0 K+
+N(1710)+	S	B014.4	Sigma+ K0
+N(1710)+	S	B014.4	Sigma0 K+
+N(1710)+	S	B014.5	p pi+ pi-
+N(1710)+	S	B014.5	p pi0 pi0
+N(1710)+	S	B014.5	n pi+ pi0
+N(1710)+	S	B014.6	Delta(1232)++ pi-
+N(1710)+	S	B014.6	Delta(1232)+ pi0
+N(1710)+	S	B014.6	Delta(1232)0 pi+
+N(1710)+	S	B014.190	N(1440)+ pi0
+N(1710)+	S	B014.190	N(1440)0 pi+
+N(1710)+	S	B014.187	N(1535)+ pi0
+N(1710)+	S	B014.187	N(1535)0 pi+
+N(1710)+	E	B014.10	p gamma
+N(1710)0	S	B014.1	p pi-
+N(1710)0	S	B014.1	n pi0
+N(1710)0	S	B014.2	n eta
+N(1710)0	S	B014.3	Lambda0 K0
+N(1710)0	S	B014.4	Sigma0 K0
+N(1710)0	S	B014.4	Sigma- K+
+N(1710)0	S	B014.5	p pi0 pi-
+N(1710)0	S	B014.5	n pi+ pi-
+N(1710)0	S	B014.5	n pi0 pi0
+N(1710)0	S	B014.6	Delta(1232)+ pi-
+N(1710)0	S	B014.6	Delta(1232)0 pi0
+N(1710)0	S	B014.6	Delta(1232)- pi+
+N(1710)0	S	B014.190	N(1440)+ pi-
+N(1710)0	S	B014.190	N(1440)0 pi0
+N(1710)0	S	B014.187	N(1535)+ pi-
+N(1710)0	S	B014.187	N(1535)0 pi0
+N(1710)0	E	B014.11	n gamma
+N(1720)+	S	B015.1	p pi0
+N(1720)+	S	B015.1	n pi+
+N(1720)+	S	B015.2	p eta
+N(1720)+	S	B015.3	Lambda0 K+
+N(1720)+	S	B015.181	Delta(1232)++ pi-
+N(1720)+	S	B015.181	Delta(1232)+ pi0
+N(1720)+	S	B015.181	Delta(1232)0 pi+
+N(1720)+	S	B015.182	p rho0
+N(1720)+	S	B015.182	n rho+
+N(1720)+	S	B015.9	p sigma
+N(1720)+	S	B015.16	N(1520)+ pi0
+N(1720)+	S	B015.16	N(1520)0 pi+
+N(1720)+	S	B015.189	N(1535)+ pi0
+N(1720)+	S	B015.189	N(1535)0 pi+
+N(1720)+	E	B015.184	p gamma
+N(1720)0	S	B015.1	p pi-
+N(1720)0	S	B015.1	n pi0
+N(1720)0	S	B015.2	n eta
+N(1720)0	S	B015.3	Lambda0 K0
+N(1720)0	S	B015.181	Delta(1232)+ pi-
+N(1720)0	S	B015.181	Delta(1232)0 pi0
+N(1720)0	S	B015.181	Delta(1232)- pi+
+N(1720)0	S	B015.182	p rho-
+N(1720)0	S	B015.182	n rho0
+N(1720)0	S	B015.9	n sigma
+N(1720)0	S	B015.16	N(1520)+ pi-
+N(1720)0	S	B015.16	N(1520)0 pi0
+N(1720)0	S	B015.189	N(1535)+ pi-
+N(1720)0	S	B015.189	N(1535)0 pi0
+N(1720)0	E	B015.185	n gamma
+N(1875)+	S	B016.1	p pi0
+N(1875)+	S	B016.1	n pi+
+N(1875)+	S	B016.2	p eta
+N(1875)+	S	B016.12	p omega
+N(1875)+	S	B016.3	Lambda0 K+
+N(1875)+	S	B016.4	Sigma+ K0
+N(1875)+	S	B016.4	Sigma0 K+
+N(1875)+	S	B016.14	Delta(1232)++ pi-
+N(1875)+	S	B016.14	Delta(1232)+ pi0
+N(1875)+	S	B016.14	Delta(1232)0 pi+
+N(1875)+	S	B016.23	p rho0
+N(1875)+	S	B016.23	n rho+
+N(1875)+	S	B016.24	p sigma
+N(1875)+	S	B016.11	N(1440)+ pi0
+N(1875)+	S	B016.11	N(1440)0 pi+
+N(1875)+	S	B016.179	N(1535)+ pi0
+N(1875)+	S	B016.179	N(1535)0 pi+
+N(1875)+	E	B016.10	p gamma
+N(1875)0	S	B016.1	p pi-
+N(1875)0	S	B016.1	n pi0
+N(1875)0	S	B016.2	n eta
+N(1875)0	S	B016.12	n omega
+N(1875)0	S	B016.3	Lambda0 K0
+N(1875)0	S	B016.4	Sigma0 K0
+N(1875)0	S	B016.4	Sigma- K+
+N(1875)0	S	B016.14	Delta(1232)+ pi-
+N(1875)0	S	B016.14	Delta(1232)0 pi0
+N(1875)0	S	B016.14	Delta(1232)- pi+
+N(1875)0	S	B016.23	p rho-
+N(1875)0	S	B016.23	n rho0
+N(1875)0	S	B016.24	n sigma
+N(1875)0	S	B016.11	N(1440)+ pi-
+N(1875)0	S	B016.11	N(1440)0 pi0
+N(1875)0	S	B016.179	N(1535)+ pi-
+N(1875)0	S	B016.179	N(1535)0 pi0
+N(1880)+	S	B087.1	p pi0
+N(1880)+	S	B087.1	n pi+
+N(1880)+	S	B087.2	p eta
+N(1880)+	S	B087.13	p omega
+N(1880)+	S	B087.3	Lambda0 K+
+N(1880)+	S	B087.4	Sigma+ K0
+N(1880)+	S	B087.4	Sigma0 K+
+N(1880)+	S	B087.5	Delta(1232)++ pi-
+N(1880)+	S	B087.5	Delta(1232)+ pi0
+N(1880)+	S	B087.5	Delta(1232)0 pi+
+N(1880)+	S	B087.17	p rho0
+N(1880)+	S	B087.17	n rho+
+N(1880)+	S	B087.7	p sigma
+N(1880)+	S	B087.10	N(1535)+ pi0
+N(1880)+	S	B087.10	N(1535)0 pi+
+N(1880)+	E	B087.8	p gamma
+N(1880)0	S	B087.1	p pi-
+N(1880)0	S	B087.1	n pi0
+N(1880)0	S	B087.2	n eta
+N(1880)0	S	B087.13	n omega
+N(1880)0	S	B087.3	Lambda0 K0
+N(1880)0	S	B087.4	Sigma0 K0
+N(1880)0	S	B087.4	Sigma- K+
+N(1880)0	S	B087.5	Delta(1232)+ pi-
+N(1880)0	S	B087.5	Delta(1232)0 pi0
+N(1880)0	S	B087.5	Delta(1232)- pi+
+N(1880)0	S	B087.17	p rho-
+N(1880)0	S	B087.17	n rho0
+N(1880)0	S	B087.7	n sigma
+N(1880)0	S	B087.10	N(1535)+ pi-
+N(1880)0	S	B087.10	N(1535)0 pi0
+N(1880)0	E	B087.9	n gamma
+N(1895)+	S	B004.1	p pi0
+N(1895)+	S	B004.1	n pi+
+N(1895)+	S	B004.11	p eta
+N(1895)+	S	B004.15	p omega
+N(1895)+	S	B004.2	Lambda0 K+
+N(1895)+	S	B004.12	Sigma+ K0
+N(1895)+	S	B004.12	Sigma0 K+
+N(1895)+	S	B004.3	p pi+ pi-
+N(1895)+	S	B004.3	p pi0 pi0
+N(1895)+	S	B004.3	n pi+ pi0
+N(1895)+	S	B004.5	Delta(1232)++ pi-
+N(1895)+	S	B004.5	Delta(1232)+ pi0
+N(1895)+	S	B004.5	Delta(1232)0 pi+
+N(1895)+	S	B004.6	p rho0
+N(1895)+	S	B004.6	n rho+
+N(1895)+	S	B004.10	N(1440)+ pi0
+N(1895)+	S	B004.10	N(1440)0 pi+
+N(1895)+	E	B004.13	p gamma
+N(1895)0	S	B004.1	p pi-
+N(1895)0	S	B004.1	n pi0
+N(1895)0	S	B004.11	n eta
+N(1895)0	S	B004.15	n omega
+N(1895)0	S	B004.2	Lambda0 K0
+N(1895)0	S	B004.12	Sigma0 K0
+N(1895)0	S	B004.12	Sigma- K+
+N(1895)0	S	B004.3	p pi0 pi-
+N(1895)0	S	B004.3	n pi+ pi-
+N(1895)0	S	B004.3	n pi0 pi0
+N(1895)0	S	B004.5	Delta(1232)+ pi-
+N(1895)0	S	B004.5	Delta(1232)0 pi0
+N(1895)0	S	B004.5	Delta(1232)- pi+
+N(1895)0	S	B004.6	p rho-
+N(1895)0	S	B004.6	n rho0
+N(1895)0	S	B004.10	N(1440)+ pi-
+N(1895)0	S	B004.10	N(1440)0 pi0
+N(1895)0	E	B004.14	n gamma
+N(1900)+	S	B144.1	p pi0
+N(1900)+	S	B144.1	n pi+
+N(1900)+	S	B144.4	p eta
+N(1900)+	S	B144.20	p eta^'
+N(1900)+	S	B144.5	p omega
+N(1900)+	S	B144.6	Lambda0 K+
+N(1900)+	S	B144.7	Sigma+ K0
+N(1900)+	S	B144.7	Sigma0 K+
+N(1900)+	S	B144.3	Delta(1232)++ pi-
+N(1900)+	S	B144.3	Delta(1232)+ pi0
+N(1900)+	S	B144.3	Delta(1232)0 pi+
+N(1900)+	S	B144.26	p rho0
+N(1900)+	S	B144.26	n rho+
+N(1900)+	S	B144.16	p sigma
+N(1900)+	S	B144.25	N(1440)+ pi0
+N(1900)+	S	B144.25	N(1440)0 pi+
+N(1900)+	S	B144.15	N(1520)+ pi0
+N(1900)+	S	B144.15	N(1520)0 pi+
+N(1900)+	S	B144.14	N(1535)+ pi0
+N(1900)+	S	B144.14	N(1535)0 pi+
+N(1900)+	E	B144.8	p gamma
+N(1900)0	S	B144.1	p pi-
+N(1900)0	S	B144.1	n pi0
+N(1900)0	S	B144.4	n eta
+N(1900)0	S	B144.20	n eta^'
+N(1900)0	S	B144.5	n omega
+N(1900)0	S	B144.6	Lambda0 K0
+N(1900)0	S	B144.7	Sigma0 K0
+N(1900)0	S	B144.7	Sigma- K+
+N(1900)0	S	B144.3	Delta(1232)+ pi-
+N(1900)0	S	B144.3	Delta(1232)0 pi0
+N(1900)0	S	B144.3	Delta(1232)- pi+
+N(1900)0	S	B144.26	p rho-
+N(1900)0	S	B144.26	n rho0
+N(1900)0	S	B144.16	n sigma
+N(1900)0	S	B144.25	N(1440)+ pi-
+N(1900)0	S	B144.25	N(1440)0 pi0
+N(1900)0	S	B144.15	N(1520)+ pi-
+N(1900)0	S	B144.15	N(1520)0 pi0
+N(1900)0	S	B144.14	N(1535)+ pi-
+N(1900)0	S	B144.14	N(1535)0 pi0
+N(2060)+	S	B005.1	p pi0
+N(2060)+	S	B005.1	n pi+
+N(2060)+	S	B005.2	p eta
+N(2060)+	S	B005.21	p omega
+N(2060)+	S	B005.3	Lambda0 K+
+N(2060)+	S	B005.4	Sigma+ K0
+N(2060)+	S	B005.4	Sigma0 K+
+N(2060)+	S	B005.5	p pi+ pi-
+N(2060)+	S	B005.5	p pi0 pi0
+N(2060)+	S	B005.5	n pi+ pi0
+N(2060)+	S	B005.26	Delta(1232)++ pi-
+N(2060)+	S	B005.26	Delta(1232)+ pi0
+N(2060)+	S	B005.26	Delta(1232)0 pi+
+N(2060)+	S	B005.8	p rho0
+N(2060)+	S	B005.8	n rho+
+N(2060)+	S	B005.17	p sigma
+N(2060)+	S	B005.18	N(1440)+ pi0
+N(2060)+	S	B005.18	N(1440)0 pi+
+N(2060)+	S	B005.19	N(1520)+ pi0
+N(2060)+	S	B005.19	N(1520)0 pi+
+N(2060)+	S	B005.20	N(1680)+ pi0
+N(2060)+	S	B005.20	N(1680)0 pi+
+N(2060)+	S	B005.22	Lambda0 K^*(892)+
+N(2060)+	E	B005.11	p gamma
+N(2060)0	S	B005.1	p pi-
+N(2060)0	S	B005.1	n pi0
+N(2060)0	S	B005.2	n eta
+N(2060)0	S	B005.21	n omega
+N(2060)0	S	B005.3	Lambda0 K0
+N(2060)0	S	B005.4	Sigma0 K0
+N(2060)0	S	B005.4	Sigma- K+
+N(2060)0	S	B005.5	p pi0 pi-
+N(2060)0	S	B005.5	n pi+ pi-
+N(2060)0	S	B005.5	n pi0 pi0
+N(2060)0	S	B005.26	Delta(1232)+ pi-
+N(2060)0	S	B005.26	Delta(1232)0 pi0
+N(2060)0	S	B005.26	Delta(1232)- pi+
+N(2060)0	S	B005.8	p rho-
+N(2060)0	S	B005.8	n rho0
+N(2060)0	S	B005.17	n sigma
+N(2060)0	S	B005.18	N(1440)+ pi-
+N(2060)0	S	B005.18	N(1440)0 pi0
+N(2060)0	S	B005.19	N(1520)+ pi-
+N(2060)0	S	B005.19	N(1520)0 pi0
+N(2060)0	S	B005.20	N(1680)+ pi-
+N(2060)0	S	B005.20	N(1680)0 pi0
+N(2060)0	S	B005.22	Lambda0 K^*(892)0
+N(2060)0	E	B005.14	n gamma
+N(2100)+	S	B132.1	p pi0
+N(2100)+	S	B132.1	n pi+
+N(2100)+	S	B132.4	p eta
+N(2100)+	S	B132.14	p eta^'
+N(2100)+	S	B132.12	p omega
+N(2100)+	S	B132.2	Delta(1232)++ pi-
+N(2100)+	S	B132.2	Delta(1232)+ pi0
+N(2100)+	S	B132.2	Delta(1232)0 pi+
+N(2100)+	S	B132.18	p rho0
+N(2100)+	S	B132.18	n rho+
+N(2100)+	S	B132.7	p sigma
+N(2100)+	S	B132.8	N(1535)+ pi0
+N(2100)+	S	B132.8	N(1535)0 pi+
+N(2100)+	S	B132.13	Lambda0 K^*(892)+
+N(2100)+	E	B132.11	p gamma
+N(2100)0	S	B132.1	p pi-
+N(2100)0	S	B132.1	n pi0
+N(2100)0	S	B132.4	n eta
+N(2100)0	S	B132.14	n eta^'
+N(2100)0	S	B132.12	n omega
+N(2100)0	S	B132.2	Delta(1232)+ pi-
+N(2100)0	S	B132.2	Delta(1232)0 pi0
+N(2100)0	S	B132.2	Delta(1232)- pi+
+N(2100)0	S	B132.18	p rho-
+N(2100)0	S	B132.18	n rho0
+N(2100)0	S	B132.7	n sigma
+N(2100)0	S	B132.8	N(1535)+ pi-
+N(2100)0	S	B132.8	N(1535)0 pi0
+N(2100)0	S	B132.13	Lambda0 K^*(892)0
+N(2100)0	E	B132.15	n gamma
+N(2120)+	S	B024.1	p pi0
+N(2120)+	S	B024.1	n pi+
+N(2120)+	S	B024.18	p eta
+N(2120)+	S	B024.16	p eta^'
+N(2120)+	S	B024.14	p omega
+N(2120)+	S	B024.17	Lambda0 K+
+N(2120)+	S	B024.4	Delta(1232)++ pi-
+N(2120)+	S	B024.4	Delta(1232)+ pi0
+N(2120)+	S	B024.4	Delta(1232)0 pi+
+N(2120)+	S	B024.25	p rho0
+N(2120)+	S	B024.25	n rho+
+N(2120)+	S	B024.3	p sigma
+N(2120)+	S	B024.24	N(1440)+ pi0
+N(2120)+	S	B024.24	N(1440)0 pi+
+N(2120)+	S	B024.23	N(1520)+ pi0
+N(2120)+	S	B024.23	N(1520)0 pi+
+N(2120)+	S	B024.2	N(1535)+ pi0
+N(2120)+	S	B024.2	N(1535)0 pi+
+N(2120)+	E	B024.8	p gamma
+N(2120)0	S	B024.1	p pi-
+N(2120)0	S	B024.1	n pi0
+N(2120)0	S	B024.18	n eta
+N(2120)0	S	B024.16	n eta^'
+N(2120)0	S	B024.14	n omega
+N(2120)0	S	B024.17	Lambda0 K0
+N(2120)0	S	B024.4	Delta(1232)+ pi-
+N(2120)0	S	B024.4	Delta(1232)0 pi0
+N(2120)0	S	B024.4	Delta(1232)- pi+
+N(2120)0	S	B024.25	p rho-
+N(2120)0	S	B024.25	n rho0
+N(2120)0	S	B024.3	n sigma
+N(2120)0	S	B024.24	N(1440)+ pi-
+N(2120)0	S	B024.24	N(1440)0 pi0
+N(2120)0	S	B024.23	N(1520)+ pi-
+N(2120)0	S	B024.23	N(1520)0 pi0
+N(2120)0	S	B024.2	N(1535)+ pi-
+N(2120)0	S	B024.2	N(1535)0 pi0
+N(2120)0	E	B024.11	n gamma
+N(2190)+	S	B071.1	p pi0
+N(2190)+	S	B071.1	n pi+
+N(2190)+	S	B071.2	p eta
+N(2190)+	S	B071.178	p omega
+N(2190)+	S	B071.3	Lambda0 K+
+N(2190)+	S	B071.5	p pi+ pi-
+N(2190)+	S	B071.5	p pi0 pi0
+N(2190)+	S	B071.5	n pi+ pi0
+N(2190)+	S	B071.180	Delta(1232)++ pi-
+N(2190)+	S	B071.180	Delta(1232)+ pi0
+N(2190)+	S	B071.180	Delta(1232)0 pi+
+N(2190)+	S	B071.181	p rho0
+N(2190)+	S	B071.181	n rho+
+N(2190)+	S	B071.16	p sigma
+N(2190)+	S	B071.179	Lambda0 K^*(892)+
+N(2190)0	S	B071.1	p pi-
+N(2190)0	S	B071.1	n pi0
+N(2190)0	S	B071.2	n eta
+N(2190)0	S	B071.178	n omega
+N(2190)0	S	B071.3	Lambda0 K0
+N(2190)0	S	B071.5	p pi0 pi-
+N(2190)0	S	B071.5	n pi+ pi-
+N(2190)0	S	B071.5	n pi0 pi0
+N(2190)0	S	B071.180	Delta(1232)+ pi-
+N(2190)0	S	B071.180	Delta(1232)0 pi0
+N(2190)0	S	B071.180	Delta(1232)- pi+
+N(2190)0	S	B071.181	p rho-
+N(2190)0	S	B071.181	n rho0
+N(2190)0	S	B071.16	n sigma
+N(2190)0	S	B071.179	Lambda0 K^*(892)0
+N(2220)+	S	B090.1	p pi0
+N(2220)+	S	B090.1	n pi+
+N(2220)+	S	B090.9	Delta(1232)++ pi-
+N(2220)+	S	B090.9	Delta(1232)+ pi0
+N(2220)+	S	B090.9	Delta(1232)0 pi+
+N(2220)+	S	B090.10	p rho0
+N(2220)+	S	B090.10	n rho+
+N(2220)+	S	B090.7	p sigma
+N(2220)0	S	B090.1	p pi-
+N(2220)0	S	B090.1	n pi0
+N(2220)0	S	B090.9	Delta(1232)+ pi-
+N(2220)0	S	B090.9	Delta(1232)0 pi0
+N(2220)0	S	B090.9	Delta(1232)- pi+
+N(2220)0	S	B090.10	p rho-
+N(2220)0	S	B090.10	n rho0
+N(2220)0	S	B090.7	n sigma
+N(2250)+	S	B113.1	p pi0
+N(2250)+	S	B113.1	n pi+
+N(2250)+	S	B113.5	Lambda0 K+
+N(2250)+	S	B113.10	Delta(1232)++ pi-
+N(2250)+	S	B113.10	Delta(1232)+ pi0
+N(2250)+	S	B113.10	Delta(1232)0 pi+
+N(2250)+	S	B113.11	p rho0
+N(2250)+	S	B113.11	n rho+
+N(2250)0	S	B113.1	p pi-
+N(2250)0	S	B113.1	n pi0
+N(2250)0	S	B113.5	Lambda0 K0
+N(2250)0	S	B113.10	Delta(1232)+ pi-
+N(2250)0	S	B113.10	Delta(1232)0 pi0
+N(2250)0	S	B113.10	Delta(1232)- pi+
+N(2250)0	S	B113.11	p rho-
+N(2250)0	S	B113.11	n rho0
+N(2600)+	S	B120.1	p pi0
+N(2600)+	S	B120.1	n pi+
+N(2600)0	S	B120.1	p pi-
+N(2600)0	S	B120.1	n pi0
+Delta(1232)++	S	B033.1	p pi+
+Delta(1232)+	S	B033.1	p pi0
+Delta(1232)+	S	B033.1	n pi+
+Delta(1232)+	E	B033.3	p gamma
+Delta(1232)+	E	B033.6	p e+ e-
+Delta(1232)0	S	B033.1	p pi-
+Delta(1232)0	S	B033.1	n pi0
+Delta(1232)0	E	B033.3	n gamma
+Delta(1232)-	S	B033.1	n pi-
+Delta(1600)++	S	B019.1	p pi+
+Delta(1600)++	S	B019.11	p pi+ pi0
+Delta(1600)++	S	B019.11	n pi+ pi+
+Delta(1600)++	S	B019.22	Delta(1232)++ pi0
+Delta(1600)++	S	B019.22	Delta(1232)+ pi+
+Delta(1600)+	S	B019.1	p pi0
+Delta(1600)+	S	B019.1	n pi+
+Delta(1600)+	S	B019.11	p pi+ pi-
+Delta(1600)+	S	B019.11	p pi0 pi0
+Delta(1600)+	S	B019.11	n pi+ pi0
+Delta(1600)+	S	B019.22	Delta(1232)++ pi-
+Delta(1600)+	S	B019.22	Delta(1232)+ pi0
+Delta(1600)+	S	B019.22	Delta(1232)0 pi+
+Delta(1600)+	E	B019.25	p gamma
+Delta(1600)0	S	B019.1	p pi-
+Delta(1600)0	S	B019.1	n pi0
+Delta(1600)0	S	B019.11	p pi0 pi-
+Delta(1600)0	S	B019.11	n pi+ pi-
+Delta(1600)0	S	B019.11	n pi0 pi0
+Delta(1600)0	S	B019.22	Delta(1232)+ pi-
+Delta(1600)0	S	B019.22	Delta(1232)0 pi0
+Delta(1600)0	S	B019.22	Delta(1232)- pi+
+Delta(1600)0	E	B019.25	n gamma
+Delta(1600)-	S	B019.1	n pi-
+Delta(1600)-	S	B019.11	p pi- pi-
+Delta(1600)-	S	B019.11	n pi0 pi-
+Delta(1600)-	S	B019.22	Delta(1232)0 pi-
+Delta(1600)-	S	B019.22	Delta(1232)- pi0
+Delta(1620)++	S	B082.1	p pi+
+Delta(1620)++	S	B082.3	Delta(1232)++ pi0
+Delta(1620)++	S	B082.3	Delta(1232)+ pi+
+Delta(1620)+	S	B082.1	p pi0
+Delta(1620)+	S	B082.1	n pi+
+Delta(1620)+	S	B082.3	Delta(1232)++ pi-
+Delta(1620)+	S	B082.3	Delta(1232)+ pi0
+Delta(1620)+	S	B082.3	Delta(1232)0 pi+
+Delta(1620)+	E	B082.7	p gamma
+Delta(1620)0	S	B082.1	p pi-
+Delta(1620)0	S	B082.1	n pi0
+Delta(1620)0	S	B082.3	Delta(1232)+ pi-
+Delta(1620)0	S	B082.3	Delta(1232)0 pi0
+Delta(1620)0	S	B082.3	Delta(1232)- pi+
+Delta(1620)0	E	B082.7	n gamma
+Delta(1620)-	S	B082.1	n pi-
+Delta(1620)-	S	B082.3	Delta(1232)0 pi-
+Delta(1620)-	S	B082.3	Delta(1232)- pi0
+Delta(1700)++	S	B010.1	p pi+
+Delta(1700)++	S	B010.181	Delta(1232)++ pi0
+Delta(1700)++	S	B010.181	Delta(1232)+ pi+
+Delta(1700)++	S	B010.188	N(1440)+ pi+
+Delta(1700)++	S	B010.11	N(1520)+ pi+
+Delta(1700)++	S	B010.186	N(1535)+ pi+
+Delta(1700)+	S	B010.1	p pi0
+Delta(1700)+	S	B010.1	n pi+
+Delta(1700)+	S	B010.181	Delta(1232)++ pi-
+Delta(1700)+	S	B010.181	Delta(1232)+ pi0
+Delta(1700)+	S	B010.181	Delta(1232)0 pi+
+Delta(1700)+	S	B010.188	N(1440)+ pi0
+Delta(1700)+	S	B010.188	N(1440)0 pi+
+Delta(1700)+	S	B010.11	N(1520)+ pi0
+Delta(1700)+	S	B010.11	N(1520)0 pi+
+Delta(1700)+	S	B010.186	N(1535)+ pi0
+Delta(1700)+	S	B010.186	N(1535)0 pi+
+Delta(1700)+	E	B010.185	p gamma
+Delta(1700)0	S	B010.1	p pi-
+Delta(1700)0	S	B010.1	n pi0
+Delta(1700)0	S	B010.181	Delta(1232)+ pi-
+Delta(1700)0	S	B010.181	Delta(1232)0 pi0
+Delta(1700)0	S	B010.181	Delta(1232)- pi+
+Delta(1700)0	S	B010.188	N(1440)+ pi-
+Delta(1700)0	S	B010.188	N(1440)0 pi0
+Delta(1700)0	S	B010.11	N(1520)+ pi-
+Delta(1700)0	S	B010.11	N(1520)0 pi0
+Delta(1700)0	S	B010.186	N(1535)+ pi-
+Delta(1700)0	S	B010.186	N(1535)0 pi0
+Delta(1700)0	E	B010.185	n gamma
+Delta(1700)-	S	B010.1	n pi-
+Delta(1700)-	S	B010.181	Delta(1232)0 pi-
+Delta(1700)-	S	B010.181	Delta(1232)- pi0
+Delta(1700)-	S	B010.188	N(1440)0 pi-
+Delta(1700)-	S	B010.11	N(1520)0 pi-
+Delta(1700)-	S	B010.186	N(1535)0 pi-
+Delta(1900)++	S	B030.1	p pi+
+Delta(1900)++	S	B030.2	Sigma+ K+
+Delta(1900)++	S	B030.11	Delta(1232)++ pi0
+Delta(1900)++	S	B030.11	Delta(1232)+ pi+
+Delta(1900)++	S	B030.8	p rho+
+Delta(1900)++	S	B030.14	N(1440)+ pi+
+Delta(1900)++	S	B030.15	N(1520)+ pi+
+Delta(1900)+	S	B030.1	p pi0
+Delta(1900)+	S	B030.1	n pi+
+Delta(1900)+	S	B030.2	Sigma+ K0
+Delta(1900)+	S	B030.2	Sigma0 K+
+Delta(1900)+	S	B030.11	Delta(1232)++ pi-
+Delta(1900)+	S	B030.11	Delta(1232)+ pi0
+Delta(1900)+	S	B030.11	Delta(1232)0 pi+
+Delta(1900)+	S	B030.8	p rho0
+Delta(1900)+	S	B030.8	n rho+
+Delta(1900)+	S	B030.14	N(1440)+ pi0
+Delta(1900)+	S	B030.14	N(1440)0 pi+
+Delta(1900)+	S	B030.15	N(1520)+ pi0
+Delta(1900)+	S	B030.15	N(1520)0 pi+
+Delta(1900)+	E	B030.5	p gamma
+Delta(1900)0	S	B030.1	p pi-
+Delta(1900)0	S	B030.1	n pi0
+Delta(1900)0	S	B030.2	Sigma0 K0
+Delta(1900)0	S	B030.2	Sigma- K+
+Delta(1900)0	S	B030.11	Delta(1232)+ pi-
+Delta(1900)0	S	B030.11	Delta(1232)0 pi0
+Delta(1900)0	S	B030.11	Delta(1232)- pi+
+Delta(1900)0	S	B030.8	p rho-
+Delta(1900)0	S	B030.8	n rho0
+Delta(1900)0	S	B030.14	N(1440)+ pi-
+Delta(1900)0	S	B030.14	N(1440)0 pi0
+Delta(1900)0	S	B030.15	N(1520)+ pi-
+Delta(1900)0	S	B030.15	N(1520)0 pi0
+Delta(1900)0	E	B030.5	n gamma
+Delta(1900)-	S	B030.1	n pi-
+Delta(1900)-	S	B030.2	Sigma- K0
+Delta(1900)-	S	B030.11	Delta(1232)0 pi-
+Delta(1900)-	S	B030.11	Delta(1232)- pi0
+Delta(1900)-	S	B030.8	n rho-
+Delta(1900)-	S	B030.14	N(1440)0 pi-
+Delta(1900)-	S	B030.15	N(1520)0 pi-
+Delta(1905)++	S	B011.1	p pi+
+Delta(1905)++	S	B011.4	Delta(1232)++ pi0
+Delta(1905)++	S	B011.4	Delta(1232)+ pi+
+Delta(1905)++	S	B011.186	p rho+
+Delta(1905)++	S	B011.13	N(1680)+ pi+
+Delta(1905)++	S	B011.12	Delta(1232)++ eta
+Delta(1905)+	S	B011.1	p pi0
+Delta(1905)+	S	B011.1	n pi+
+Delta(1905)+	S	B011.4	Delta(1232)++ pi-
+Delta(1905)+	S	B011.4	Delta(1232)+ pi0
+Delta(1905)+	S	B011.4	Delta(1232)0 pi+
+Delta(1905)+	S	B011.186	p rho0
+Delta(1905)+	S	B011.186	n rho+
+Delta(1905)+	S	B011.13	N(1680)+ pi0
+Delta(1905)+	S	B011.13	N(1680)0 pi+
+Delta(1905)+	S	B011.12	Delta(1232)+ eta
+Delta(1905)+	E	B011.185	p gamma
+Delta(1905)0	S	B011.1	p pi-
+Delta(1905)0	S	B011.1	n pi0
+Delta(1905)0	S	B011.4	Delta(1232)+ pi-
+Delta(1905)0	S	B011.4	Delta(1232)0 pi0
+Delta(1905)0	S	B011.4	Delta(1232)- pi+
+Delta(1905)0	S	B011.186	p rho-
+Delta(1905)0	S	B011.186	n rho0
+Delta(1905)0	S	B011.13	N(1680)+ pi-
+Delta(1905)0	S	B011.13	N(1680)0 pi0
+Delta(1905)0	S	B011.12	Delta(1232)0 eta
+Delta(1905)0	E	B011.185	n gamma
+Delta(1905)-	S	B011.1	n pi-
+Delta(1905)-	S	B011.4	Delta(1232)0 pi-
+Delta(1905)-	S	B011.4	Delta(1232)- pi0
+Delta(1905)-	S	B011.186	n rho-
+Delta(1905)-	S	B011.13	N(1680)0 pi-
+Delta(1905)-	S	B011.12	Delta(1232)- eta
+Delta(1910)++	S	B012.1	p pi+
+Delta(1910)++	S	B012.2	Sigma+ K+
+Delta(1910)++	S	B012.181	Delta(1232)++ pi0
+Delta(1910)++	S	B012.181	Delta(1232)+ pi+
+Delta(1910)++	S	B012.188	p rho+
+Delta(1910)++	S	B012.6	N(1440)+ pi+
+Delta(1910)++	S	B012.186	N(1535)+ pi+
+Delta(1910)++	S	B012.8	Delta(1232)++ eta
+Delta(1910)+	S	B012.1	p pi0
+Delta(1910)+	S	B012.1	n pi+
+Delta(1910)+	S	B012.2	Sigma+ K0
+Delta(1910)+	S	B012.2	Sigma0 K+
+Delta(1910)+	S	B012.181	Delta(1232)++ pi-
+Delta(1910)+	S	B012.181	Delta(1232)+ pi0
+Delta(1910)+	S	B012.181	Delta(1232)0 pi+
+Delta(1910)+	S	B012.188	p rho0
+Delta(1910)+	S	B012.188	n rho+
+Delta(1910)+	S	B012.6	N(1440)+ pi0
+Delta(1910)+	S	B012.6	N(1440)0 pi+
+Delta(1910)+	S	B012.186	N(1535)+ pi0
+Delta(1910)+	S	B012.186	N(1535)0 pi+
+Delta(1910)+	S	B012.8	Delta(1232)+ eta
+Delta(1910)+	E	B012.7	p gamma
+Delta(1910)0	S	B012.1	p pi-
+Delta(1910)0	S	B012.1	n pi0
+Delta(1910)0	S	B012.2	Sigma0 K0
+Delta(1910)0	S	B012.2	Sigma- K+
+Delta(1910)0	S	B012.181	Delta(1232)+ pi-
+Delta(1910)0	S	B012.181	Delta(1232)0 pi0
+Delta(1910)0	S	B012.181	Delta(1232)- pi+
+Delta(1910)0	S	B012.188	p rho-
+Delta(1910)0	S	B012.188	n rho0
+Delta(1910)0	S	B012.6	N(1440)+ pi-
+Delta(1910)0	S	B012.6	N(1440)0 pi0
+Delta(1910)0	S	B012.186	N(1535)+ pi-
+Delta(1910)0	S	B012.186	N(1535)0 pi0
+Delta(1910)0	S	B012.8	Delta(1232)0 eta
+Delta(1910)0	E	B012.7	n gamma
+Delta(1910)-	S	B012.1	n pi-
+Delta(1910)-	S	B012.2	Sigma- K0
+Delta(1910)-	S	B012.181	Delta(1232)0 pi-
+Delta(1910)-	S	B012.181	Delta(1232)- pi0
+Delta(1910)-	S	B012.188	n rho-
+Delta(1910)-	S	B012.6	N(1440)0 pi-
+Delta(1910)-	S	B012.186	N(1535)0 pi-
+Delta(1910)-	S	B012.8	Delta(1232)- eta
+Delta(1920)++	S	B117.1	p pi+
+Delta(1920)++	S	B117.2	Sigma+ K+
+Delta(1920)++	S	B117.14	Delta(1232)++ pi0
+Delta(1920)++	S	B117.14	Delta(1232)+ pi+
+Delta(1920)++	S	B117.15	p rho+
+Delta(1920)++	S	B117.4	N(1440)+ pi+
+Delta(1920)++	S	B117.9	p a_0(980)+
+Delta(1920)++	S	B117.10	Delta(1232)++ eta
+Delta(1920)+	S	B117.1	p pi0
+Delta(1920)+	S	B117.1	n pi+
+Delta(1920)+	S	B117.2	Sigma+ K0
+Delta(1920)+	S	B117.2	Sigma0 K+
+Delta(1920)+	S	B117.14	Delta(1232)++ pi-
+Delta(1920)+	S	B117.14	Delta(1232)+ pi0
+Delta(1920)+	S	B117.14	Delta(1232)0 pi+
+Delta(1920)+	S	B117.15	p rho0
+Delta(1920)+	S	B117.15	n rho+
+Delta(1920)+	S	B117.4	N(1440)+ pi0
+Delta(1920)+	S	B117.4	N(1440)0 pi+
+Delta(1920)+	S	B117.9	p a_0(980)0
+Delta(1920)+	S	B117.9	n a_0(980)+
+Delta(1920)+	S	B117.10	Delta(1232)+ eta
+Delta(1920)+	E	B117.12	p gamma
+Delta(1920)0	S	B117.1	p pi-
+Delta(1920)0	S	B117.1	n pi0
+Delta(1920)0	S	B117.2	Sigma0 K0
+Delta(1920)0	S	B117.2	Sigma- K+
+Delta(1920)0	S	B117.14	Delta(1232)+ pi-
+Delta(1920)0	S	B117.14	Delta(1232)0 pi0
+Delta(1920)0	S	B117.14	Delta(1232)- pi+
+Delta(1920)0	S	B117.15	p rho-
+Delta(1920)0	S	B117.15	n rho0
+Delta(1920)0	S	B117.4	N(1440)+ pi-
+Delta(1920)0	S	B117.4	N(1440)0 pi0
+Delta(1920)0	S	B117.9	p a_0(980)-
+Delta(1920)0	S	B117.9	n a_0(980)0
+Delta(1920)0	S	B117.10	Delta(1232)0 eta
+Delta(1920)0	E	B117.12	n gamma
+Delta(1920)-	S	B117.1	n pi-
+Delta(1920)-	S	B117.2	Sigma- K0
+Delta(1920)-	S	B117.14	Delta(1232)0 pi-
+Delta(1920)-	S	B117.14	Delta(1232)- pi0
+Delta(1920)-	S	B117.15	n rho-
+Delta(1920)-	S	B117.4	N(1440)0 pi-
+Delta(1920)-	S	B117.9	n a_0(980)-
+Delta(1920)-	S	B117.10	Delta(1232)- eta
+Delta(1930)++	S	B013.1	p pi+
+Delta(1930)++	S	B013.186	Delta(1232)++ pi0
+Delta(1930)++	S	B013.186	Delta(1232)+ pi+
+Delta(1930)++	S	B013.189	p rho+
+Delta(1930)+	S	B013.1	p pi0
+Delta(1930)+	S	B013.1	n pi+
+Delta(1930)+	S	B013.186	Delta(1232)++ pi-
+Delta(1930)+	S	B013.186	Delta(1232)+ pi0
+Delta(1930)+	S	B013.186	Delta(1232)0 pi+
+Delta(1930)+	S	B013.189	p rho0
+Delta(1930)+	S	B013.189	n rho+
+Delta(1930)+	E	B013.184	p gamma
+Delta(1930)0	S	B013.1	p pi-
+Delta(1930)0	S	B013.1	n pi0
+Delta(1930)0	S	B013.186	Delta(1232)+ pi-
+Delta(1930)0	S	B013.186	Delta(1232)0 pi0
+Delta(1930)0	S	B013.186	Delta(1232)- pi+
+Delta(1930)0	S	B013.189	p rho-
+Delta(1930)0	S	B013.189	n rho0
+Delta(1930)0	E	B013.184	n gamma
+Delta(1930)-	S	B013.1	n pi-
+Delta(1930)-	S	B013.186	Delta(1232)0 pi-
+Delta(1930)-	S	B013.186	Delta(1232)- pi0
+Delta(1930)-	S	B013.189	n rho-
+Delta(1950)++	S	B083.1	p pi+
+Delta(1950)++	S	B083.2	Sigma+ K+
+Delta(1950)++	S	B083.171	p pi+ pi0
+Delta(1950)++	S	B083.171	n pi+ pi+
+Delta(1950)++	S	B083.187	Delta(1232)++ pi0
+Delta(1950)++	S	B083.187	Delta(1232)+ pi+
+Delta(1950)++	S	B083.188	p rho+
+Delta(1950)++	S	B083.11	N(1680)+ pi+
+Delta(1950)+	S	B083.1	p pi0
+Delta(1950)+	S	B083.1	n pi+
+Delta(1950)+	S	B083.2	Sigma+ K0
+Delta(1950)+	S	B083.2	Sigma0 K+
+Delta(1950)+	S	B083.171	p pi+ pi-
+Delta(1950)+	S	B083.171	p pi0 pi0
+Delta(1950)+	S	B083.171	n pi+ pi0
+Delta(1950)+	S	B083.187	Delta(1232)++ pi-
+Delta(1950)+	S	B083.187	Delta(1232)+ pi0
+Delta(1950)+	S	B083.187	Delta(1232)0 pi+
+Delta(1950)+	S	B083.188	p rho0
+Delta(1950)+	S	B083.188	n rho+
+Delta(1950)+	S	B083.11	N(1680)+ pi0
+Delta(1950)+	S	B083.11	N(1680)0 pi+
+Delta(1950)+	E	B083.185	p gamma
+Delta(1950)0	S	B083.1	p pi-
+Delta(1950)0	S	B083.1	n pi0
+Delta(1950)0	S	B083.2	Sigma0 K0
+Delta(1950)0	S	B083.2	Sigma- K+
+Delta(1950)0	S	B083.171	p pi0 pi-
+Delta(1950)0	S	B083.171	n pi+ pi-
+Delta(1950)0	S	B083.171	n pi0 pi0
+Delta(1950)0	S	B083.187	Delta(1232)+ pi-
+Delta(1950)0	S	B083.187	Delta(1232)0 pi0
+Delta(1950)0	S	B083.187	Delta(1232)- pi+
+Delta(1950)0	S	B083.188	p rho-
+Delta(1950)0	S	B083.188	n rho0
+Delta(1950)0	S	B083.11	N(1680)+ pi-
+Delta(1950)0	S	B083.11	N(1680)0 pi0
+Delta(1950)0	E	B083.185	n gamma
+Delta(1950)-	S	B083.1	n pi-
+Delta(1950)-	S	B083.2	Sigma- K0
+Delta(1950)-	S	B083.171	p pi- pi-
+Delta(1950)-	S	B083.171	n pi0 pi-
+Delta(1950)-	S	B083.187	Delta(1232)0 pi-
+Delta(1950)-	S	B083.187	Delta(1232)- pi0
+Delta(1950)-	S	B083.188	n rho-
+Delta(1950)-	S	B083.11	N(1680)0 pi-
+Delta(2200)++	S	B135.1	p pi+
+Delta(2200)++	S	B135.3	Sigma+ K+
+Delta(2200)++	S	B135.4	Delta(1232)++ pi0
+Delta(2200)++	S	B135.4	Delta(1232)+ pi+
+Delta(2200)++	S	B135.6	Delta(1232)++ eta
+Delta(2200)+	S	B135.1	p pi0
+Delta(2200)+	S	B135.1	n pi+
+Delta(2200)+	S	B135.3	Sigma+ K0
+Delta(2200)+	S	B135.3	Sigma0 K+
+Delta(2200)+	S	B135.4	Delta(1232)++ pi-
+Delta(2200)+	S	B135.4	Delta(1232)+ pi0
+Delta(2200)+	S	B135.4	Delta(1232)0 pi+
+Delta(2200)+	S	B135.6	Delta(1232)+ eta
+Delta(2200)0	S	B135.1	p pi-
+Delta(2200)0	S	B135.1	n pi0
+Delta(2200)0	S	B135.3	Sigma0 K0
+Delta(2200)0	S	B135.3	Sigma- K+
+Delta(2200)0	S	B135.4	Delta(1232)+ pi-
+Delta(2200)0	S	B135.4	Delta(1232)0 pi0
+Delta(2200)0	S	B135.4	Delta(1232)- pi+
+Delta(2200)0	S	B135.6	Delta(1232)0 eta
+Delta(2200)-	S	B135.1	n pi-
+Delta(2200)-	S	B135.3	Sigma- K0
+Delta(2200)-	S	B135.4	Delta(1232)0 pi-
+Delta(2200)-	S	B135.4	Delta(1232)- pi0
+Delta(2200)-	S	B135.6	Delta(1232)- eta
+Delta(2420)++	S	B084.1	p pi+
+Delta(2420)+	S	B084.1	p pi0
+Delta(2420)+	S	B084.1	n pi+
+Delta(2420)0	S	B084.1	p pi-
+Delta(2420)0	S	B084.1	n pi0
+Delta(2420)-	S	B084.1	n pi-
+Lambda0	W	S018.1	p pi-
+Lambda0	W	S018.2	n pi0
+Lambda0	W	S018.6	n gamma
+Lambda0	W	S018.5	p pi- gamma
+Lambda0	W	S018.4	p e- nubar_e
+Lambda0	W	S018.3	p mu- nubar_mu
+Lambda(1405)0	S	B037.1	Sigma+ pi-
+Lambda(1405)0	S	B037.1	Sigma0 pi0
+Lambda(1405)0	S	B037.1	Sigma- pi+
+Lambda(1520)0	S	B038.1	p K-
+Lambda(1520)0	S	B038.1	n Kbar0
+Lambda(1520)0	S	B038.2	Sigma+ pi-
+Lambda(1520)0	S	B038.2	Sigma0 pi0
+Lambda(1520)0	S	B038.2	Sigma- pi+
+Lambda(1520)0	S	B038.3	Lambda0 pi+ pi-
+Lambda(1520)0	S	B038.3	Lambda0 pi0 pi0
+Lambda(1520)0	S	B038.7	Sigma(1385)0 pi0
+Lambda(1520)0	S	B038.6	Sigma+ pi0 pi-
+Lambda(1520)0	S	B038.6	Sigma0 pi+ pi-
+Lambda(1520)0	S	B038.6	Sigma- pi+ pi0
+Lambda(1520)0	E	B038.4	Lambda0 gamma
+Lambda(1520)0	E	B038.5	Sigma0 gamma
+Lambda(1600)0	S	B101.1	p K-
+Lambda(1600)0	S	B101.1	n Kbar0
+Lambda(1600)0	S	B101.2	Sigma+ pi-
+Lambda(1600)0	S	B101.2	Sigma0 pi0
+Lambda(1600)0	S	B101.2	Sigma- pi+
+Lambda(1600)0	S	B101.5	Lambda0 sigma
+Lambda(1600)0	S	B101.3	Sigma(1385)+ pi-
+Lambda(1600)0	S	B101.3	Sigma(1385)0 pi0
+Lambda(1600)0	S	B101.3	Sigma(1385)- pi+
+Lambda(1670)0	S	B040.1	p K-
+Lambda(1670)0	S	B040.1	n Kbar0
+Lambda(1670)0	S	B040.3	Sigma+ pi-
+Lambda(1670)0	S	B040.3	Sigma0 pi0
+Lambda(1670)0	S	B040.3	Sigma- pi+
+Lambda(1670)0	S	B040.2	Lambda0 eta
+Lambda(1670)0	S	B040.4	Sigma(1385)+ pi-
+Lambda(1670)0	S	B040.4	Sigma(1385)0 pi0
+Lambda(1670)0	S	B040.4	Sigma(1385)- pi+
+Lambda(1670)0	S	B040.10	Lambda0 sigma
+Lambda(1690)0	S	B055.1	p K-
+Lambda(1690)0	S	B055.1	n Kbar0
+Lambda(1690)0	S	B055.2	Sigma+ pi-
+Lambda(1690)0	S	B055.2	Sigma0 pi0
+Lambda(1690)0	S	B055.2	Sigma- pi+
+Lambda(1690)0	S	B055.14	Lambda0 sigma
+Lambda(1690)0	S	B055.3	Lambda0 pi+ pi-
+Lambda(1690)0	S	B055.3	Lambda0 pi0 pi0
+Lambda(1690)0	S	B055.4	Sigma+ pi0 pi-
+Lambda(1690)0	S	B055.4	Sigma0 pi+ pi-
+Lambda(1690)0	S	B055.4	Sigma- pi+ pi0
+Lambda(1690)0	S	B055.5	Sigma(1385)+ pi-
+Lambda(1690)0	S	B055.5	Sigma(1385)0 pi0
+Lambda(1690)0	S	B055.5	Sigma(1385)- pi+
+Lambda(1800)0	S	B036.1	p K-
+Lambda(1800)0	S	B036.1	n Kbar0
+Lambda(1800)0	S	B036.2	Sigma+ pi-
+Lambda(1800)0	S	B036.2	Sigma0 pi0
+Lambda(1800)0	S	B036.2	Sigma- pi+
+Lambda(1800)0	S	B036.8	Lambda0 sigma
+Lambda(1800)0	S	B036.3	Sigma(1385)+ pi-
+Lambda(1800)0	S	B036.3	Sigma(1385)0 pi0
+Lambda(1800)0	S	B036.3	Sigma(1385)- pi+
+Lambda(1800)0	S	B036.7	Lambda0 eta
+Lambda(1810)0	S	B077.1	p K-
+Lambda(1810)0	S	B077.1	n Kbar0
+Lambda(1810)0	S	B077.2	Sigma+ pi-
+Lambda(1810)0	S	B077.2	Sigma0 pi0
+Lambda(1810)0	S	B077.2	Sigma- pi+
+Lambda(1810)0	S	B077.3	Sigma(1385)+ pi-
+Lambda(1810)0	S	B077.3	Sigma(1385)0 pi0
+Lambda(1810)0	S	B077.3	Sigma(1385)- pi+
+Lambda(1820)0	S	B039.1	p K-
+Lambda(1820)0	S	B039.1	n Kbar0
+Lambda(1820)0	S	B039.2	Sigma+ pi-
+Lambda(1820)0	S	B039.2	Sigma0 pi0
+Lambda(1820)0	S	B039.2	Sigma- pi+
+Lambda(1820)0	S	B039.7	Sigma(1385)+ pi-
+Lambda(1820)0	S	B039.7	Sigma(1385)0 pi0
+Lambda(1820)0	S	B039.7	Sigma(1385)- pi+
+Lambda(1830)0	S	B056.1	p K-
+Lambda(1830)0	S	B056.1	n Kbar0
+Lambda(1830)0	S	B056.2	Sigma+ pi-
+Lambda(1830)0	S	B056.2	Sigma0 pi0
+Lambda(1830)0	S	B056.2	Sigma- pi+
+Lambda(1830)0	S	B056.5	Sigma(1385)+ pi-
+Lambda(1830)0	S	B056.5	Sigma(1385)0 pi0
+Lambda(1830)0	S	B056.5	Sigma(1385)- pi+
+Lambda(1890)0	S	B060.1	p K-
+Lambda(1890)0	S	B060.1	n Kbar0
+Lambda(1890)0	S	B060.2	Sigma+ pi-
+Lambda(1890)0	S	B060.2	Sigma0 pi0
+Lambda(1890)0	S	B060.2	Sigma- pi+
+Lambda(1890)0	S	B060.8	Sigma(1385)+ pi-
+Lambda(1890)0	S	B060.8	Sigma(1385)0 pi0
+Lambda(1890)0	S	B060.8	Sigma(1385)- pi+
+Lambda(1890)0	S	B060.6	p K^*(892)-
+Lambda(1890)0	S	B060.6	n Kbar^*(892)0
+Lambda(2100)0	S	B041.1	p K-
+Lambda(2100)0	S	B041.1	n Kbar0
+Lambda(2100)0	S	B041.2	Sigma+ pi-
+Lambda(2100)0	S	B041.2	Sigma0 pi0
+Lambda(2100)0	S	B041.2	Sigma- pi+
+Lambda(2100)0	S	B041.11	Sigma(1385)+ pi-
+Lambda(2100)0	S	B041.11	Sigma(1385)0 pi0
+Lambda(2100)0	S	B041.11	Sigma(1385)- pi+
+Lambda(2100)0	S	B041.8	p K^*(892)-
+Lambda(2100)0	S	B041.8	n Kbar^*(892)0
+Lambda(2110)0	S	B035.1	p K-
+Lambda(2110)0	S	B035.1	n Kbar0
+Lambda(2110)0	S	B035.2	Sigma+ pi-
+Lambda(2110)0	S	B035.2	Sigma0 pi0
+Lambda(2110)0	S	B035.2	Sigma- pi+
+Lambda(2110)0	S	B035.3	Lambda0 omega
+Lambda(2110)0	S	B035.4	Sigma(1385)+ pi-
+Lambda(2110)0	S	B035.4	Sigma(1385)0 pi0
+Lambda(2110)0	S	B035.4	Sigma(1385)- pi+
+Lambda(2110)0	S	B035.5	p K^*(892)-
+Lambda(2110)0	S	B035.5	n Kbar^*(892)0
+Lambda(2350)0	S	B042.1	p K-
+Lambda(2350)0	S	B042.1	n Kbar0
+Lambda(2350)0	S	B042.2	Sigma+ pi-
+Lambda(2350)0	S	B042.2	Sigma0 pi0
+Lambda(2350)0	S	B042.2	Sigma- pi+
+Sigma+	W	S019.1	p pi0
+Sigma+	W	S019.2	n pi+
+Sigma+	W	S019.5	p gamma
+Sigma+	W	S019.3	n pi+ gamma
+Sigma+	W	S019.4	Lambda0 e+ nu_e
+Sigma+	W	S019.9	p mu+ mu-
+Sigma0	E	S021.1	Lambda0 gamma
+Sigma0	E	S021.2	Lambda0 e+ e-
+Sigma-	W	S020.1	n pi-
+Sigma-	W	S020.2	n pi- gamma
+Sigma-	W	S020.4	n e- nubar_e
+Sigma-	W	S020.3	n mu- nubar_mu
+Sigma-	W	S020.5	Lambda0 e- nubar_e
+Sigma(1385)+	S	B043.1	Lambda0 pi+
+Sigma(1385)+	S	B043.2	Sigma+ pi0
+Sigma(1385)+	S	B043.2	Sigma0 pi+
+Sigma(1385)+	E	B043.6	Sigma+ gamma
+Sigma(1385)0	S	B043.1	Lambda0 pi0
+Sigma(1385)0	S	B043.2	Sigma+ pi-
+Sigma(1385)0	S	B043.2	Sigma- pi+
+Sigma(1385)0	E	B043.3	Lambda0 gamma
+Sigma(1385)-	S	B043.1	Lambda0 pi-
+Sigma(1385)-	S	B043.2	Sigma0 pi-
+Sigma(1385)-	S	B043.2	Sigma- pi0
+Sigma(1660)+	S	B079.1	p Kbar0
+Sigma(1660)+	S	B079.3	Lambda0 pi+
+Sigma(1660)+	S	B079.2	Sigma+ pi0
+Sigma(1660)+	S	B079.2	Sigma0 pi+
+Sigma(1660)+	S	B079.6	Lambda(1405)0 pi+
+Sigma(1660)0	S	B079.1	p K-
+Sigma(1660)0	S	B079.1	n Kbar0
+Sigma(1660)0	S	B079.3	Lambda0 pi0
+Sigma(1660)0	S	B079.2	Sigma+ pi-
+Sigma(1660)0	S	B079.2	Sigma- pi+
+Sigma(1660)0	S	B079.6	Lambda(1405)0 pi0
+Sigma(1660)-	S	B079.1	n K-
+Sigma(1660)-	S	B079.3	Lambda0 pi-
+Sigma(1660)-	S	B079.2	Sigma0 pi-
+Sigma(1660)-	S	B079.2	Sigma- pi0
+Sigma(1660)-	S	B079.6	Lambda(1405)0 pi-
+Sigma(1670)+	S	B044.1	p Kbar0
+Sigma(1670)+	S	B044.2	Lambda0 pi+
+Sigma(1670)+	S	B044.3	Sigma+ pi0
+Sigma(1670)+	S	B044.3	Sigma0 pi+
+Sigma(1670)+	S	B044.62	Sigma+ sigma
+Sigma(1670)0	S	B044.1	p K-
+Sigma(1670)0	S	B044.1	n Kbar0
+Sigma(1670)0	S	B044.2	Lambda0 pi0
+Sigma(1670)0	S	B044.3	Sigma+ pi-
+Sigma(1670)0	S	B044.3	Sigma- pi+
+Sigma(1670)0	S	B044.62	Sigma0 sigma
+Sigma(1670)-	S	B044.1	n K-
+Sigma(1670)-	S	B044.2	Lambda0 pi-
+Sigma(1670)-	S	B044.3	Sigma0 pi-
+Sigma(1670)-	S	B044.3	Sigma- pi0
+Sigma(1670)-	S	B044.62	Sigma- sigma
+Sigma(1750)+	S	B057.1	p Kbar0
+Sigma(1750)+	S	B057.3	Lambda0 pi+
+Sigma(1750)+	S	B057.4	Sigma+ pi0
+Sigma(1750)+	S	B057.4	Sigma0 pi+
+Sigma(1750)+	S	B057.2	Sigma+ eta
+Sigma(1750)+	S	B057.6	Lambda(1520)0 pi+
+Sigma(1750)0	S	B057.1	p K-
+Sigma(1750)0	S	B057.1	n Kbar0
+Sigma(1750)0	S	B057.3	Lambda0 pi0
+Sigma(1750)0	S	B057.4	Sigma+ pi-
+Sigma(1750)0	S	B057.4	Sigma- pi+
+Sigma(1750)0	S	B057.2	Sigma0 eta
+Sigma(1750)0	S	B057.6	Lambda(1520)0 pi0
+Sigma(1750)-	S	B057.1	n K-
+Sigma(1750)-	S	B057.3	Lambda0 pi-
+Sigma(1750)-	S	B057.4	Sigma0 pi-
+Sigma(1750)-	S	B057.4	Sigma- pi0
+Sigma(1750)-	S	B057.2	Sigma- eta
+Sigma(1750)-	S	B057.6	Lambda(1520)0 pi-
+Sigma(1775)+	S	B045.1	p Kbar0
+Sigma(1775)+	S	B045.2	Lambda0 pi+
+Sigma(1775)+	S	B045.5	Sigma+ pi0
+Sigma(1775)+	S	B045.5	Sigma0 pi+
+Sigma(1775)+	S	B045.4	Sigma(1385)+ pi0
+Sigma(1775)+	S	B045.4	Sigma(1385)0 pi+
+Sigma(1775)+	S	B045.3	Lambda(1520)0 pi+
+Sigma(1775)0	S	B045.1	p K-
+Sigma(1775)0	S	B045.1	n Kbar0
+Sigma(1775)0	S	B045.2	Lambda0 pi0
+Sigma(1775)0	S	B045.5	Sigma+ pi-
+Sigma(1775)0	S	B045.5	Sigma- pi+
+Sigma(1775)0	S	B045.4	Sigma(1385)+ pi-
+Sigma(1775)0	S	B045.4	Sigma(1385)- pi+
+Sigma(1775)0	S	B045.3	Lambda(1520)0 pi0
+Sigma(1775)-	S	B045.1	n K-
+Sigma(1775)-	S	B045.2	Lambda0 pi-
+Sigma(1775)-	S	B045.5	Sigma0 pi-
+Sigma(1775)-	S	B045.5	Sigma- pi0
+Sigma(1775)-	S	B045.4	Sigma(1385)0 pi-
+Sigma(1775)-	S	B045.4	Sigma(1385)- pi0
+Sigma(1775)-	S	B045.3	Lambda(1520)0 pi-
+Sigma(1910)+	S	B098.1	p Kbar0
+Sigma(1910)+	S	B098.2	Lambda0 pi+
+Sigma(1910)+	S	B098.3	Sigma+ pi0
+Sigma(1910)+	S	B098.3	Sigma0 pi+
+Sigma(1910)+	S	B098.8	Sigma(1385)+ pi0
+Sigma(1910)+	S	B098.8	Sigma(1385)0 pi+
+Sigma(1910)+	S	B098.181	Lambda(1520)0 pi+
+Sigma(1910)+	S	B098.182	Delta(1232)++ K-
+Sigma(1910)+	S	B098.182	Delta(1232)+ Kbar0
+Sigma(1910)+	S	B098.9	p Kbar^*(892)0
+Sigma(1910)0	S	B098.1	p K-
+Sigma(1910)0	S	B098.1	n Kbar0
+Sigma(1910)0	S	B098.2	Lambda0 pi0
+Sigma(1910)0	S	B098.3	Sigma+ pi-
+Sigma(1910)0	S	B098.3	Sigma- pi+
+Sigma(1910)0	S	B098.8	Sigma(1385)+ pi-
+Sigma(1910)0	S	B098.8	Sigma(1385)- pi+
+Sigma(1910)0	S	B098.181	Lambda(1520)0 pi0
+Sigma(1910)0	S	B098.182	Delta(1232)+ K-
+Sigma(1910)0	S	B098.182	Delta(1232)0 Kbar0
+Sigma(1910)0	S	B098.9	p K^*(892)-
+Sigma(1910)0	S	B098.9	n Kbar^*(892)0
+Sigma(1910)-	S	B098.1	n K-
+Sigma(1910)-	S	B098.2	Lambda0 pi-
+Sigma(1910)-	S	B098.3	Sigma0 pi-
+Sigma(1910)-	S	B098.3	Sigma- pi0
+Sigma(1910)-	S	B098.8	Sigma(1385)0 pi-
+Sigma(1910)-	S	B098.8	Sigma(1385)- pi0
+Sigma(1910)-	S	B098.181	Lambda(1520)0 pi-
+Sigma(1910)-	S	B098.182	Delta(1232)0 K-
+Sigma(1910)-	S	B098.182	Delta(1232)- Kbar0
+Sigma(1910)-	S	B098.9	n K^*(892)-
+Sigma(1915)+	S	B046.1	p Kbar0
+Sigma(1915)+	S	B046.2	Lambda0 pi+
+Sigma(1915)+	S	B046.3	Sigma+ pi0
+Sigma(1915)+	S	B046.3	Sigma0 pi+
+Sigma(1915)+	S	B046.4	Sigma(1385)+ pi0
+Sigma(1915)+	S	B046.4	Sigma(1385)0 pi+
+Sigma(1915)+	S	B046.190	Lambda(1520)0 pi+
+Sigma(1915)+	S	B046.183	p Kbar^*(892)0
+Sigma(1915)+	S	B046.188	Delta(1232)++ K-
+Sigma(1915)+	S	B046.188	Delta(1232)+ Kbar0
+Sigma(1915)0	S	B046.1	p K-
+Sigma(1915)0	S	B046.1	n Kbar0
+Sigma(1915)0	S	B046.2	Lambda0 pi0
+Sigma(1915)0	S	B046.3	Sigma+ pi-
+Sigma(1915)0	S	B046.3	Sigma- pi+
+Sigma(1915)0	S	B046.4	Sigma(1385)+ pi-
+Sigma(1915)0	S	B046.4	Sigma(1385)- pi+
+Sigma(1915)0	S	B046.190	Lambda(1520)0 pi0
+Sigma(1915)0	S	B046.183	p K^*(892)-
+Sigma(1915)0	S	B046.183	n Kbar^*(892)0
+Sigma(1915)0	S	B046.188	Delta(1232)+ K-
+Sigma(1915)0	S	B046.188	Delta(1232)0 Kbar0
+Sigma(1915)-	S	B046.1	n K-
+Sigma(1915)-	S	B046.2	Lambda0 pi-
+Sigma(1915)-	S	B046.3	Sigma0 pi-
+Sigma(1915)-	S	B046.3	Sigma- pi0
+Sigma(1915)-	S	B046.4	Sigma(1385)0 pi-
+Sigma(1915)-	S	B046.4	Sigma(1385)- pi0
+Sigma(1915)-	S	B046.190	Lambda(1520)0 pi-
+Sigma(1915)-	S	B046.183	n K^*(892)-
+Sigma(1915)-	S	B046.188	Delta(1232)0 K-
+Sigma(1915)-	S	B046.188	Delta(1232)- Kbar0
+Sigma(2030)+	S	B047.1	p Kbar0
+Sigma(2030)+	S	B047.2	Lambda0 pi+
+Sigma(2030)+	S	B047.3	Sigma+ pi0
+Sigma(2030)+	S	B047.3	Sigma0 pi+
+Sigma(2030)+	S	B047.10	Sigma(1385)+ pi0
+Sigma(2030)+	S	B047.10	Sigma(1385)0 pi+
+Sigma(2030)+	S	B047.181	Lambda(1520)0 pi+
+Sigma(2030)+	S	B047.182	Delta(1232)++ K-
+Sigma(2030)+	S	B047.182	Delta(1232)+ Kbar0
+Sigma(2030)+	S	B047.12	p Kbar^*(892)0
+Sigma(2030)0	S	B047.1	p K-
+Sigma(2030)0	S	B047.1	n Kbar0
+Sigma(2030)0	S	B047.2	Lambda0 pi0
+Sigma(2030)0	S	B047.3	Sigma+ pi-
+Sigma(2030)0	S	B047.3	Sigma- pi+
+Sigma(2030)0	S	B047.10	Sigma(1385)+ pi-
+Sigma(2030)0	S	B047.10	Sigma(1385)- pi+
+Sigma(2030)0	S	B047.181	Lambda(1520)0 pi0
+Sigma(2030)0	S	B047.182	Delta(1232)+ K-
+Sigma(2030)0	S	B047.182	Delta(1232)0 Kbar0
+Sigma(2030)0	S	B047.12	p K^*(892)-
+Sigma(2030)0	S	B047.12	n Kbar^*(892)0
+Sigma(2030)-	S	B047.1	n K-
+Sigma(2030)-	S	B047.2	Lambda0 pi-
+Sigma(2030)-	S	B047.3	Sigma0 pi-
+Sigma(2030)-	S	B047.3	Sigma- pi0
+Sigma(2030)-	S	B047.10	Sigma(1385)0 pi-
+Sigma(2030)-	S	B047.10	Sigma(1385)- pi0
+Sigma(2030)-	S	B047.181	Lambda(1520)0 pi-
+Sigma(2030)-	S	B047.182	Delta(1232)0 K-
+Sigma(2030)-	S	B047.182	Delta(1232)- Kbar0
+Sigma(2030)-	S	B047.12	n K^*(892)-
+Xi0	W	S023.1	Lambda0 pi0
+Xi0	W	S023.9	Lambda0 gamma
+Xi0	W	S023.12	Lambda0 e+ e-
+Xi0	W	S023.10	Sigma0 gamma
+Xi0	W	S023.4	Sigma+ e- nubar_e
+Xi0	W	S023.6	Sigma+ mu- nubar_mu
+Xi-	W	S022.1	Lambda0 pi-
+Xi-	W	S022.9	Sigma- gamma
+Xi-	W	S022.2	Lambda0 e- nubar_e
+Xi-	W	S022.4	Lambda0 mu- nubar_mu
+Xi-	W	S022.5	Sigma0 e- nubar_e
+Xi(1530)0	S	B049.1	Xi0 pi0
+Xi(1530)0	S	B049.1	Xi- pi+
+Xi(1530)-	S	B049.1	Xi0 pi-
+Xi(1530)-	S	B049.1	Xi- pi0
+Xi(1690)0	S	B105.2	Lambda0 Kbar0
+Xi(1690)0	S	B105.1	Sigma+ K-
+Xi(1690)0	S	B105.3	Xi0 pi0
+Xi(1690)0	S	B105.3	Xi- pi+
+Xi(1690)-	S	B105.2	Lambda0 K-
+Xi(1690)-	S	B105.1	Sigma0 K-
+Xi(1690)-	S	B105.3	Xi0 pi-
+Xi(1690)-	S	B105.3	Xi- pi0
+Xi(1820)0	S	B050.1	Lambda0 Kbar0
+Xi(1820)0	S	B050.3	Sigma+ K-
+Xi(1820)0	S	B050.3	Sigma0 Kbar0
+Xi(1820)0	S	B050.2	Xi0 pi0
+Xi(1820)0	S	B050.2	Xi- pi+
+Xi(1820)0	S	B050.4	Xi(1530)0 pi0
+Xi(1820)0	S	B050.4	Xi(1530)- pi+
+Xi(1820)-	S	B050.1	Lambda0 K-
+Xi(1820)-	S	B050.3	Sigma0 K-
+Xi(1820)-	S	B050.3	Sigma- Kbar0
+Xi(1820)-	S	B050.2	Xi0 pi-
+Xi(1820)-	S	B050.2	Xi- pi0
+Xi(1820)-	S	B050.4	Xi(1530)0 pi-
+Xi(1820)-	S	B050.4	Xi(1530)- pi0
+Xi(1950)0	S	B052.7	Lambda0 Kbar0
+Xi(1950)0	S	B052.1	Xi0 pi0
+Xi(1950)0	S	B052.1	Xi- pi+
+Xi(1950)-	S	B052.7	Lambda0 K-
+Xi(1950)-	S	B052.1	Xi0 pi-
+Xi(1950)-	S	B052.1	Xi- pi0
+Xi(2030)0	S	B068.2	Lambda0 Kbar0
+Xi(2030)0	S	B068.3	Sigma+ K-
+Xi(2030)0	S	B068.3	Sigma0 Kbar0
+Xi(2030)0	S	B068.1	Xi0 pi0
+Xi(2030)0	S	B068.1	Xi- pi+
+Xi(2030)0	S	B068.4	Xi(1530)0 pi0
+Xi(2030)0	S	B068.4	Xi(1530)- pi+
+Xi(2030)0	S	B068.5	Xi0 pi+ pi-
+Xi(2030)0	S	B068.5	Xi0 pi0 pi0
+Xi(2030)0	S	B068.5	Xi- pi+ pi0
+Xi(2030)0	S	B068.6	Lambda0 K- pi+
+Xi(2030)0	S	B068.6	Lambda0 Kbar0 pi0
+Xi(2030)0	S	B068.7	Sigma+ K- pi0
+Xi(2030)0	S	B068.7	Sigma+ Kbar0 pi-
+Xi(2030)0	S	B068.7	Sigma0 K- pi+
+Xi(2030)0	S	B068.7	Sigma0 Kbar0 pi0
+Xi(2030)0	S	B068.7	Sigma- Kbar0 pi+
+Xi(2030)-	S	B068.2	Lambda0 K-
+Xi(2030)-	S	B068.3	Sigma0 K-
+Xi(2030)-	S	B068.3	Sigma- Kbar0
+Xi(2030)-	S	B068.1	Xi0 pi-
+Xi(2030)-	S	B068.1	Xi- pi0
+Xi(2030)-	S	B068.4	Xi(1530)0 pi-
+Xi(2030)-	S	B068.4	Xi(1530)- pi0
+Xi(2030)-	S	B068.5	Xi0 pi0 pi-
+Xi(2030)-	S	B068.5	Xi- pi+ pi-
+Xi(2030)-	S	B068.5	Xi- pi0 pi0
+Xi(2030)-	S	B068.6	Lambda0 K- pi0
+Xi(2030)-	S	B068.6	Lambda0 Kbar0 pi-
+Xi(2030)-	S	B068.7	Sigma+ K- pi-
+Xi(2030)-	S	B068.7	Sigma0 K- pi0
+Xi(2030)-	S	B068.7	Sigma0 Kbar0 pi-
+Xi(2030)-	S	B068.7	Sigma- K- pi+
+Xi(2030)-	S	B068.7	Sigma- Kbar0 pi0
+Omega-	W	S024.1	Lambda0 K-
+Omega-	W	S024.2	Xi0 pi-
+Omega-	W	S024.3	Xi- pi0
+Omega-	W	S024.8	Xi- pi+ pi-
+Omega-	W	S024.7	Xi0 e- nubar_e
+Omega(2012)-	S	B179.1	Xi0 K-
+Omega(2012)-	S	B179.3	Xi- Kbar0
+Omega(2012)-	S	B179.7	Xi- pi+ K-
+Omega(2250)-	S	B141.1	Xi- pi+ K-
+Omega(2250)-	S	B141.2	Xi(1530)0 K-

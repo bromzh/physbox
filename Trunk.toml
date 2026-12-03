@@ -1,0 +1,2 @@
+[watch]
+watch = ["index.html", "Cargo.toml", "Cargo.lock", "src", "crates", "web-locales"]

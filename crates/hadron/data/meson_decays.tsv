@@ -1,0 +1,76 @@
+parent	force	via	products
+pi+	W	-	mu+ nu_mu
+pi+	W	-	e+ nu_e
+pi-	W	-	mu- nubar_mu
+pi-	W	-	e- nubar_e
+pi0	E	-	gamma gamma
+pi0	E	-	e- e+ gamma
+K+	W	-	mu+ nu_mu
+K+	W	-	pi+ pi0
+K+	W	-	pi+ pi+ pi-
+K+	W	-	pi0 e+ nu_e
+K+	W	-	pi0 mu+ nu_mu
+K+	W	-	pi+ pi0 pi0
+K-	W	-	mu- nubar_mu
+K-	W	-	pi- pi0
+K-	W	-	pi- pi- pi+
+K-	W	-	pi0 e- nubar_e
+K-	W	-	pi0 mu- nubar_mu
+K-	W	-	pi- pi0 pi0
+K0	W	K_S	pi+ pi-
+K0	W	K_S	pi0 pi0
+K0	W	K_L	pi- e+ nu_e
+K0	W	K_L	pi+ e- nubar_e
+K0	W	K_L	pi0 pi0 pi0
+K0	W	K_L	pi- mu+ nu_mu
+K0	W	K_L	pi+ mu- nubar_mu
+K0	W	K_L	pi+ pi- pi0
+Kbar0	W	K_S	pi+ pi-
+Kbar0	W	K_S	pi0 pi0
+Kbar0	W	K_L	pi- e+ nu_e
+Kbar0	W	K_L	pi+ e- nubar_e
+Kbar0	W	K_L	pi0 pi0 pi0
+Kbar0	W	K_L	pi- mu+ nu_mu
+Kbar0	W	K_L	pi+ mu- nubar_mu
+Kbar0	W	K_L	pi+ pi- pi0
+eta	E	-	gamma gamma
+eta	S	-	pi0 pi0 pi0
+eta	S	-	pi+ pi- pi0
+eta	E	-	pi+ pi- gamma
+eta^'	S	-	eta pi+ pi-
+eta^'	S	-	eta pi0 pi0
+eta^'	E	-	rho0 gamma
+eta^'	E	-	omega gamma
+eta^'	E	-	gamma gamma
+rho+	S	-	pi+ pi0
+rho+	E	-	pi+ gamma
+rho-	S	-	pi- pi0
+rho-	E	-	pi- gamma
+rho0	S	-	pi+ pi-
+rho0	E	-	pi0 gamma
+rho0	E	-	e- e+
+omega	S	-	pi+ pi- pi0
+omega	E	-	pi0 gamma
+phi	S	-	K+ K-
+phi	S	-	pi+ pi- pi0
+phi	E	-	eta gamma
+phi	S	-	K0 Kbar0
+K^*(892)+	S	-	K0 pi+
+K^*(892)+	S	-	K+ pi0
+K^*(892)+	E	-	K+ gamma
+K^*(892)-	S	-	Kbar0 pi-
+K^*(892)-	S	-	K- pi0
+K^*(892)-	E	-	K- gamma
+K^*(892)0	S	-	K+ pi-
+K^*(892)0	S	-	K0 pi0
+K^*(892)0	E	-	K0 gamma
+Kbar^*(892)0	S	-	K- pi+
+Kbar^*(892)0	S	-	Kbar0 pi0
+Kbar^*(892)0	E	-	Kbar0 gamma
+sigma	S	-	pi+ pi-
+sigma	S	-	pi0 pi0
+sigma	E	-	gamma gamma
+a_0(980)+	S	-	eta pi+
+a_0(980)0	S	-	eta pi0
+a_0(980)0	E	-	gamma gamma
+a_0(980)-	S	-	eta pi-
